@@ -39,10 +39,10 @@
 ### Plugin Development
 * [Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Plugins)
 * [Developing Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins)
-* [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide:-components)
-* [Developer's Guide: Theme](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme)
+* [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide-%E2%80%90-components)
+* [Developer's Guide: Theme](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide-%E2%80%90-Theme)
 * [Making a theme editable](https://github.com/adaptlearning/adapt_framework/wiki/Making-an-existing-theme-editable)
-* [Developer's Guide: Menu](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Menu)
+* [Developer's Guide: Menu](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide-%E2%80%90-Menu)
 * [Registering a Plugin](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin)
 * [Semantic Version Numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
