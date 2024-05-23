@@ -54,7 +54,7 @@ Attribute | Description | Default value
 `_type`* | The type of the particular item. Examples include `block` and `component`.
 `title`*   | Used in document title.  |   
 `_children`   |   | `"contentObjects"`  
-`_start`   |   |   
+`_start`   | The start settings allow you to control which page is rendered when a course loads, potentially bypassing the menu. |   
 `_isReady` | This is used to determine if the current item is ready (i.e. has been initialised). This needs to be set manually for custom components. For instance, this may be set to true post-render. | `false`
 `_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the course to screenreader users. | `true`
 
