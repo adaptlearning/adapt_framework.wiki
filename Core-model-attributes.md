@@ -102,7 +102,7 @@ Attribute | Description | Default value
 
 Attribute | Description | Default value 
 --------- | ----------- | -------------
-`_isQuestionType` | | `true`  
+`_isQuestionType` | Indicates if the component type is a question. | `true`  
 `_shouldDisplayAttempts` | When set to `true`, the number of remaining attempts will be shown. | `false`
 `_canShowModelAnswer` | Allow the user to view the correct answer if they answer the question incorrectly. | `true`
 `_canShowFeedback` | Show feedback to the user after each submission. | `true`
