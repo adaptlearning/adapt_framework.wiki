@@ -56,7 +56,7 @@ Attribute | Description | Default value
 `_children`   |   | `"contentObjects"`  
 `_start`   | The start settings allow you to control which page is rendered when a course loads, potentially bypassing the menu. |   
 `_isReady` | This is used to determine if the current item is ready (i.e. has been initialised). This needs to be set manually for custom components. For instance, this may be set to true post-render. | `false`
-`_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the course to screenreader users. | `true`
+`_isA11yCompletionDescriptionEnabled`   | Disables the hidden title label that describes the state of the course to screenreader users. | `true`
 
 ## ContentObjects Model Attributes  
 
@@ -65,7 +65,7 @@ Attribute | Description | Default value
 `_parent`   |  | `"course"`  
 `_siblings`   |  | `"contentObjects"`  
 `_children`   |  | `"contentObjects"`  
-`_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the menu/page to screenreader users. `_isOptional` contentObjects default to `false`| `true`
+`_isA11yCompletionDescriptionEnabled`   | Disables the hidden title label that describes the state of the menu/page to screenreader users. `_isOptional` contentObjects default to `false`| `true`
 `_onScreen`   | Attribute for attaching predefined animation to the contentObject when the element comes into view | See [documentation](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#_onscreen-documentation) below
 
 ## Article Model Attributes  
@@ -75,7 +75,7 @@ Attribute | Description | Default value
 `_parent`   |  | `"contentObjects"`  
 `_siblings`   |  | `"articles"`  
 `_children`   |  | `"blocks"`  
-`_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the article to screenreader users. `_isOptional` articles default to `false`| `true` 
+`_isA11yCompletionDescriptionEnabled`   | Disables the hidden title label that describes the state of the article to screenreader users. `_isOptional` articles default to `false`| `true` 
 `_onScreen`   | Attribute for attaching predefined animation to the article when the element comes into view | See [documentation](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#_onscreen-documentation) below
 
 ## Block Model Attributes  
@@ -85,7 +85,7 @@ Attribute | Description | Default value
 `_parent`   |  | `"articles"`  
 `_siblings`   |  | `"blocks"`  
 `_children`   |  | `"components"`  
-`_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the block to screenreader users. `_isOptional` blocks default to `false`| `true`
+`_isA11yCompletionDescriptionEnabled`   | Disables the hidden title label that describes the state of the block to screenreader users. `_isOptional` blocks default to `false`| `true`
 `_onScreen`   | Attribute for attaching predefined animation to the block when the element comes into view | See [documentation](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#_onscreen-documentation) below
 
 ## Component Model Attributes  
@@ -94,8 +94,8 @@ Attribute | Description | Default value
 --------- | ----------- | -------------
 `_parent`   |  | `"blocks"`  
 `_siblings`   |  | `"components"` 
-`_isA11yComponentDescriptionEnabled `   | Disables the hidden label that provides the component description to screenreader users. They appear under the component heading and are designed to help users understand how to interact with the user interface by providing a simple name and description of its behaviour. Labels are specified in the `_globals._component[componentName].ariaRegion` | `true`
-`_isA11yCompletionDescriptionEnabled `   | Disables the hidden title label that describes the state of the component to screenreader users. Useful if the component is of no interest to a screenreader user - such as an optional decorative graphic component. `_isOptional` components default to `false`| `true`
+`_isA11yComponentDescriptionEnabled`   | Disables the hidden label that provides the component description to screenreader users. They appear under the component heading and are designed to help users understand how to interact with the user interface by providing a simple name and description of its behaviour. Labels are specified in the `_globals._component[componentName].ariaRegion` | `true`
+`_isA11yCompletionDescriptionEnabled`   | Disables the hidden title label that describes the state of the component to screenreader users. Useful if the component is of no interest to a screenreader user - such as an optional decorative graphic component. `_isOptional` components default to `false`| `true`
 `_onScreen`   | Attribute for attaching predefined animation to the component when the element comes into view | See [documentation](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#_onscreen-documentation) below
 
 ## Question Model Attributes  
