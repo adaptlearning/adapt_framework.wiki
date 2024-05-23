@@ -103,11 +103,11 @@ Attribute | Description | Default value
 Attribute | Description | Default value 
 --------- | ----------- | -------------
 `_isQuestionType` | | `true`  
-`_shouldDisplayAttempts` | | `false`
-`_canShowModelAnswer` | | `true`
-`_canShowFeedback` | | `true`
-`_canShowMarking` | | `true`
-`_questionWeight` | | 
+`_shouldDisplayAttempts` | When set to `true`, the number of remaining attempts will be shown. | `false`
+`_canShowModelAnswer` | Allow the user to view the correct answer if they answer the question incorrectly. | `true`
+`_canShowFeedback` | Show feedback to the user after each submission. | `true`
+`_canShowMarking` | Setting this to `false` prevents ticks and crosses from being displayed on question completion. | `true`
+`_questionWeight` | When `_hasItemScoring` is `false`, this is the question score for a correct response. This number is used in calculations of the final score reported to the LMS. | 
 
 ## _onScreen documentation
 
