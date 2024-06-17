@@ -29,7 +29,7 @@ Attribute | Description | Default value
 `_isEnabled` | Controls the availability of the item. If ``_isEnabled`` is false, the item is disabled. | `true`
 `_isResetOnRevisit` | Determines if the item should be reset to its default values upon returning |  `false`
 `_isAvailable` | Controls whether the item is available in the course | `true`
-`_isHidden` | Controls the display of the item. If `_isHidden` is true, the item will not be displayed | `false`
+`_isHidden` | Controls the display of the item. When set to 'true', this is the equivalent of applying the CSS 'display:none'. When set to 'true' on a content object, the item will be hidden on a course's menu, provided that the menu supports this feature. | `false`
 `_isOptional` | If set to `true`, the user will not be required to complete the component in order to complete the course. The completion of the component will still be tracked, but it will be ignored during any completion calculations.  | `false`
 `_isVisible` | When set to 'false', this is the equivalent of applying the CSS 'visibility:hidden' | `true`
 `_isLocked` | Menus and other plug-ins can set its value using `_lockType`. Reference [Locking objects with '_isLocked' and '_lockType'](Locking-objects-with-'_isLocked'-and-'_lockType')| `false`
