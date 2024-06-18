@@ -4,7 +4,13 @@ The following covers Core question model functionality: [Feedback titles](https:
 
 ## Feedback titles
 
-Feedback titles tbc
+As of [v6.50.2](https://github.com/adaptlearning/adapt-contrib-core/releases/tag/v6.50.2), feedback titles that use the old style of `_feedback` object will work as follows:
+
+1. If `_feedback.altTitle` is set, this will be used as a title aria label. No visual title is displayed.
+2. If `_feedback.title` is set and `_feedback.altTitle` is _not_ set, a title is displayed with this value.
+3. If _neither_ `_feedback.title` nor `_feedback.altTitle` are set, a title is displayed with the _component_'s title.
+4. If none of the above are set, `_globals._accessibility.altFeedbackTitle` is used as an aria label and no visual title is displayed.
+5. Otherwise, no title is displayed or used as an aria label
 
 ***
 
