@@ -17,7 +17,7 @@ As of [v6.50.2](https://github.com/adaptlearning/adapt-contrib-core/releases/tag
 
 ## Feedback image support
 
-Support for feedback images was introduced in [v6.20.5](https://github.com/adaptlearning/adapt-contrib-core/releases/tag/v6.20.5). This behaviour is fully backward compatible if the old style of `_feedback` objects are used. The new style feedback can be used in the new AAT and if building by hand, it will not be supported in the classic AAT.
+Support for feedback images was introduced in [v6.20.5](https://github.com/adaptlearning/adapt-contrib-core/releases/tag/v6.20.5). This behaviour is fully backward compatible if the old style of `_feedback` objects are used. The new style feedback can be used in the new AAT when building by hand. It will not be supported in the classic AAT.
 
 Images mirror the question feedback text so there are `_feedback._correct`, `_feedback._partlyCorrectNotFinal`, `_feedback._partlyCorrectFinal`, `_feedback._incorrectNotFinal`, `_feedback._incorrectFinal` and for `_items[].feedback`.
 
