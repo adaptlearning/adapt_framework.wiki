@@ -1,1 +1,29 @@
-Page coming soon!
+Page under construction...
+
+# New and built-in behaviours
+
+### Adopted relative unit measurement (rem) instead of fixed (px)
+Rem units allow for dynamic scaling based on a single root font size and adjust proportionally. Giving greater flexibility over pixels. This is particularly beneficial for users who adjust their browser settings for larger text, as these units scale according to user-defined preferences.
+
+**Reference:** [WCAG 2.2 SC 1.4.4 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html)
+
+
+
+### Automated heading levels
+Aria levels are calculated dynamically, based upon the existence of a title on the defined parent and the offset through the tree. For example, if a component has no article or block title, its aria level will be calculated relative to the page heading level 1, this is as the block and article offsets are not applied.
+
+See: [Automated aria levels](https://github.com/adaptlearning/adapt-contrib-core/pull/146)
+
+**Reference:** [Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
+
+
+
+### Use `aria-disabled` instead of `<button disabled>`
+Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
+Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
+Note, developers will still need to use JavaScript to fully disable the functionality of the element while also changing the appearance of the element so sighted users know it is disabled via the `.is-disabled` class.
+
+See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/commit/31baa81d5b737e238f864ce6fc737faa686a8cfc#diff-e7703483d79b6df92241b9b485f4577530ecdfb9b3df40b02a10a97ea6b13150)
+
+**Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
+
