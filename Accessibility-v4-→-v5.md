@@ -8,6 +8,7 @@ Rem units allow for dynamic scaling based on a single root font size and adjust 
 
 **Reference:** [WCAG 2.2 SC 1.4.4 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html)
 
+***
 
 ## Headings
 ### Automated heading levels
@@ -17,6 +18,7 @@ See: [Automated aria levels](https://github.com/adaptlearning/adapt-contrib-core
 
 **Reference:** [Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
+***
 
 ## Navigation
 ### Navigation button order
@@ -35,6 +37,8 @@ See: [Navigation Button API](https://github.com/adaptlearning/adapt_framework/wi
 
 **Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
 
+***
+
 ## Use `aria-disabled` instead of `<button disabled>`
 Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
 Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
@@ -44,7 +48,7 @@ See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/
 
 **Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
 
-
+***
 
 ## Support user preference for motion
 Some users experience distraction or nausea from animated content. For example, if scrolling a page causes elements to move such as content transitioning into the page. When [_isPrefersReducedMotionEnabled](https://github.com/adaptlearning/adapt_framework/blob/70ac425b150177a9cd2516c9a9d7d60f816a4bcc/src/course/config.json#L28C8-L28C38) is enabled and _prefers-reduced-motion_ is set in the browser (user preference) an `is-prefers-reduced-motion` class is appended to the html tag.
@@ -53,6 +57,7 @@ See: [Animations in theme should use reduced motion media queries](https://githu
 
 **Reference:** [Using the CSS reduce-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39.html)
 
+***
 
 ## Support for semantic quotes
 It's important to ensure that the HTML used in Adapt is semantically correct to ensure the content is accessible to as many users as possible. Representing quotes with CSS styling alone is not identified by assistive tech. The text will read as any other body text on the page regardless how different the visual styling is. Adapt styling for `<blockquote>` and `<q>` was introduced to Vanilla and a brief explanation of some common HTML elements has been detailed on the [wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#semantic-html).
