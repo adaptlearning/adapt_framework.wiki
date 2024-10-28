@@ -28,6 +28,13 @@ See: [Navigation sorting order](https://github.com/adaptlearning/adapt_framework
 **Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
 
 
+### Navigation button labels
+As part of the [navigation button API](https://github.com/adaptlearning/adapt-contrib-core/pull/339), button labels were introduced to provide a text label based upon the button `aria-label`. Icons are a helpful tool to improve perception, but they aren't a replacement for text. Adding a visible text label makes the button’s purpose obvious.
+
+See: [Navigation Button API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-button-api) on the wiki
+
+**Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
+
 ## Perceivable
 ### Use `aria-disabled` instead of `<button disabled>`
 Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
