@@ -59,6 +59,11 @@ See: [Animations in theme should use reduced motion media queries](https://githu
 
 ***
 
+## Updated focus to focus-visible
+Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
+
+See: [MDN :focus vs :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#focus_vs_focus-visible), [Updated focus to focus-visible](https://github.com/adaptlearning/adapt-contrib-core/pull/274)
+
 ## Support for semantic quotes
 It's important to ensure that the HTML used in Adapt is semantically correct to ensure the content is accessible to as many users as possible. Representing quotes with CSS styling alone is not identified by assistive tech. The text will read as any other body text on the page regardless how different the visual styling is. Adapt styling for `<blockquote>` and `<q>` was introduced to Vanilla and a brief explanation of some common HTML elements has been detailed on the [wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#semantic-html).
 
