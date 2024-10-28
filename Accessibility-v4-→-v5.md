@@ -2,13 +2,14 @@ Page under construction...
 
 # New and built-in behaviours
 
+## Scalability
 ### Adopted relative unit measurement (rem) instead of fixed (px)
 Rem units allow for dynamic scaling based on a single root font size and adjust proportionally. Giving greater flexibility over pixels. This is particularly beneficial for users who adjust their browser settings for larger text, as these units scale according to user-defined preferences.
 
 **Reference:** [WCAG 2.2 SC 1.4.4 Resize Text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html)
 
 
-
+## Headings
 ### Automated heading levels
 Aria levels are calculated dynamically, based upon the existence of a title on the defined parent and the offset through the tree. For example, if a component has no article or block title, its aria level will be calculated relative to the page heading level 1, this is as the block and article offsets are not applied.
 
@@ -17,7 +18,7 @@ See: [Automated aria levels](https://github.com/adaptlearning/adapt-contrib-core
 **Reference:** [Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
 
-
+## Navigation
 ### Navigation button order
 
 Button order was introduced to ensure the DOM order matches the visual order of the navigation bar. This also gives flexibility in the visual display of the navigation bar. The sorting order can be configured per course.
@@ -27,7 +28,7 @@ See: [Navigation sorting order](https://github.com/adaptlearning/adapt_framework
 **Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
 
 
-
+## Perceivable
 ### Use `aria-disabled` instead of `<button disabled>`
 Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
 Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
