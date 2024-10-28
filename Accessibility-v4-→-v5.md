@@ -37,3 +37,13 @@ See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/
 
 **Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
 
+
+
+### Support for semantic quotes
+It's important to ensure that the HTML used in Adapt is semantically correct to ensure the content is accessible to as many users as possible. Representing quotes with CSS styling alone is not identified by assistive tech. The text will read as any other body text on the page regardless how different the visual styling is. Adapt styling for `<blockquote>` and `<q>` was introduced to Vanilla and a brief explanation of some common HTML elements has been detailed on the [wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#semantic-html).
+
+See: [Making quotes semantic to encourage inclusive design](https://github.com/adaptlearning/adapt-contrib-vanilla/issues/351), [Semantic HTML Quotation](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#quotation) on the wiki
+
+**Reference:** [Using semantic markup to mark emphasized or special text](https://www.w3.org/TR/WCAG20-TECHS/H49.html)
+
+
