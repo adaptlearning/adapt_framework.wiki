@@ -37,6 +37,13 @@ See: [Navigation Button API](https://github.com/adaptlearning/adapt_framework/wi
 
 **Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
 
+
+
+### Skip to main content
+Added the ability to skip to menu or page main content bypassing the navigation bar. Focus is directed to the main content with the first focusable element typically being the menu or page title.
+
+**Reference:** [Adding a link at the top of each page that goes directly to the main content area](https://www.w3.org/TR/WCAG20-TECHS/G1.html)
+
 ***
 
 ## Use `aria-disabled` instead of `<button disabled>`
