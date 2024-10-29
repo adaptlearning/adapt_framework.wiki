@@ -71,7 +71,7 @@ See: [heading.hbs example](https://github.com/adaptlearning/adapt-contrib-core/b
 
 ***
 
-## Updated focus to focus-visible
+## Visible focus
 Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
 
 See: [MDN :focus vs :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#focus_vs_focus-visible), [Updated focus to focus-visible](https://github.com/adaptlearning/adapt-contrib-core/pull/274)
