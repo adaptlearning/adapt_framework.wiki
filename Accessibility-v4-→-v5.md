@@ -86,3 +86,9 @@ Note, developers will still need to use JavaScript to fully disable the function
 See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/commit/31baa81d5b737e238f864ce6fc737faa686a8cfc#diff-e7703483d79b6df92241b9b485f4577530ecdfb9b3df40b02a10a97ea6b13150)
 
 **Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
+
+***
+
+## Tab wrapping
+When a modal popup, such as Notify or Drawer, is displayed, tabbing should work the same as it does for pages, in that the focus should circle around the browser UI when you leave the bottom of the content. `tabindex="0"` was added to `{{{a11y_wrap_focus}}}` to return focus to the first focusable element within the modal popup. 
+
