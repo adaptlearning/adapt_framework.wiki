@@ -1,6 +1,6 @@
 Page under construction...
 
-# New and built-in behaviours
+# New built-in behaviours
 
 ## Scalability
 ### Adopted relative unit measurement (rem) instead of fixed (px)
@@ -46,17 +46,6 @@ Added the ability to skip to menu or page main content bypassing the navigation 
 
 ***
 
-## Use `aria-disabled` instead of `<button disabled>`
-Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
-Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
-Note, developers will still need to use JavaScript to fully disable the functionality of the element while also changing the appearance of the element so sighted users know it is disabled via the `.is-disabled` class.
-
-See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/commit/31baa81d5b737e238f864ce6fc737faa686a8cfc#diff-e7703483d79b6df92241b9b485f4577530ecdfb9b3df40b02a10a97ea6b13150)
-
-**Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
-
-***
-
 ## Support user preference for motion
 Some users experience distraction or nausea from animated content. For example, if scrolling a page causes elements to move such as content transitioning into the page. When [_isPrefersReducedMotionEnabled](https://github.com/adaptlearning/adapt_framework/blob/70ac425b150177a9cd2516c9a9d7d60f816a4bcc/src/course/config.json#L28C8-L28C38) is enabled and _prefers-reduced-motion_ is set in the browser (user preference) an `is-prefers-reduced-motion` class is appended to the html tag.
 
@@ -66,11 +55,6 @@ See: [Animations in theme should use reduced motion media queries](https://githu
 
 ***
 
-## Updated focus to focus-visible
-Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
-
-See: [MDN :focus vs :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#focus_vs_focus-visible), [Updated focus to focus-visible](https://github.com/adaptlearning/adapt-contrib-core/pull/274)
-
 ## Support for semantic quotes
 It's important to ensure that the HTML used in Adapt is semantically correct to ensure the content is accessible to as many users as possible. Representing quotes with CSS styling alone is not identified by assistive tech. The text will read as any other body text on the page regardless how different the visual styling is. Adapt styling for `<blockquote>` and `<q>` was introduced to Vanilla and a brief explanation of some common HTML elements has been detailed on the [wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#semantic-html).
 
@@ -79,3 +63,26 @@ See: [Making quotes semantic to encourage inclusive design](https://github.com/a
 **Reference:** [Using semantic markup to mark emphasized or special text](https://www.w3.org/TR/WCAG20-TECHS/H49.html)
 
 
+# Updated and improved built-in behaviours
+## Heading attribute helper
+The heading attribute helper `{{a11y_attrs_heading}}` was deprecated in favour of `{{a11y_aria_level}}` as it's clearer for the handlebars. The helper produces the `role` and default heading level attribute for an element. The default heading level is taken from the map in _config.json_: `_accessibility._ariaLevels`. An absolute value would be "1" or "2" etc. A relative increment would be "@page+1" or "@block+1" (as per [Automated heading levels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility-v4-%E2%86%92-v5/_edit#automated-heading-levels) above). They are calculated from ancestor values, respecting both `_ariaLevel` overrides and not incrementing for missing `displayTitle` values.
+
+See: [heading.hbs example](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/templates/heading.hbs#L3C79-L3C119)
+
+***
+
+## Updated focus to focus-visible
+Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
+
+See: [MDN :focus vs :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#focus_vs_focus-visible), [Updated focus to focus-visible](https://github.com/adaptlearning/adapt-contrib-core/pull/274)
+
+***
+
+## Disabled buttons
+Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
+Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
+Note, developers will still need to use JavaScript to fully disable the functionality of the element while also changing the appearance of the element so sighted users know it is disabled via the `.is-disabled` class.
+
+See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/commit/31baa81d5b737e238f864ce6fc737faa686a8cfc#diff-e7703483d79b6df92241b9b485f4577530ecdfb9b3df40b02a10a97ea6b13150)
+
+**Reference:** https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-disabled, https://css-tricks.com/making-disabled-buttons-more-inclusive/
