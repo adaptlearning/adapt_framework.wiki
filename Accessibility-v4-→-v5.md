@@ -16,7 +16,7 @@ Aria levels are calculated dynamically, based upon the existence of a title on t
 
 See: [Automated aria levels](https://github.com/adaptlearning/adapt-contrib-core/pull/146)
 
-**Reference:** [Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
+**Reference:** [WCAG Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
 
 ***
 
@@ -27,7 +27,7 @@ Button order was introduced to ensure the DOM order matches the visual order of 
 
 See: [Navigation sorting order](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-sorting-order) on the wiki
 
-**Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
+**Reference:** [WCAG C27: Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
 
 
 ### Navigation button labels
@@ -35,14 +35,11 @@ As part of the [navigation button API](https://github.com/adaptlearning/adapt-co
 
 See: [Navigation Button API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-button-api) on the wiki
 
-**Reference:** [Making the DOM order match the visual order](https://www.w3.org/TR/WCAG20-TECHS/C27.html)
-
-
 
 ### Skip to main content
 Added the ability to skip to menu or page main content bypassing the navigation bar. Focus is directed to the main content with the first focusable element typically being the menu or page title.
 
-**Reference:** [Adding a link at the top of each page that goes directly to the main content area](https://www.w3.org/TR/WCAG20-TECHS/G1.html)
+**Reference:** [WCAG G1: Adding a link at the top of each page that goes directly to the main content area](https://www.w3.org/TR/WCAG20-TECHS/G1.html)
 
 ***
 
@@ -58,7 +55,7 @@ Some users experience distraction or nausea from animated content. For example, 
 
 See: [Animations in theme should use reduced motion media queries](https://github.com/adaptlearning/adapt-contrib-vanilla/issues/386)
 
-**Reference:** [Using the CSS reduce-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39.html)
+**Reference:** [WCAG C39: Using the CSS reduce-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39.html)
 
 ***
 
@@ -67,7 +64,7 @@ It's important to ensure that the HTML used in Adapt is semantically correct to 
 
 See: [Making quotes semantic to encourage inclusive design](https://github.com/adaptlearning/adapt-contrib-vanilla/issues/351), [Semantic HTML Quotation](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML#quotation) on the wiki
 
-**Reference:** [Using semantic markup to mark emphasized or special text](https://www.w3.org/TR/WCAG20-TECHS/H49.html)
+**Reference:** [WCAG H49: Using semantic markup to mark emphasized or special text](https://www.w3.org/TR/WCAG20-TECHS/H49.html)
 
 
 # Updated and improved built-in behaviours
