@@ -50,6 +50,14 @@ See: [Adds ariaQuestion field to JSON default settings](https://github.com/adapt
 
 ***
 
+## Allow question answer buttons to be keyboard and screen reader accessible
+
+Used by _ButtonsView_ to retrieve question-specific user answer / correct answer text when question `_canShowModelAnswer` is enabled. When the learner selects the 'show correct answer' / 'hide correct answer' button, a 'live region' gets updated containing the user answer / correct answer `aria-label` text. Prior to this, the button was inaccessible but still enabled for visual users with question-specific user answer / correct answer provided by marking only (ticks and crosses displayed on answer options). 
+
+See: [Allow correct answer/hide correct answer buttons to be keyboard/screen reader accessible](https://github.com/adaptlearning/adapt_framework/pull/3051)
+
+***
+
 ## Support user preference for motion
 Some users experience distraction or nausea from animated content. For example, if scrolling a page causes elements to move such as content transitioning into the page. When [_isPrefersReducedMotionEnabled](https://github.com/adaptlearning/adapt_framework/blob/70ac425b150177a9cd2516c9a9d7d60f816a4bcc/src/course/config.json#L28C8-L28C38) is enabled and _prefers-reduced-motion_ is set in the browser (user preference) an `is-prefers-reduced-motion` class is appended to the html tag.
 
