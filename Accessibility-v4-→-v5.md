@@ -83,6 +83,14 @@ See: [heading.hbs example](https://github.com/adaptlearning/adapt-contrib-core/b
 
 ***
 
+## Heading completion settings
+- model: `_disableAccessibilityState` replaced by `_isA11yCompletionDescriptionEnabled`.
+- model: `_isA11yCompletionDescriptionEnabled: true` Will cause the HeadingView to render the completion description that describes the state of the course to assistive tech.
+
+See: [Add _isA11yCompletionDescriptionEnabled to schema and remove legacy _disableAccessibilityState](https://github.com/adaptlearning/adapt-contrib-core/pull/460)
+
+***
+
 ## Visible focus
 Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
 
