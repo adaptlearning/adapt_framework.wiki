@@ -1,5 +1,3 @@
-Page under construction...
-
 # New built-in behaviours
 
 ## Scalability
@@ -43,7 +41,7 @@ Added the ability to skip to menu or page main content bypassing the navigation 
 
 ***
 
-## ariaQuestion field introduced across question components
+## ARIA question field introduced across question components
 When focusing on a question group or radiogroup, reading the component `displayTitle`, `body` & `instruction` in reference to the question options is too verbose. The `ariaQuestion` field provides the option to specify a succinct `aria-label` for the question with the original `aria-labelledby` as a fallback.
 
 See: [Adds ariaQuestion field to JSON default settings](https://github.com/adaptlearning/adapt_framework/pull/3354)
@@ -90,15 +88,24 @@ See: [heading.hbs example](https://github.com/adaptlearning/adapt-contrib-core/b
 See: [Add _isA11yCompletionDescriptionEnabled to schema and remove legacy _disableAccessibilityState](https://github.com/adaptlearning/adapt-contrib-core/pull/460)
 
 ***
+## Focus control
+### Readability, focus and seeking forward
+The Adapt Framework has two functions to aid in the allocation of focus, both of which seek forward in the document and assess the readability of elements as they go.
 
-## Visible focus
+[`a11y.focusFirst($element)`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L725) Assigns focus to either the specified element if it is readable or the next readable element. This replaces the deprecated `$("selector").focusOrNext()`.
+
+[`a11y.findFirstReadable($element)`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L725) Assigns focus to the first readable element after the specified element. This replaces the deprecated `$("selector").focusNext()`.
+
+These behaviours allow us to more loosely move the screen reader cursor and focus, relying on Adapt Framework to handle the correct allocation for us.
+
+### Visible focus
 Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
 
 See: [MDN :focus vs :focus-visible](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#focus_vs_focus-visible), [Updated focus to focus-visible](https://github.com/adaptlearning/adapt-contrib-core/pull/274)
 
-***
+### Self-disabling buttons
+The Adapt Framework occasionally makes use of functionality we call a 'self-disabling button'. The Submit button used in question components is a good example of this.
 
-## Disabled buttons
 Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
 Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
 Note, developers will still need to use JavaScript to fully disable the functionality of the element while also changing the appearance of the element so sighted users know it is disabled via the `.is-disabled` class.
