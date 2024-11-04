@@ -116,6 +116,16 @@ See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/
 
 ***
 
-## Tab wrapping
+## Popups
+With browsers and screen readers there are two ways of navigating to content under a modal popup: via tabbing and via the screen reader cursor.
+
+### Content restrictions
+To prevent users from accessing content outside of the modal popups, Adapt Framework can restrict both the tabbing and screen reader cursor, isolating the user to just the popup content.
+
+[`a11y.popupOpened($element)`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L876) restricts the tabbing and screen reader access to just the element provided. This replaces the deprecated `Adapt.trigger("popup:opened", $popupElement)`.
+
+[`a11y.popupClosed($target)`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L887) reverts the tabbing and screen reader access and moves the focus to the element provided. This replaces the deprecated `Adapt.trigger("popup:closed", $focusTarget)`.
+
+### Tab wrapping
 When a modal popup, such as Notify or Drawer, is displayed, tabbing should work the same as it does for pages, in that the focus should circle around the browser UI when you leave the bottom of the content. `tabindex="0"` was added to `{{{a11y_wrap_focus}}}` to return focus to the first focusable element within the modal popup. 
 
