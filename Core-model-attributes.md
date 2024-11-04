@@ -105,6 +105,7 @@ Attribute | Description | Default value
 `_isQuestionType` | Indicates if the component type is a question. | `true`  
 `_shouldDisplayAttempts` | When set to `true`, the number of remaining attempts will be shown. | `false`
 `_canShowModelAnswer` | Allow the user to view the correct answer if they answer the question incorrectly. | `true`
+`_canShowCorrectness ` | Instead of `_canShowModelAnswer`, this replaces the associated toggle button and displays correctness directly on the component.| `false`
 `_canShowFeedback` | Show feedback to the user after each submission. | `true`
 `_canShowMarking` | Setting this to `false` prevents ticks and crosses from being displayed on question completion. | `true`
 `_questionWeight` | When `_hasItemScoring` is `false`, this is the question score for a correct response. This number is used in calculations of the final score reported to the LMS. | 
