@@ -72,6 +72,14 @@ See: [Making quotes semantic to encourage inclusive design](https://github.com/a
 
 **Reference:** [WCAG H49: Using semantic markup to mark emphasized or special text](https://www.w3.org/TR/WCAG20-TECHS/H49.html)
 
+***
+
+## Error message when no input provided for question
+For question components, the submit button is now disabled until the learner makes a selection. 
+Note: If you prefer the old behaviour, you can use the [instructionError plugin](https://github.com/adaptlearning/adapt-contrib-instructionError) to restore it and display an error reiterating the question instructions on an invalid submission.
+
+See: [Error message when no input provided for question](https://github.com/adaptlearning/adapt_framework/issues/2812)
+
 
 # Updated and improved built-in behaviours
 ## Heading attribute helper
