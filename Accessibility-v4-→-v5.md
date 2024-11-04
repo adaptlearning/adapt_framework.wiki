@@ -46,6 +46,13 @@ Added the ability to skip to menu or page main content bypassing the navigation 
 
 ***
 
+## ariaQuestion field introduced across question components
+When focusing on a question group or radiogroup, reading the component `displayTitle`, `body` & `instruction` in reference to the question options is too verbose. The `ariaQuestion` field provides the option to specify a succinct `aria-label` for the question with the original `aria-labelledby` as a fallback.
+
+See: [Adds ariaQuestion field to JSON default settings](https://github.com/adaptlearning/adapt_framework/pull/3354)
+
+***
+
 ## Support user preference for motion
 Some users experience distraction or nausea from animated content. For example, if scrolling a page causes elements to move such as content transitioning into the page. When [_isPrefersReducedMotionEnabled](https://github.com/adaptlearning/adapt_framework/blob/70ac425b150177a9cd2516c9a9d7d60f816a4bcc/src/course/config.json#L28C8-L28C38) is enabled and _prefers-reduced-motion_ is set in the browser (user preference) an `is-prefers-reduced-motion` class is appended to the html tag.
 
