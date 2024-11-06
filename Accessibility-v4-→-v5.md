@@ -113,9 +113,9 @@ The Adapt Framework has two functions to aid in the allocation of focus, both of
 
 Adapt will automatically focus next if the active element triggers a [blur](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L35) event due to becoming visibility hidden, display none or becoming disabled using the disabled attributes. This is controlled via _config.json:_`_accessibility._options._isFocusNextOnDisabled`.
 
-[Force focus](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L87-L93) for screen readers when <kbd>space</kbd> or <kbd>enter</kbd> keys pressed. Screen readers can send a click event without causing focus to happen in some circumstances. This is controlled via _config.json:_`_accessibility._options._isFocusOnClickEnabled`.
+[Force focus](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L87-L93) for screen readers when <kbd>space</kbd> or <kbd>enter</kbd> keys pressed. Screen readers can send a click event without causing focus to happen in some circumstances. This is controlled via _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is disabled by default.
 
-Add a small [delay](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L95-L100) to each click to allow screen readers to process focus. This is controlled via _config.json:_`_accessibility._options._isFocusOnClickEnabled`.
+Add a small [delay](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L95-L100) to each click to allow screen readers to process focus. This is controlled mostly by _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is disabled by default.
 
 These behaviours allow us to more loosely move the screen reader cursor and focus, relying on Adapt Framework to handle the correct allocation for us.
 
