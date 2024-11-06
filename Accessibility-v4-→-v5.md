@@ -93,6 +93,13 @@ See: [Error message when no input provided for question](https://github.com/adap
 
 
 # Updated and improved built-in behaviours
+## Creating invisible labels
+The `aria-label` and `aria-labbelledby` attributes only work on [interactive, focusable content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content). Instead, the [`.aria-label`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/less/core/accessibility.less#L9-L25) class is used on span elements to create invisible labels, available to screen readers only.
+
+`<span class='aria-label'>label text<span>`
+
+***
+
 ## Heading attribute helper
 The heading attribute helper `{{a11y_attrs_heading}}` was deprecated in favour of `{{a11y_aria_level}}` as it's clearer for the handlebars. The helper produces the `role` and default heading level attribute for an element. The default heading level is taken from the map in _config.json_: `_accessibility._ariaLevels`. An absolute value would be "1" or "2" etc. A relative increment would be "@page+1" or "@block+1" (as per [Automated heading levels](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility-v4-%E2%86%92-v5/_edit#automated-heading-levels) above). They are calculated from ancestor values, respecting both `_ariaLevel` overrides and not incrementing for missing `displayTitle` values.
 
