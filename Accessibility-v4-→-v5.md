@@ -93,10 +93,12 @@ See: [Error message when no input provided for question](https://github.com/adap
 
 
 # Updated and improved built-in behaviours
-## Creating invisible labels
+## Invisible labels
 The `aria-label` and `aria-labbelledby` attributes only work on [interactive, focusable content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content). Instead, the [`.aria-label`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/less/core/accessibility.less#L9-L25) class is used on span elements to create invisible labels, available to screen readers only.
 
 `<span class='aria-label'>label text<span>`
+
+Including html markup in labels can cause some unexpected reading. Often the screen reader will read the html markup as content announcing each character. To prevent this, [`a11y.normalize`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L799-L810) is used to convert html to text. This remove all html encoded characters, such as `&apos;`.
 
 ***
 
@@ -128,7 +130,7 @@ Adapt will automatically focus next if the active element triggers a [blur](http
 
 Add a small [delay](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L95-L100) to each click to allow screen readers to process focus. This is controlled mostly by _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is disabled by default.
 
-These behaviours allow us to more loosely move the screen reader cursor and focus, relying on Adapt Framework to handle the correct allocation for us.
+These behaviours allow us to more loosely move the screen reader cursor and focus, relying on Adapt Framework to handle the correct allocation for us. See _a11y.js_ for further `_accessibility._options` [defaults](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L22-L38).
 
 ### Visible focus
 Rather than relying on [keyboard detection](https://github.com/adaptlearning/adapt-contrib-core/blob/master/js/a11y/keyboardFocusOutline.js), `:focus-visible` is used instead. The `:focus` pseudo-class always matches the currently-focused element and displays a visible focus ring, which some consider obtrusive. The `:focus-visible` pseudo-class only matches the focused element if the user needs to be informed where the focus currently is. The `:focus-visible` pseudo-class respects user agents' selective focus indication behaviour while still allowing focus indicator customisation.
