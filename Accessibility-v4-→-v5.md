@@ -111,6 +111,8 @@ The Adapt Framework has two functions to aid in the allocation of focus, both of
 
 [`a11y.focusNext($element)`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L709) Assigns focus to the first readable element after the specified element. This replaces the deprecated `$("selector").focusNext()`.
 
+Adapt will automatically focus next if the active element triggers a [blur](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L35) event due to becoming visibility hidden, display none or becoming disabled using the disabled attributes. This is controlled via _config.json:_`_accessibility._options._isFocusNextOnDisabled`
+
 These behaviours allow us to more loosely move the screen reader cursor and focus, relying on Adapt Framework to handle the correct allocation for us.
 
 ### Visible focus
