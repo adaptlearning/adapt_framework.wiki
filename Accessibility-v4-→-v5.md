@@ -125,7 +125,8 @@ The Adapt Framework occasionally makes use of functionality we call a 'self-disa
 
 Using `aria-disabled` improves discoverability as buttons will not be removed from the focus order of the page. Instead, it signals to assistive tech that a button is disabled whilst reading any associated label, for example “Submit button, unavailable”.
 Disabled buttons using the disabled attribute are typically ignored by assistive tech meaning a user won't be aware a button exists until it becomes available whilst the button is visually available to a sighted user.
-Note, developers will still need to use JavaScript to fully disable the functionality of the element while also changing the appearance of the element so sighted users know it is disabled via the `.is-disabled` class.
+
+Note, Adapt automatically cancels click events on `aria-disabled` elements but developers will need to change the appearance of elements so sighted users know they are disabled. This should be done via the `.is-disabled` class.
 
 See: [Switch from disabled to aria-disabled for ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/commit/31baa81d5b737e238f864ce6fc737faa686a8cfc#diff-e7703483d79b6df92241b9b485f4577530ecdfb9b3df40b02a10a97ea6b13150)
 
