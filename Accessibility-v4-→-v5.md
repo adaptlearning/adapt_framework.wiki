@@ -21,6 +21,8 @@ Rem units allow for dynamic scaling based on a single root font size and adjust 
 ### Automated heading levels
 Aria levels are calculated dynamically, based upon the existence of a title on the defined parent and the offset through the tree. For example, if a component has no article or block title, its aria level will be calculated relative to the page heading level 1, this is as the block and article offsets are not applied.
 
+[`a11y.ariaLevel`](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y.js#L187) calculates the `aria-level` of a heading. Default levels come from _config.json:_`_accessibility._ariaLevels` attribute names. These are: "menu", "menuGroup", "menuItem", "page", "article", "block", "component", "componentItem" and "notify".
+
 See: [Automated aria levels](https://github.com/adaptlearning/adapt-contrib-core/pull/146)
 
 **Reference:** [WCAG Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/)
@@ -115,7 +117,7 @@ The Adapt Framework has two functions to aid in the allocation of focus, both of
 
 Adapt will automatically focus next if the active element triggers a [blur](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L35) event due to becoming visibility hidden, display none or becoming disabled using the disabled attributes. This is controlled via _config.json:_`_accessibility._options._isFocusNextOnDisabled`.
 
-[Force focus](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L87-L93) for screen readers when <kbd>space</kbd> or <kbd>enter</kbd> keys pressed. Screen readers can send a click event without causing focus to happen in some circumstances. This is controlled via _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is disabled by default.
+[Force focus](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L87-L93) for screen readers when <kbd>space</kbd> or <kbd>enter</kbd> keys pressed. Screen readers can send a click event without causing focus to happen in some circumstances. This is controlled via _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is enabled by default.
 
 Add a small [delay](https://github.com/adaptlearning/adapt-contrib-core/blob/89a0421ba06e127bfb0b5825a2bd7e839e06d49b/js/a11y/browserFocus.js#L95-L100) to each click to allow screen readers to process focus. This is controlled mostly by _config.json:_`_accessibility._options._isFocusOnClickEnabled` and is disabled by default.
 
