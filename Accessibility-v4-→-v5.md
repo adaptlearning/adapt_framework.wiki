@@ -1,3 +1,10 @@
+# What has changed?
+The development of Adapt v5 has continued focus on ensuring both the framework and core suite of Adapt plugins meet the WCAG criteria. Whilst some of the development has been addressing failed criteria, accessibility in Adapt is constantly being improved. This is largely due to learners, clients, external auditors and accessibility specialists providing valuable feedback on courses authored in Adapt.
+
+Aside from the built-in behaviours covered below, there's been a multitude of plugin updates. From enhanced ARIA, to setting default accessible labels and configurations to provide the most accessible experience. Reducing the setup and knowledge required of the content author.
+
+***
+
 # New built-in behaviours
 
 ## Scalability
