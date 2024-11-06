@@ -98,7 +98,7 @@ See: [heading.hbs example](https://github.com/adaptlearning/adapt-contrib-core/b
 
 ## Heading completion settings
 - model: `_disableAccessibilityState` replaced by `_isA11yCompletionDescriptionEnabled`.
-- model: `_isA11yCompletionDescriptionEnabled: true` Will cause the HeadingView to render the completion description that describes the state of the course to assistive tech.
+- model: `_isA11yCompletionDescriptionEnabled: true` Will cause each HeadingView to render the completion description that describes the state of the content part (menu item, component, etc) to assistive tech.
 
 See: [Add _isA11yCompletionDescriptionEnabled to schema and remove legacy _disableAccessibilityState](https://github.com/adaptlearning/adapt-contrib-core/pull/460)
 
