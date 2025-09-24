@@ -11,4 +11,5 @@ Leave the alt text empty (`"alt": ""`) if the image does not contribute signific
 + ***Don’t* use phrases “image of…” or “graphic of…”** etc. It's already assumed your alt text is referring to an image, so there's no need to specify it.
 
 ## Further resources and examples of alt text use cases
++ https://www.bbc.co.uk/gel/features/about-text-descriptions
 + https://webaim.org/techniques/alttext/
