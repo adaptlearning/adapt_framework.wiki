@@ -1,8 +1,13 @@
-The Adapt framework and core plugins meet WAI AA accessibility standards. Below are some helpful links relating to accessibility in Adapt.
+The Adapt framework and core plugins are developed to align with the W3C's Web Accessibility Initiative (WAI) to make web content accessible to a broad audience, including people with disabilities. 
 
-* [[Accessibility-v3]]
-* [[Accessibility v3 → v4]]
+Below are some helpful links relating to accessibility in Adapt.
+
 * [[Accessibility v4 → v5]]
+* [[Accessibility v3 → v4]]
+* [[Accessibility-v3]]
+* [[Providing good alt text]]
 * [[Aria Labels]]
 * [[ARIA Roles and Labels]]
 * [[Globals and ARIA Labels]]
+
+ 
