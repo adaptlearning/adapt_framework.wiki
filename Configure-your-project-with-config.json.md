@@ -40,6 +40,10 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**_duration** (number):  Specifies the number of milliseconds it will take for the Drawer to open or close.
 
+>**_position** (string): Where the Drawer appears. Options include `auto` (default), `left` and `right`.
+
+>**_iconClass** (string): CSS class name to be applied to the drawer sidebar icon. Defaults to `icon-list`.
+
 **_spoor** (object): Adapt's [**Spoor** extension](https://github.com/adaptlearning/adapt-contrib-spoor) provides course tracking functionality. Its attributes are detailed in its [README](https://github.com/adaptlearning/adapt-contrib-spoor).  
 
 **_disableAnimationFor** (string array): A comma separated list of jQuery selectors that could match on the HTML tag. A match allows core modules and other plug-ins to employ alternative styles for those browsers that do not support common animation techniques. Typical strings include `".ie8"` ([*index.html*](https://github.com/adaptlearning/adapt_framework/blob/master/src/index.html)), and `".iPhone.version-7\\.0"` ([*src/core/js/device.js*](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/device.js)). 
