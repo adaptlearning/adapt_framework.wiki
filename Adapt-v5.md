@@ -45,4 +45,4 @@ Spacing and indentation has been made consistent throughout Adapt files using tw
 
 ### Vanilla theme
 
-Styling has largely been confined to the theme, where rem has been continued and the considerable variable abstractions have been removed. The theme folder structure has also been refactored to reflect core and that of the plugins, with styling redundancy (e.g., theme plugin less files that had been copied directly from the plugins) removed.
+Styling has largely been confined to the theme, where rem has been continued and the considerable variable abstractions have been removed. The theme Less [folder structure](https://github.com/adaptlearning/adapt-contrib-vanilla/tree/master/less) has also been refactored to reflect core and that of the plugins, with styling redundancy (e.g., theme plugin less files that had been copied directly from the plugins) removed.
