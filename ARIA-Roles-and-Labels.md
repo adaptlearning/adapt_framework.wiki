@@ -1,80 +1,37 @@
-Accessibility settings/preferences are intended to help users with visual or motor impairments access Adapt courses.
-
-## Landmarks in Adapt
-
-### ARIA Landmark Roles
-
-Landmarks help assistive technology users orient themselves to a page and help them navigate easily to various sections. Landmarks are attributes you can add to elements in your page to define areas like the main content or a navigation region.
-
-We can define parts of a page using 'roles'. This allows screen reader users the ability to easily jump from one section to another and know where they are going.
-
-Roles provide semantic information therefore these attributes should not be placed on elements that already have semantic meaning. They should only be placed on `<div>` and `<span>` elements. 
-
-    <div class="menu-container" role="menu">
-	<div class='menu-container-inner'>
-		{{#if title}}
-		<div class="menu-title">
-			<h1 class="menu-title-inner">
-				{{{title}}}
-			</h1>
-		</div>
-		{{/if}}
-		{{#if body}}
-		<div class="menu-body">
-			<div class="menu-body-inner">
-				{{{body}}}
-			</div>
-		</div>
-		{{/if}}
-	</div>
-    </div>
+ARIA (Accessible Rich Internet Applications) is a set of attributes defined by the W3C that help make dynamic web content and advanced UI components more accessible to people using assistive technologies like screen readers. ARIA defines semantics that can be applied to elements, with these divided into roles (defining a type of user interface element) and states and properties that are supported by a role.
 
 
-###Definition of Roles 
+## ARIA attributes
 
-**alert** - A message with important, and usually time-sensitive, information.
+### Roles
+Roles define what an element is and support interaction in a way that is consistent with user expectation. They also provide a way to determine the structure of a page such as main content (`role="main"`) or a navigation region (`role="navigation"`), enabling assistive technology users to orientate themselves and navigate easily to various sections. For example, being able to navigate content by headings using [screen reader navigation commands](https://dequeuniversity.com/screenreaders/survival-guide#desktop-survival-guide-shortcut-keys).
 
-**alertdialog** - A type of dialog that contains an alert message, where initial focus goes to an element within the dialog as with 'notify' pop-ups. 
+ARIA roles are added to HTML elements using `role="role type"`, where _role type_ is the name of a role in the ARIA specification. For example, `role="button"`. Some roles require the inclusion of associated ARIA states and properties.
 
-**button** - An input that allows for user-triggered actions when clicked or pressed.
+By default, many semantic elements in HTML have a role. For example, `<input type="radio">` has the "radio" role. Roles should not be placed on elements that already have semantic meaning. They should only be placed on non-semantic elements,`<div>` and `<span>` elements where semantic meaning is lacking. 
 
-**checkbox** - A checkable input.
+**Reference**: [ARIA role types](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles#aria_role_types), [Using ARIA: Roles, states, and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Techniques)
 
-**complementary** - A supporting section of the document, designed to be complementary to the main content yet treated as a navigational landmark such as 'drawer'.
+### States and Properties
+States and properties are used to communicate dynamic changes in content. Use cases in Adapt include:
 
-**dialog** - An application window that is designed to interrupt the current processing of an application in order to prompt the user to enter information or require a response such as 'tutor' extension.
+`aria-expanded="true"` used to identify collapsable content, for example [Accordion body](https://github.com/adaptlearning/adapt-contrib-accordion/blob/b24a9ecdb0f3847eaf4e338fdffcf7c36f2cc83a/templates/accordion.jsx#L53) and [Media transcripts](https://github.com/adaptlearning/adapt-contrib-media/blob/18292c5f5ead1c490c8b261bbb79104df4badbbc/templates/media.hbs#L58). 
 
-**document** - Information that is declared as document content, as opposed to a web application. Used for media component transcript.
+`aria-haspopup="dialog"` identifies buttons that trigger an interactive popup to display, for example the [navigation drawer button](https://github.com/adaptlearning/adapt-contrib-core/blob/82dee957e2592875a6efa62055d8cf4168e69706/templates/nav.hbs#L23) or a [Hotgraphic pin](https://github.com/adaptlearning/adapt-contrib-hotgraphic/blob/9799722c9c2d3c0b013345bdc673fbd20ab867b4/templates/hotgraphicLayoutPins.jsx#L72).
 
-**heading** - A heading for a section of the page.
+**Reference**: [MDN ARIA states and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)
 
-**link** - An interactive reference to an internal or external resource that, when activated, causes the user agent to navigate to that resource.
+### Live Regions
+Simple content changes which are not interactive should be marked as live regions. A live region is explicitly denoted using the `aria-live` attribute. These announce updates without changing focus.
 
-**main** - The main content of the page. There should only be one 'main' landmark per page.
+`aria-live` is used to set the priority with which screen readers should treat updates to live regions - the possible settings are: `off`, `polite` or `assertive`.
 
-**menu** - A type of widget that offers a list of choices to the user.
+`aria-live="assertive"` used by [ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/blob/82dee957e2592875a6efa62055d8cf4168e69706/templates/buttons.hbs#L8) announces question-specific correct answer text when the user toggles the 'show correct answer' button.
 
-**menuitem** - An option in a set of choices contained by a menu or menubar.
-
-**navigation** - Top bar collection of page navigation links. Standard consists of 'back button' 'progress bar' and 'drawer'.
-
-**option** - A selectable item in a select list, such as 'matching' component.
-
-**progressbar** - An element that displays the progress status for tasks that take a long time.
-
-**radio** - A checkable input in a group of radio roles, only one of which can be checked at a time.
-
-**region** - A large perceivable section of a web page or document, that is important enough to be included in a page summary or table of contents, for example, an area of the page containing live sporting event statistics.
-
-**search** - A search tool. Usually found in 'drawer'.
-
-**slider** - A user input where the user selects a value from within a given range.
-
-**textbox** - Input that allows free-form text as its value.
+**Reference**: [MDN ARIA live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)
 
 
-
-### Using ARIA Label in Adapt
+## Using ARIA Label in Adapt
 
 The aria-label attribute is a description that is never displayed on screen but is relayed to a screen reader user. It defines a string that labels the current element. 
 
@@ -87,8 +44,7 @@ This attribute can be used with any typical HTML element; it is not limited to e
 </div> 
 ```
 
-## Useful Links
-* [Worked example of updating the narrative component for accessibility](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)
+
 
 
 
