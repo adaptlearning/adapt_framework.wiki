@@ -19,7 +19,7 @@ States and properties are used to communicate dynamic changes in content. Use ca
 
 `aria-haspopup="dialog"` identifies buttons that trigger an interactive popup to display, for example the [navigation drawer button](https://github.com/adaptlearning/adapt-contrib-core/blob/82dee957e2592875a6efa62055d8cf4168e69706/templates/nav.hbs#L23) or a [Hotgraphic pin](https://github.com/adaptlearning/adapt-contrib-hotgraphic/blob/9799722c9c2d3c0b013345bdc673fbd20ab867b4/templates/hotgraphicLayoutPins.jsx#L72).
 
-**Reference**: [MDN ARIA states and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)
+**Reference**: [ARIA states and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)
 
 ### Live Regions
 Simple content changes which are not interactive should be marked as live regions. A live region is explicitly denoted using the `aria-live` attribute. These announce updates without changing focus.
@@ -28,8 +28,13 @@ Simple content changes which are not interactive should be marked as live region
 
 `aria-live="assertive"` used by [ButtonsView](https://github.com/adaptlearning/adapt-contrib-core/blob/82dee957e2592875a6efa62055d8cf4168e69706/templates/buttons.hbs#L8) announces question-specific correct answer text when the user toggles the 'show correct answer' button.
 
-**Reference**: [MDN ARIA live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)
+**Reference**: [ARIA live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)
 
+
+## Accessible name
+An accessible name is the name of a user interface element. This is the text associated with an HTML element that provides users of assistive technology with a label to understand what the element purpose is and how to operate it correctly.
+
+**Reference**: [Accessible name](https://developer.mozilla.org/en-US/docs/Glossary/Accessible_name), [Text labels and names](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Text_labels_and_names), [How accessible names are used by the browser](https://www.w3.org/TR/accname-1.1/#mapping_additional_nd_te)
 
 ## Using ARIA Label in Adapt
 
