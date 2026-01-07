@@ -1,6 +1,6 @@
 # Navigation
 
-The following covers Core navigation functionality: [navigation settings](https://github.com/adaptlearning/adapt_framework/wiki/Navigation/_edit#navigation-settings), [sorting order](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-sorting-order), [button API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-button-api) and [tooltip API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-tooltip-api).
+The following covers Core navigation functionality: [navigation settings](https://github.com/adaptlearning/adapt_framework/wiki/Navigation/#navigation-settings), [sorting order](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-sorting-order), [button API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-button-api) and [tooltip API](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-tooltip-api).
 
 ## Navigation settings
 
