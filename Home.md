@@ -7,6 +7,7 @@ Welcome to the developer documentation for the Adapt Framework!
 * [[Creating your first course]]
 * [[Styling your course]]
 * [[Developing plugins]]
+* [[Accessibility]]
 * [[Adapt Command line interface]]
 * [[Compiling, testing and deploying your Adapt course]]
 * [[Common issues]]
