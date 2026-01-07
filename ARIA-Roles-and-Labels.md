@@ -12,7 +12,7 @@ By default, many semantic elements in HTML have a role. For example, `<input typ
 
 **Reference**: [ARIA role types](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles#aria_role_types), [Using ARIA: Roles, states, and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Techniques)
 
-### States and Properties
+### States and properties
 States and properties are used to communicate dynamic changes in content. Use cases in Adapt include:
 
 `aria-expanded="true"` used to identify collapsable content, for example [Accordion body](https://github.com/adaptlearning/adapt-contrib-accordion/blob/b24a9ecdb0f3847eaf4e338fdffcf7c36f2cc83a/templates/accordion.jsx#L53) and [Media transcripts](https://github.com/adaptlearning/adapt-contrib-media/blob/18292c5f5ead1c490c8b261bbb79104df4badbbc/templates/media.hbs#L58). 
@@ -21,7 +21,7 @@ States and properties are used to communicate dynamic changes in content. Use ca
 
 **Reference**: [ARIA states and properties](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)
 
-### Live Regions
+### Live regions
 Simple content changes which are not interactive should be marked as live regions. A live region is explicitly denoted using the `aria-live` attribute. These announce updates without changing focus.
 
 `aria-live` is used to set the priority with which screen readers should treat updates to live regions - the possible settings are: `off`, `polite` or `assertive`.
