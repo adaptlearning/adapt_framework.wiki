@@ -47,7 +47,6 @@
 * [Semantic Version Numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
 * [Adapt Command Line Interface](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface)
-* [Accessibility v3](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility-v3)
 * [Adapt Framework Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Framework-Right-to-Left-\(RTL\)-support)
 
 ----------------
@@ -56,9 +55,8 @@
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)
 * [Underscore → ES5 support](https://github.com/adaptlearning/adapt_framework/wiki/Underscore-%E2%86%92-ES5-support)
-* [Accessibility v3 → v4](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility-v3-%E2%86%92-v4)
+* [Accessibility](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility)
 * [Adapt v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5)
 * [Adapt v5.3 - ES6-8](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5.3-%E2%86%92-the-one-with-ES6-to-8-support)
 * [ES6 Modules and JSX](https://github.com/adaptlearning/adapt_framework/wiki/ES6-Modules-and-JSX)
-* [Providing good alt text](https://github.com/adaptlearning/adapt_framework/wiki/Providing-good-alt-text)
 * [SCORM and synchronous XHR](https://github.com/adaptlearning/adapt_framework/wiki/SCORM,-closing-windows,-LMSFinish-and-synchronous-XHR-dismissals)
