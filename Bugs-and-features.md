@@ -10,7 +10,6 @@ Read on for a checklist of *do*s and *don't*s regarding logging issues.
 
 ### Bugs
 
-<img src="https://github.com/taylortom/notes/blob/master/assets/bug-feature.jpg" align="right">
 If you think you’ve found a bug, there are a few things to consider before logging a new issue:
 
 **Can you replicate it?** If the answer to this is no, please think carefully before logging an issue. Although we take bugs seriously, our development time is limited and we can’t afford to spend it failing to replicate bugs.
