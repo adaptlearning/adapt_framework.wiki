@@ -1,6 +1,6 @@
 # Tooltips in Adapt
 
-Tooltips provide contextual information when users hover over or focus on interactive elements. They are commonly used for navigation buttons, hot graphic pins, and other icon-based controls that benefit from additional labeling.
+Tooltips provide contextual information when users hover over or focus on interactive elements. They are commonly used for [navigation buttons](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-tooltip-api), hot graphic pins, and other icon-based controls that benefit from additional labeling.
 
 ## Behavior
 
@@ -72,7 +72,7 @@ Tooltip to the right of target, vertically centered.
 
 ### Common Patterns
 
-- **Navigation buttons**: `"outside bottom middle right"` - tooltip below, flowing right
+- **[Navigation buttons](https://github.com/adaptlearning/adapt_framework/wiki/Navigation#navigation-tooltip-api)**: `"outside bottom middle right"` - tooltip below, flowing right
 - **Hot graphic pins**: `"outside bottom middle middle"` - tooltip below, centered
 
 ### Invalid Positions
@@ -80,38 +80,6 @@ Tooltip to the right of target, vertically centered.
 `outside middle` is invalid because "middle" is not a side on the outside of a target. It will be corrected to `top` or `left` depending on the flow orientation, with a console warning.
 
 `inside middle` is valid, as the inside area does have a middle position.
-
-* * *
-
-## Navigation Button Tooltips
-
-Navigation button tooltips are configured in `course.json` under `_globals._extensions`:
-
-```json
-"_globals": {
-  "_extensions": {
-    "_navigation": {
-      "_backNavTooltip": {
-        "_isEnabled": true,
-        "text": "{{ariaLabel}}"
-      }
-    },
-    "_drawer": {
-      "_navTooltip": {
-        "_isEnabled": true,
-        "text": "{{ariaLabel}}"
-      }
-    }
-  }
-}
-```
-
-### Navigation Tooltip Attributes
-
-| Attribute | Type | Description |
-| --------- | ---- | ----------- |
-| `_isEnabled` | Boolean | Enable tooltip for this button |
-| `text` | String | Tooltip text. Supports `{{ariaLabel}}` template variable |
 
 * * *
 
