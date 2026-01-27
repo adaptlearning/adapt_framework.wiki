@@ -112,8 +112,6 @@ Navigation button tooltips are configured in `course.json` under `_globals._exte
 | --------- | ---- | ----------- |
 | `_isEnabled` | Boolean | Enable tooltip for this button |
 | `text` | String | Tooltip text. Supports `{{ariaLabel}}` template variable |
-| `disabledText` | String | Text shown when button is disabled. Defaults to `text` value |
-| `_position` | String | Override default position for this tooltip |
 
 * * *
 
@@ -326,13 +324,3 @@ The positioning algorithm works in stages:
 4. **Edge Snapping**: Snap to viewport edges as a last resort; content is truncated if necessary
 
 The algorithm prefers the configured position but adapts when encountering viewport boundaries. Large tooltips attempt to fill the largest available space.
-
-* * *
-
-## Related Files
-
-- `src/core/js/tooltips.js` - Main API entry point
-- `src/core/js/views/TooltipView.js` - Tooltip controller (singleton)
-- `src/core/js/views/TooltipItemView.js` - Individual tooltip rendering
-- `src/core/js/models/TooltipItemModel.js` - Tooltip data model
-- `src/core/less/core/tooltip.less` - Base styles
