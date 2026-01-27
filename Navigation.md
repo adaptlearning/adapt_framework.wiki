@@ -190,8 +190,7 @@ Older buttons should have an `aria-label` attribute or an `.aria-label` element 
 ***
 
 ## Navigation tooltip API
-
-Tooltips display on mouseover and focus. Tooltips are read by a screenreader on mouseover, on focus the screen reader will read the target's aria label. The button `aria-label` is used to set the default tooltip `text`.  
+[Tooltips](https://github.com/adaptlearning/adapt_framework/wiki/Tooltips-in-Adapt) display on mouseover and focus. Tooltips are read by a screenreader on mouseover, on focus the screen reader will read the target's aria label. The button `aria-label` is used to set the default tooltip `text`.  
 
 JSON in _course.json_ to enable / disable globally:<br>
 ```
