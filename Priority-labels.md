@@ -143,22 +143,26 @@ These classes allow you to style required and optional content differently (e.g.
 
 ## Visual Examples
 
-[SCREENSHOT_PLACEHOLDER_MENU_ITEMS]
+![boxmenu](https://github.com/user-attachments/assets/44d64151-317a-406a-9e00-f3d5351b400e)
+
 *Priority labels displayed on Box Menu items*
 
 ---
 
-[SCREENSHOT_PLACEHOLDER_PAGE]
+![page](https://github.com/user-attachments/assets/8ca070ab-6962-4975-8b36-3289f80d0b5b)
+
 *Priority label on a page header*
 
 ---
 
-[SCREENSHOT_PLACEHOLDER_BLOCK]
+<img width="958" height="559" alt="block" src="https://github.com/user-attachments/assets/51f05f1a-dd13-424d-aa58-b4e1cb870678" />
+
 *Priority label on a block*
 
 ---
 
-[SCREENSHOT_PLACEHOLDER_COMPONENT]
+![component](https://github.com/user-attachments/assets/af342542-0e3a-4ef9-9205-35eb9cde95cd)
+
 *Priority label on a component*
 
 ## Example Configurations
