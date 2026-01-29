@@ -1,5 +1,3 @@
-# Migration Scripts
-
 Migration scripts automatically update plugin configurations when upgrading between versions. They ensure that courses using older plugin versions can seamlessly adopt new features, property changes, or structural improvements without manual JSON editing.
 
 This page covers:
