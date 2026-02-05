@@ -1,4 +1,4 @@
-‼️ **This feature is not yet available. This page also will need to be updated with plugin version numbers.**
+‼️ **This feature is not yet available. This page also will need to be updated with plugin version numbers (`[VERSION_PLACEHOLDER]`).**
 
 **See https://github.com/adaptlearning/adapt-contrib-core/pull/817 for more information.**
 
