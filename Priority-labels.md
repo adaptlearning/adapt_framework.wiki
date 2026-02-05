@@ -1,4 +1,4 @@
-‼️ **This feature is not yet available. This page also will need to be updated with screenshots and plugin version numbers.**
+‼️ **This feature is not yet available. This page also will need to be updated with plugin version numbers.**
 
 **See https://github.com/adaptlearning/adapt-contrib-core/pull/817 for more information.**
 
@@ -143,25 +143,25 @@ These classes allow you to style required and optional content differently (e.g.
 
 ## Visual Examples
 
-![boxmenu](https://github.com/user-attachments/assets/44d64151-317a-406a-9e00-f3d5351b400e)
+<img width="600" src="https://github.com/user-attachments/assets/44d64151-317a-406a-9e00-f3d5351b400e" alt="box menu item view" />
 
 *Priority labels displayed on Box Menu items*
 
 ---
 
-![page](https://github.com/user-attachments/assets/8ca070ab-6962-4975-8b36-3289f80d0b5b)
+<img width="600" src="https://github.com/user-attachments/assets/8ca070ab-6962-4975-8b36-3289f80d0b5b" alt="page header view" />
 
 *Priority label on a page header*
 
 ---
 
-<img width="958" height="559" alt="block" src="https://github.com/user-attachments/assets/51f05f1a-dd13-424d-aa58-b4e1cb870678" />
+<img width="600" src="https://github.com/user-attachments/assets/51f05f1a-dd13-424d-aa58-b4e1cb870678" alt="block view" />
 
 *Priority label on a block*
 
 ---
 
-![component](https://github.com/user-attachments/assets/af342542-0e3a-4ef9-9205-35eb9cde95cd)
+<img width="600" src="https://github.com/user-attachments/assets/af342542-0e3a-4ef9-9205-35eb9cde95cd" alt="component view" />
 
 *Priority label on a component*
 
