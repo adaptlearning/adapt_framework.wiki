@@ -4,7 +4,7 @@
 
 # Priority Labels
 
-Priority labels allow you to visually indicate which content is required or optional throughout your course. Labels can be displayed on menu items, pages, articles, blocks, and components.
+Priority labels allow you to visually indicate which content is required or optional throughout your course. Labels can be displayed on menu items, sub menus, pages, articles, blocks, and components.
 
 ## Overview
 
@@ -42,6 +42,10 @@ Add the `_priorityLabels` object to `_globals` in your course.json. This control
   "_priorityLabels": {
     "_iconClassOptional": "",
     "_iconClassRequired": "icon-exclamation",
+    "_menu": {
+      "_showWhenOptional": true,
+      "_showWhenRequired": false
+    },
     "_menuItem": {
       "_showWhenOptional": true,
       "_showWhenRequired": false
@@ -175,6 +179,10 @@ This configuration displays "Optional" labels on menu items and pages, making it
 "_priorityLabels": {
   "_iconClassOptional": "icon-info",
   "_iconClassRequired": "",
+  "_menu": {
+    "_showWhenOptional": true,
+    "_showWhenRequired": false
+  },
   "_menuItem": {
     "_showWhenOptional": true,
     "_showWhenRequired": false
@@ -200,12 +208,16 @@ This configuration displays "Optional" labels on menu items and pages, making it
 
 ### Show Required Labels on All Content Types
 
-This configuration emphasizes required content throughout the course:
+This configuration emphasizes _required_ content throughout the course:
 
 ```json
 "_priorityLabels": {
   "_iconClassOptional": "",
   "_iconClassRequired": "icon-exclamation",
+  "_menu": {
+    "_showWhenOptional": false,
+    "_showWhenRequired": true
+  },
   "_menuItem": {
     "_showWhenOptional": false,
     "_showWhenRequired": true
@@ -237,6 +249,10 @@ This configuration displays labels on components to highlight which activities m
 "_priorityLabels": {
   "_iconClassOptional": "icon-info",
   "_iconClassRequired": "icon-exclamation",
+  "_menu": {
+    "_showWhenOptional": false,
+    "_showWhenRequired": false
+  },
   "_menuItem": {
     "_showWhenOptional": false,
     "_showWhenRequired": false
@@ -266,3 +282,4 @@ This configuration displays labels on components to highlight which activities m
 - Labels only appear when a `displayTitle` is present. Hidden titles will not show priority labels.
 - The default behavior (without any configuration) is to show no labels. You must explicitly enable them for each content type.
 - When using the per-element override, you must set `"_isOverride": true` for the local settings to take effect.
+- The option to add priority labels to `_menu` is primarily for sub menus.
