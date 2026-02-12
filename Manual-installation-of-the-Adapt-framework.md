@@ -41,7 +41,7 @@ Using [Adapt-CLI](adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interfac
 
 This will download the framework to a location of your choosing.
 
-Alternatively, you can download the Adapt framework as a ZIP and extract the files. Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this).
+Alternatively, you can download the Adapt framework as a ZIP and extract the files. Open a console interface (e.g. Git Bash, Terminal on macOS, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this).
 
 ## <a name="3"></a>3. Install Module Dependencies
 
