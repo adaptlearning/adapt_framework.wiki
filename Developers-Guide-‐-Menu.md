@@ -2,7 +2,7 @@
 
 In Adapt Framework, a **menu** is a special type of ContentObject that displays navigation options to learners, allowing them to choose which pages or submenus to access. Menus serve as the primary navigation structure for courses.
 
-**Box Menu** is the default menu plugin bundled with Adapt Framework. While other menu plugins can be installed and used, Box Menu provides the standard menu functionality for most courses.
+**[Box Menu](https://github.com/adaptlearning/adapt-contrib-boxMenu)** is the default menu plugin bundled with Adapt Framework. While other menu plugins can be installed and used, Box Menu provides the standard menu functionality for most courses.
 
 ### Key Concepts
 
