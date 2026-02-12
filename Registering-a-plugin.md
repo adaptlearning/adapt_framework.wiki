@@ -22,11 +22,11 @@ adapt search <plugin-name>
 #### Plugin versioning
 
 It is possible to maintain multiple versions of your plugin, giving you the freedom to change your plugin at any time without requiring existing users to migrate to newer versions. 
-We strongly recommend that you follow [Semantic version numbers](//github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers) for your releases.
+We strongly recommend that you follow [Semantic version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers) for your releases.
 
 To create a new version of a registered plugin, simply [tag your git repository](http://git-scm.com/book/en/Git-Basics-Tagging) with the new version number.
 
-To install a specific version of a plugin using the [Adapt Command Line Interface](//github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface) run the install command followed by the name of the plugin, # symbol and then the version number.
+To install a specific version of a plugin using the [Adapt Command Line Interface](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface) run the install command followed by the name of the plugin, # symbol and then the version number.
 
 For example, the following would install version `0.0.2` of the `adapt-hello-world` plugin:
 ```console
