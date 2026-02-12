@@ -1,4 +1,6 @@
-Underscore | Native JavaScript (ES6/ES2015+)
+The following is a guide to converting Underscore functions to native JavaScript (ES6/ES2015+).
+
+Underscore | Native JavaScript
 -- | --
 [`_.bind()`](https://underscorejs.org/#bind) | [`.bind()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_objects/Function/bind)
 [`_.compact()`](https://underscorejs.org/#compact) | [`.filter(Boolean)`](https://www.reindex.io/blog/you-might-not-need-underscore/#create-a-copy-of-an-array-with-all-falsy-values-removed)
