@@ -1,5 +1,5 @@
 > **⚠️ HISTORICAL DOCUMENT - ARCHIVED**
-> This document contains planning and brainstorming notes from when localization features were being developed. For current, accurate documentation on implementing course localization, see [Course-Localisation.md](Course-Localisation.md).
+> This document contains planning and brainstorming notes from when localization features were being developed. For current, accurate documentation on implementing course localization, see [Course Localisation](https://github.com/adaptlearning/adapt_framework/wiki/Course-Localisation).
 
 - Add a Language selector for multi language courses
 - Export all the Text needed for translation
