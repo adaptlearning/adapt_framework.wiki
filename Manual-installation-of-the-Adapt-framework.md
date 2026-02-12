@@ -9,8 +9,8 @@ There may be times when using the command line interface is unsuitable (e.g. whe
 1. **<a href="#1">Install prerequisites.</a>**  
 Installation of the Adapt framework depends on Node, Git, Grunt, and the Adapt-CLI.
 
-2. **<a href="#2">Get the framework.</a>**  
-Use the [Adapt-CLI](adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface) or download the source code from its repository on GitHub.
+2. **<a href="#2">Download the framework.</a>**  
+Download the source code from its repository on GitHub.
 
 3. **<a href="#3">Install module dependencies.</a>**  
 Use `npm` and `adapt` to install required packages and plug-ins.
@@ -31,17 +31,11 @@ Install the following before proceeding:
 >
 > * To verify if a requirement is already installed, [check for its version.](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing#check-version)  
 > * Windows users should run these commands in Git Bash if Git was installed using default settings.
-> * Mac and Linux users may need to prefix the commands with `sudo` or give yourself elevated permissions on the /usr/local directory as documented <a href="http://foohack.com/2010/08/intro-to-npm/#what_no_sudo" target="_blank">here</a>.
+> * **Mac and Linux users:** If you encounter permission errors when running npm commands, you can either prefix the commands with `sudo` (e.g., `sudo npm install`) or use [nvm (Node Version Manager)](https://github.com/nvm-sh/nvm) to manage your Node.js installation, which avoids permission issues entirely (recommended for developers).
 
-## <a name="2"></a>2. Get the Framework
+## <a name="2"></a>2. Download the Framework
 
-Using [Adapt-CLI](adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface), you can simply run:
-
-`adapt create course`
-
-This will download the framework to a location of your choosing.
-
-Alternatively, you can download the Adapt framework as a ZIP and extract the files. Open a console interface (e.g. Git Bash, Terminal on macOS, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this).
+Download the Adapt framework as a ZIP and extract the files. Open a console interface (e.g. Git Bash, Terminal on macOS, Powershell or CMD.exe) and navigate to the extracted folder (typically adapt_framework-master, but you can safely rename this).
 
 ## <a name="3"></a>3. Install Module Dependencies
 
@@ -68,4 +62,4 @@ Start a server by running the following command:
 To view the course, open a browser to the following URL:
 [http://localhost:9001](http://localhost:9001)
 
-Then, to terminate the server, press `ctrl+c`.
+Then, to terminate the server, press <kbd>ctrl+c</kbd>.
