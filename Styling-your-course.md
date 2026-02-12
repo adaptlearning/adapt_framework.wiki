@@ -98,9 +98,9 @@ The styles found in *buttons.less* cover all states of a button. An example of a
 
 ### Theme templates
 
-Adapt templates are stored in the Adapt Framework at ``core/templates/`` or in associated plugins at ``adapt-pluginName/templates/``. Templates can be overridden in a theme by creating a file with the same name ``adapt-themeName/templates/templateName.hbs``.
+Adapt templates are stored in the Adapt Framework at ``core/templates/`` or in associated plugins at ``adapt-pluginName/templates/``. Templates can be overridden in a theme by creating a file with the same name ``adapt-themeName/templates/templateName.jsx`` (for [JSX](https://react.dev/learn/writing-markup-with-jsx) templates) or ``adapt-themeName/templates/templateName.hbs`` (for [Handlebars](http://handlebarsjs.com/) templates).
 
-Inside the *templates* folders you will find editable [Handlebars](http://handlebarsjs.com/) templates for various views such as the page and block. 
+Inside the *templates* folders you will find editable templates for various views such as the page and block. Core framework templates are primarily [Handlebars](http://handlebarsjs.com/), while component templates may be [JSX](https://react.dev/learn/writing-markup-with-jsx) (React) or [Handlebars](http://handlebarsjs.com/) depending on the Framework version and when the component was last updated.
 
 It's important to understand how Adapt renders these templates before changing them significantly. For example, in *block.hbs*, you will find this `div` element:  
 ```
@@ -113,7 +113,7 @@ Remember to use [Handlebars helpers](http://handlebarsjs.com/block_helpers.html)
 
 ### Theme Javascript
 
-The theme JavaScript files found in the *js* folder should be used to add any additional theming that cannot be done using just html/css (.hbs/.less). For example, you could add JavaScript to fade in an image when the page loads.
+The theme JavaScript files found in the *js* folder should be used to add any additional theming that cannot be done using just templates and CSS (.jsx/.hbs and .less). For example, you could add JavaScript to fade in an image when the page loads.
 
 It's strongly recommended that the theme shouldn't be setting any attributes on [Backbone models](http://backbonejs.org/#Model-View-separation); you can, however, use classes if, say, you want an effect on a particular page.
 

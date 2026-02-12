@@ -50,8 +50,8 @@ All plug-ins (components, extensions, menus, and themes) bundled with the Adapt 
 
 You cannot assume that a third-party plug-in adequately supports accessibility. Look for evidence in the following.
 - **_README.md_**. Chances are you located the plug-in either through the Adapt community [Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) or by [searching GitHub](https://github.com/search?l=JavaScript&q=adapt-&type=Repositories&utf8=%E2%9C%93) repositories. Either way makes it easy for you find and review the repository's README. Look for notice of accessibility support or mention of WAI AA or WCAG.  
-- **Code**. Look in the plug-in's template for ARIA. You don't need to know JavaScript. Here's what you do:  
-    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name ends with the *.hbs* extension. Open each file in GitHub and examine its content (no need to download it).
+- **Code**. Look in the plug-in's template for ARIA. You don't need to know JavaScript. Here's what you do:
+    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name ends with the *.jsx* ([JSX/React](https://react.dev/learn/writing-markup-with-jsx) templates, Framework v5.12+) or *.hbs* ([Handlebars](http://handlebarsjs.com/)) extension. Open each file in GitHub and examine its content (no need to download it).
     2. Look for phrases that begin with `aria-`, such as `aria-region`, `aria-role`, and `aria-label`. Also look for the presence of `a11y_text`. This is evidence that the developer has made an effort to support Adapt accessibility features. It is no guarantee that the effort was successful, but the plug-in meets the basic requirement for testing.   
 
 ### Add *_global* ARIA labels for non-core plug-ins  

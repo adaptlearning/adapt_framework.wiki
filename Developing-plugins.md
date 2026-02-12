@@ -53,8 +53,10 @@ define([
 </div>
 ```
 
-If your plug-in has a user interface, then you can include [LESS](http://lesscss.org/) stylesheets (.less) and [Handlebars](http://handlebarsjs.com/) templates (.hbs).
+If your plug-in has a user interface, then you can include [LESS](http://lesscss.org/) stylesheets (.less) and templates - either [JSX](https://react.dev/learn/writing-markup-with-jsx) (.jsx) for React templates or [Handlebars](http://handlebarsjs.com/) (.hbs) for legacy templates.
 These files will be compiled and included in the course output.
+
+**Note:** Framework v5.12.0+ supports [JSX](https://react.dev/learn/writing-markup-with-jsx) (React) templates, which are now preferred for new components. [Handlebars](http://handlebarsjs.com/) templates remain supported for backward compatibility.
 
 #### Organizing plug-in files
 Plug-ins will often include several types of files. Storing these in following named folders ensures they will be copied to the proper location by the `grunt build` process.   
@@ -63,7 +65,7 @@ Plug-ins will often include several types of files. Storing these in following n
 | ---- | ---- | ---- | 
 | `/js` | JavaScript files | `/adapt/js/adapt.min.js` |  
 | `/less` | Less file used to style the plug-in | `/adapt/css/adapt.css` |
-| `/templates` | Handlebars (`.hbs`) files used to create the plug-in views | `/templates.js` |
+| `/templates` | [JSX](https://react.dev/learn/writing-markup-with-jsx) (`.jsx`) or [Handlebars](http://handlebarsjs.com/) (`.hbs`) files used to create the plug-in views | `/templates.js` |
 | `/assets` | Graphic and media files | `/assets/` for components and extensions, `/adapt/css/assets/` for themes|
 | `/libraries` | JavaScript libraries from third-parties and the like that are referenced by the plug-in's js file. | `/libraries/`  |
 | `/required` | Any additional files to go in the course 'root' folder e.g. SCORM manifest files | `/` |

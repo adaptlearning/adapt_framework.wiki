@@ -43,8 +43,10 @@ Each question component should also set the following on its model:
 All components should have the following files to work:
 
 - Javascript file (.js)
-- Handlebars file for templates (.hbs)
+- Template file - [JSX](https://react.dev/learn/writing-markup-with-jsx) (.jsx) for React templates (Framework v5.12+) or [Handlebars](http://handlebarsjs.com/) (.hbs) for legacy templates
 - Less file for styling (.less)
+
+**Note:** [JSX](https://react.dev/learn/writing-markup-with-jsx) templates are preferred for new components in Framework v5.12.0 and later. [Handlebars](http://handlebarsjs.com/) templates are still supported for backward compatibility.
 
 There are other files such as our testing suite, bower.json file and LICENSE files. Please view the adapt-component repository
 
