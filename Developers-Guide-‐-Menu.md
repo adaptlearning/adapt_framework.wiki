@@ -4,30 +4,28 @@ In Adapt Framework, a **menu** is a special type of ContentObject that displays 
 
 **[Box Menu](https://github.com/adaptlearning/adapt-contrib-boxMenu)** is the default menu plugin bundled with Adapt Framework. While other menu plugins can be installed and used, Box Menu provides the standard menu functionality for most courses.
 
+Box Menu can be configured at two levels: [course-level](#course-level-settings) (global settings) and [ContentObject-level](#contentobject-settings) (individual menu appearance). For complete configuration examples, see Box Menu's [example.json](https://github.com/adaptlearning/adapt-contrib-boxMenu/blob/master/example.json).
+
 ### Key Concepts
 
 - **Menu** - A ContentObject with `"_type": "menu"` that displays child items
-- **Menu Items** - ContentObjects (pages or nested menus) that appear as clickable tiles in the menu
-- **Grouped Items** - Multiple menu items visually grouped under a shared heading
-- **Submenus** - Nested menus that provide hierarchical navigation
+- **[Menu Items](#menu-items)** - ContentObjects (pages or nested menus) that appear as clickable tiles in the menu
+- **[Grouped Items](#grouped-items-and-submenus)** - Multiple menu items visually grouped under a shared heading
+- **[Submenus](#grouped-items-and-submenus)** - Nested menus that provide hierarchical navigation
 - **Locking** - Menu items can be locked to control access and enforce sequential progression. See [Locking objects with '_isLocked' and '_lockType'](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-'_isLocked'-and-'_lockType') for details.
 
-## Box Menu Configuration
+## Course-Level Settings
 
-Box Menu can be configured at two levels: course-level (global settings) and ContentObject-level (individual menu appearance).
+Course-level settings are defined in *course.json* and apply globally to all menus.
 
-### Course-level Settings
-
-Course-level settings are defined in `course.json` and apply globally to all menus.
-
-#### Global Text Labels
+### Global Text Labels
 
 | Attribute | Type | Description | Default | Framework Version |
 |-----------|------|-------------|---------|-------------------|
 | `_globals._menu._boxMenu.itemCount` | String | Label template for item count. Use `{{_nthChild}}` and `{{_totalChild}}` placeholders | `"Item {{_nthChild}} of {{_totalChild}}"` | v5.0+ |
 | `_globals._menu._boxMenu.durationLabel` | String | Label displayed before duration text | `"Duration:"` | v5.0+ |
 
-##### Global Text Labels Example
+**Example:**
 
 ```json
 {
@@ -42,7 +40,7 @@ Course-level settings are defined in `course.json` and apply globally to all men
 }
 ```
 
-#### Course Menu Header
+### Course Menu Header
 
 Configure the appearance of the course-level menu (typically the home menu).
 
@@ -53,14 +51,14 @@ Configure the appearance of the course-level menu (typically the home menu).
 | `_boxMenu._backgroundStyles` | Object | CSS background properties (size, repeat, position) | v5.0+ |
 | `_boxMenu._menuHeader` | Object | Header configuration including text alignment, background, and minimum heights | v5.0+ |
 
-##### Graphic
+#### Graphic
 
 | Attribute | Type | Description | Framework Version |
 |-----------|------|-------------|-------------------|
 | `_boxMenu._graphic._src` | String | Path to logo image | v5.0+ |
 | `_boxMenu._graphic.alt` | String | Alternative text for logo. Leave blank for decorative images | v5.0+ |
 
-##### Background Image
+#### Background Image
 
 | Attribute | Type | Description | Framework Version |
 |-----------|------|-------------|-------------------|
@@ -69,7 +67,7 @@ Configure the appearance of the course-level menu (typically the home menu).
 | `_boxMenu._backgroundImage._medium` | String | Background image for medium screens (tablet) | v5.0+ |
 | `_boxMenu._backgroundImage._small` | String | Background image for small screens (mobile) | v5.0+ |
 
-##### Background Styles
+#### Background Styles
 
 | Attribute | Type | Values | Description | Framework Version |
 |-----------|------|--------|-------------|-------------------|
@@ -77,11 +75,11 @@ Configure the appearance of the course-level menu (typically the home menu).
 | `_boxMenu._backgroundStyles._backgroundSize` | String | `""`, `"auto"`, `"cover"`, `"contain"` | Resize behavior. **cover**: stretch/crop to fill container. **contain**: fit entire image visible | v5.0+ |
 | `_boxMenu._backgroundStyles._backgroundPosition` | String | `""`, `"left top"`, `"left center"`, `"left bottom"`, `"center top"`, `"center center"`, `"center bottom"`, `"right top"`, `"right center"`, `"right bottom"` | Position of background image. First value is horizontal, second is vertical | v5.0+ |
 
-##### Menu Header Configuration
+#### Menu Header Configuration
 
 The `_menuHeader` object controls the appearance of the menu header area.
 
-###### Text Alignment
+**Text Alignment**
 
 | Attribute | Type | Values | Description | Framework Version |
 |-----------|------|--------|-------------|-------------------|
@@ -90,14 +88,14 @@ The `_menuHeader` object controls the appearance of the menu header area.
 | `_boxMenu._menuHeader._textAlignment._body` | String | `""`, `"left"`, `"center"`, `"right"` | Alignment of menu body text. Automatically reverses for RTL languages | v5.0+ |
 | `_boxMenu._menuHeader._textAlignment._instruction` | String | `""`, `"left"`, `"center"`, `"right"` | Alignment of menu instruction text. Automatically reverses for RTL languages | v5.0+ |
 
-###### Header Background Image and Styles
+**Header Background Image and Styles**
 
 The header supports its own background image and styling, separate from the main menu background. Uses the same structure as the main background:
 
 - `_boxMenu._menuHeader._backgroundImage` - Same properties as main background (`_xlarge`, `_large`, `_medium`, `_small`)
 - `_boxMenu._menuHeader._backgroundStyles` - Same properties as main background (`_backgroundRepeat`, `_backgroundSize`, `_backgroundPosition`)
 
-###### Minimum Heights
+**Minimum Heights**
 
 | Attribute | Type | Description | Framework Version |
 |-----------|------|-------------|-------------------|
@@ -106,7 +104,7 @@ The header supports its own background image and styling, separate from the main
 | `_boxMenu._menuHeader._minimumHeights._medium` | Number | Minimum height in pixels for medium screens | v5.0+ |
 | `_boxMenu._menuHeader._minimumHeights._small` | Number | Minimum height in pixels for small screens | v5.0+ |
 
-##### Course Menu Header Example
+**Example:**
 
 ```json
 {
@@ -155,7 +153,7 @@ The header supports its own background image and styling, separate from the main
 }
 ```
 
-### ContentObject Settings
+## ContentObject Settings
 
 Individual menus (ContentObjects with `"_type": "menu"`) can override the course-level menu header settings.
 
@@ -165,7 +163,7 @@ Individual menus (ContentObjects with `"_type": "menu"`) can override the course
 
 **Note:** Submenu ContentObjects can use the same `_boxMenu` properties as the course-level menu (background images, styles, header configuration) to customize their appearance.
 
-### Menu Items
+## Menu Items
 
 Menu items are ContentObjects (typically pages) that appear as tiles in the menu. Standard ContentObject properties control their display:
 
@@ -184,7 +182,7 @@ Menu items are ContentObjects (typically pages) that appear as tiles in the menu
 | `duration` | String | Estimated completion time (translatable) | v5.0+ |
 | `_isLocked` | Boolean | When `true`, prevents navigation to this item. See [locking documentation](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-'_isLocked'-and-'_lockType') | v5.0+ |
 
-#### Menu Item Example
+### Example
 
 ```json
 {
@@ -322,9 +320,9 @@ Understanding the menu architecture helps when configuring courses or creating c
 
 Adapt Framework provides base classes in the core:
 
-- **MenuModel** (`src/core/js/models/menuModel.js`) - Extends `ContentObjectModel`. Handles menu-specific logic including locking behavior via `_isLocked` and `_lockType`
-- **MenuView** (`src/core/js/views/menuView.js`) - Extends `ContentObjectView`. Base class for rendering menu layouts
-- **MenuItemView** (`src/core/js/views/menuItemView.js`) - Base class for rendering individual menu items
+- **MenuModel** (*src/core/js/models/menuModel.js*) - Extends `ContentObjectModel`. Handles menu-specific logic including locking behavior via `_isLocked` and `_lockType`
+- **MenuView** (*src/core/js/views/menuView.js*) - Extends `ContentObjectView`. Base class for rendering menu layouts
+- **MenuItemView** (*src/core/js/views/menuItemView.js*) - Base class for rendering individual menu items
 
 ### Box Menu Classes
 
@@ -380,7 +378,7 @@ A menu plugin requires:
 
 ### Minimal Example
 
-#### js/myMenu.js
+#### *js/myMenu.js*
 
 ```javascript
 import components from 'core/js/components';
@@ -403,7 +401,7 @@ components.register('course menu', {
 export default MyMenuView;
 ```
 
-#### templates/myMenu.jsx
+#### *templates/myMenu.jsx*
 
 ```jsx
 import React from 'react';
@@ -430,7 +428,7 @@ export default function MyMenu(props) {
 2. **childView** - Set `static childView = MenuItemView` or your custom item view class
 3. **Templates** - The `js-children` element is where framework injects menu items
 4. **Styling** - Add custom LESS files for visual design
-5. **Schemas** - Define configuration options in `schema/*.schema.json` files
+5. **Schemas** - Define configuration options in *schema/\*.schema.json* files
 
 ### Custom Item Views
 
@@ -463,7 +461,7 @@ export default MyMenuItemView;
 
 ### Adding Configuration Options
 
-Define custom options in `schema/course.schema.json` and/or `schema/contentobject.schema.json`. See Box Menu's schema files for examples of property definitions.
+Define custom options in *schema/course.schema.json* and/or *schema/contentobject.schema.json*. See Box Menu's schema files for examples of property definitions.
 
 ## Related Documentation
 
