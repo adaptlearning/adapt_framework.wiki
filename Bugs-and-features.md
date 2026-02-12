@@ -1,4 +1,4 @@
-We use GitHub's [issues](https://guides.github.com/features/issues/) feature to track our ever-longer **TODO** list for the Adapt project. This includes bugs, new features, discussion points, and anything else code-related that needs attention. In an attempt to make everyone's lives easier, we've only turned on the issues for the **adapt_framework** repository, and use labels to filter the different areas. 
+We use GitHub's [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues) feature to track our ever-longer **TODO** list for the Adapt project. This includes bugs, new features, discussion points, and anything else code-related that needs attention. In an attempt to make everyone's lives easier, we've only turned on the issues for the **adapt_framework** repository, and use labels to filter the different areas. 
 
 ## Exploring the backlog
 
@@ -28,7 +28,7 @@ A **description** of the bug, **steps** on how to replicate it and your **set up
 
 Make a note of any JavaScript errors you see. You may need to press **F12** to reveal your browser's developer tools. If you are testing using a tablet or smartphone you will need to connect it to your PC or Mac in order to get access to the developer tools.
 
-If your bug depends upon certain configuration options in order to be replicable, it is vital that you state these (or copy the require JSON into the issue and mark as a codeblock - GitHub issues support [markdown](https://guides.github.com/features/mastering-markdown/)).
+If your bug depends upon certain configuration options in order to be replicable, it is vital that you state these (or copy the require JSON into the issue and mark as a codeblock - GitHub issues support [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)).
 
 ### Features
 
@@ -56,4 +56,4 @@ Regardless of the feature, there will probably be some discussion amongst the co
 
 ***
 
-If you have any questions which haven't been answered here, please have a look through the [official GitHub issue documentation](https://guides.github.com/features/issues/), or ask the community in one of our [Gitter rooms](https://gitter.im/orgs/adaptlearning/rooms).
+If you have any questions which haven't been answered here, please have a look through the [official GitHub issue documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues), or ask the community in one of our [Gitter rooms](https://gitter.im/orgs/adaptlearning/rooms).

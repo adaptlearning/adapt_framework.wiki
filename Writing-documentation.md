@@ -8,7 +8,7 @@ Good news! Contributing documentation to Adapt doesn't require technical coding 
 
 **Clear writing**: The ability to explain concepts in plain English (or other languages for localization). Good documentation is concise, accurate, and easy to understand.
 
-**Basic Markdown**: Most Adapt documentation uses [Markdown](https://guides.github.com/features/mastering-markdown/) for formatting. It's simple to learn - headings, lists, links, and code blocks cover 90% of what you'll need.
+**Basic Markdown**: Most Adapt documentation uses [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) for formatting. It's simple to learn - headings, lists, links, and code blocks cover 90% of what you'll need.
 
 **GitHub account**: You'll need a free [GitHub account](https://github.com/join) to contribute documentation. For plugin documentation you'll submit pull requests; for wiki pages you may need maintainer access (see below).
 
@@ -127,7 +127,7 @@ const example = "like this";
 
 - Link to other wiki pages using relative links: `[Page Title](Page-Title)`
 - Link to specific sections using anchors: `[Section](#section-heading)`
-- Link to external resources with descriptive text: `[Markdown guide](https://guides.github.com/features/mastering-markdown/)`
+- Link to external resources with descriptive text: `[Markdown guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)`
 - Avoid "click here" links - use descriptive link text
 
 ### Screenshots and images
