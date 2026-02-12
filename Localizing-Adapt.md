@@ -1,8 +1,12 @@
+> **⚠️ HISTORICAL DOCUMENT - ARCHIVED**
+> This document contains planning and brainstorming notes from when localization features were being developed. For current, accurate documentation on implementing course localization, see [Course-Localisation.md](Course-Localisation.md).
+
 - Add a Language selector for multi language courses
 - Export all the Text needed for translation
 - Duplicate Courses by importing language files
 
 ## Agreed Actions/Decisions
+
 - Framework can proceed to the Authoring Tool
 - Once the functionality is added, a solution for the Authoring Tool will be developed
 - Keep existing language folders (src/course/[language])
@@ -17,6 +21,7 @@
 - Asset Links are not changed during Export/Import Process (manual Relinking)
 
 ## Open Decisions
+
 - Add Language picker ~~to core framework or~~ as a plugin
 - Text Export/Import as grunt task ~~or adapt-cli~~ (compatibility with AT)
 - File format for Text export (JSON, CSV, XML)
@@ -25,6 +30,7 @@
 ## Brainstorming AT-implementation
 
 ### MultiLanguage (ML) Bundle
+
 - create ML courses by bundling courses into one ML-Package
 - create a master course
 - add LanguagePicker plugin to master course
