@@ -461,12 +461,12 @@ export default MyMenuItemView;
 
 ### Adding Configuration Options
 
-Define custom options in *schema/course.schema.json* and/or *schema/contentobject.schema.json*. See Box Menu's schema files for examples of property definitions.
+Define custom options in *schema/course.schema.json* and/or *schema/contentobject.schema.json*. See Box Menu's [schema files](https://github.com/adaptlearning/adapt-contrib-boxMenu/tree/master/schema) for examples of property definitions.
 
 ## Related Documentation
 
-- [Locking objects with '_isLocked' and '_lockType'](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-'_isLocked'-and-'_lockType') - Control menu item access and enforce sequential progression
-- [Adapt Framework Wiki](https://github.com/adaptlearning/adapt_framework/wiki) - Full framework documentation
-- [Box Menu Repository](https://github.com/adaptlearning/adapt-contrib-boxMenu) - Source code and issues
+- [**Locking objects**](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-'_isLocked'-and-'_lockType') - Locking objects with `_isLocked` and `_lockType`. Control menu item access and enforce sequential progression
+- [**Adapt Framework Wiki**](https://github.com/adaptlearning/adapt_framework/wiki) - Full framework documentation
+- [**Box Menu**](https://github.com/adaptlearning/adapt-contrib-boxMenu) - Source code and issues
 
 **Note:** For information about specific releases and features, see the [Box Menu releases page](https://github.com/adaptlearning/adapt-contrib-boxMenu/releases).
