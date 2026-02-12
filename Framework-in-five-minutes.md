@@ -105,5 +105,4 @@ Now that you've had a run-down of the basics, you're ready to start experimentin
 - [Setting up your development environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)
 - [Creating your first course](https://github.com/adaptlearning/adapt_framework/wiki/Creating-your-first-course)
 - [Contributing to the Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Framework)
-- [Adapt learning community](https://community.adaptlearning.org/)
 - [Frequently asked questions](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)

@@ -13,8 +13,6 @@ Inside this folder are a number of .json files which all contain [[core model at
 
 Here it's key to work with the files in the following order to better understand how the framework is constructed. In the following documentation we will be looking at the example files provided.
 
-Further reading on the [articles, blocks and components](https://community.adaptlearning.org/mod/page/view.php?id=20) can be viewed on the community site in the 'Layout and Navigation' section.
-
 ### Modifying the existing demo course
 For this exercise you will need to have:
 * 1x terminal window which is running ``$ grunt server`` from the root of your project folder [[see previous documentation on running the server|Setting-up-your-development-environment]]. Once running we wont need to refer back to this terminal window.

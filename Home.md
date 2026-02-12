@@ -16,9 +16,7 @@ Welcome to the developer documentation for the Adapt Framework!
 ## Adapt Authoring Tool
 If you're looking for documentation on Adapt's Node.js-based authoring tool, head over to the separate [adapt_authoring wiki](/adaptlearning/adapt_authoring/wiki).
 
-## The Adapt Project 
-For wider discussions about the Open Source project, and additional information about our vision and strategy, you should visit the [Adapt Community Site](https://community.adaptlearning.org/)
-
+## The Adapt Project
 We also publish some documentation here on github.  Important documents will be linked to from this wiki, the Authoring Tool wiki and the community site, however you may find some useful stuff by exploring the repository.
 
 [Adapt Documentation Repository](/adaptlearning/documentation)

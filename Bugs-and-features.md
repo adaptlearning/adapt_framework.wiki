@@ -12,11 +12,9 @@ Read on for a checklist of *do*s and *don't*s regarding logging issues.
 
 If you think you’ve found a bug, there are a few things to consider before logging a new issue:
 
-**Can you replicate it?** If the answer to this is no, please think carefully before logging an issue. Although we take bugs seriously, our development time is limited and we can’t afford to spend it failing to replicate bugs.
+**Can you replicate it?** If the answer to this is no, please think carefully before logging an issue. Although we take bugs seriously, our development time is limited and we can't afford to spend it failing to replicate bugs.
 
 **Has the issue been reported before?** We have already built up a sizeable back-log of issues, so the issue may have been reported by someone already. Please do therefore search the list of issues first. If it has already been reported, any extra information you have garnered from your own tests could be invaluable in fixing it, so please add any such info to the existing ticket, should you find one.
-
-**Is it covered?** By this we mean: is your set-up listed in the [v2.0.0 standards definitions document](https://community.adaptlearning.org/pluginfile.php/24/mod_forum/attachment/3397/Adapt_Framework_v2.0.0_standards_definitions_draft.pdf)? In an ideal world, we’d commit to supporting Adapt on all browsers and operating systems. Unfortunately this isn’t feasible with the resources we have, so we have to prioritise those named in the standards definition.
 
 #### What to report
 

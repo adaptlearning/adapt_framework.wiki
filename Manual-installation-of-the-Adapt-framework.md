@@ -43,7 +43,7 @@ Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe)
 With the extracted folder as your current working directory, run the following command.     
 `npm install`  
 
-This will install all of the package dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the Adapt community's [Technical Discussion Forum](https://community.adaptlearning.org/mod/forum/view.php?id=4). If this command completes successfully, run the following command.  
+This will install all of the package dependencies of the framework. Be patient. If any error occurs, read the output. Determine if a dependency failed to install properly, if you forgot to install one of the prerequisites, or if you require elevated permissions. If you need assistance troubleshooting, consult the [GitHub Issues](https://github.com/adaptlearning/adapt_framework/issues) for troubleshooting. If this command completes successfully, run the following command.  
 `adapt install`  
 
 This will download all of the Adapt plug-ins to the correct locations in the framework.
