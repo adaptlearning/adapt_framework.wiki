@@ -12,4 +12,5 @@ Leave the alt text empty (`"alt": ""`) if the image does not contribute signific
 
 ## Further resources and examples of alt text use cases
 + https://www.bbc.co.uk/gel/features/about-text-descriptions
++ https://m3.material.io/foundations/content-design/alt-text
 + https://webaim.org/techniques/alttext/
