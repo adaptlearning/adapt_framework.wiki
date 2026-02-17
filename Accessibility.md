@@ -5,7 +5,7 @@ Below are some helpful links relating to accessibility in Adapt.
 * [[Accessibility v4 → v5]]
 * [[Accessibility v3 → v4]]
 * [[Accessibility-v3]]
-* [[Providing good alt text]]
+* [[Providing Good Alt Text]]
 * [Providing Semantic HTML](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Semantic-HTML)
 * [[ARIA Roles and Labels]]
 * [[Globals and ARIA Labels]]
