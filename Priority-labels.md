@@ -1,7 +1,3 @@
-‼️ **This feature is not yet available. This page also will need to be updated with plugin version numbers (`[VERSION_PLACEHOLDER]`).**
-
-**See https://github.com/adaptlearning/adapt-contrib-core/pull/817 for more information.**
-
 # Priority Labels
 
 Priority labels allow you to visually indicate which content is required or optional throughout your course. Labels can be displayed on menu items, sub menus, pages, articles, blocks, and components.
@@ -25,9 +21,9 @@ Common use cases:
 
 Priority labels require the following minimum plugin versions:
 
-- **adapt-contrib-core**: `[VERSION_PLACEHOLDER]`
-- **adapt-contrib-vanilla**: `[VERSION_PLACEHOLDER]` (for default styling)
-- **adapt-contrib-boxMenu**: `[VERSION_PLACEHOLDER]` (if using Box Menu)
+- **adapt-contrib-core**: `6.75.0`
+- **adapt-contrib-vanilla**: `9.30.0` (for default styling)
+- **adapt-contrib-boxMenu**: `7.7.0` (if using Box Menu)
 
 Other menu plugins will need updates to support priority labels on menu items.
 
