@@ -15,6 +15,8 @@ Common use cases:
 - Learning paths with mandatory core content and optional enrichment
 - Courses where learners need clear guidance on what they can skip
 
+**See also:** [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators) — how Priority fits alongside other framework states like Locked, Completion and Correctness.
+
 ## Plugin Version Requirements
 
 Priority labels require the following minimum plugin versions:

@@ -1,5 +1,7 @@
-- [The `_isLocked` attribute](#the-_isLocked-attribute) 
+- [The `_isLocked` attribute](#the-_isLocked-attribute)
 - [Using locking with menus](#using-locking-with-menus)
+
+**See also:** [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators) — how the Locked state fits alongside other framework states like Priority, Completion and Correctness.
 
 ## The _isLocked attribute
 

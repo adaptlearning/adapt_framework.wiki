@@ -12,7 +12,9 @@ All core models extend **adaptModel** (adaptModel.js), and so contain its attrib
 - [blockModel](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#block-model-attributes) (blockModel.js)  
 - [componentModel](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#component-model-attributes) (componentModel.js)  
 
-In addition, [questionModel.js](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#question-model-attributes) extends componentModel (componentModel.js). 
+In addition, [questionModel.js](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes#question-model-attributes) extends componentModel (componentModel.js).
+
+**See also:** [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators) — how attributes like `_isComplete`, `_isOptional`, `_isLocked` and `_isActive` translate into visual indicators for learners.
 
 An asterisk denotes that an attribute is required.  
 
