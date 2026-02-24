@@ -1,5 +1,3 @@
-# Priority Labels
-
 Priority labels allow you to visually indicate which content is required or optional throughout your course. Labels can be displayed on menu items, sub menus, pages, articles, blocks, and components.
 
 ## Overview
