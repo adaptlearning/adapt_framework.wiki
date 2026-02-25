@@ -1,6 +1,4 @@
-This page outlines the key states used across the Adapt framework and the visual indicators that communicate them to learners. It serves as a conceptual reference for framework and plugin developers.
-
-Based on [#3557](https://github.com/adaptlearning/adapt_framework/issues/3557). Contributions welcome — see the issue's TODO list for areas that need examples, references, and accessibility guidance.
+This page outlines the key states used across the Adapt framework and the visual indicators that communicate them to learners. It serves as a conceptual reference for framework and plugin developers. Based on [#3557](https://github.com/adaptlearning/adapt_framework/issues/3557).
 
 ## Priority
 
@@ -147,11 +145,31 @@ Assessment correctness tends to have more complex criteria than item and questio
 
 ## Accessibility
 
-*This section is a placeholder.* Standard accessibility practices for conveying these states to screen readers need to be documented. Contributions welcome — see [#3557](https://github.com/adaptlearning/adapt_framework/issues/3557).
+Each state is conveyed to screen readers through translatable ARIA labels defined in `_globals._accessibility._ariaLabels` in course.json. See [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) for the full configuration reference.
 
-Areas to cover:
+**State-specific labels:**
 
-- ARIA roles and properties for each state (e.g., `aria-disabled` for locked, `aria-selected` for selection)
-- `aria-live` regions for dynamic state changes
-- Screen reader announcements for completion and correctness feedback
-- Existing `ariaLabel` patterns used across core plugins
+| State | ARIA label key | Default text |
+| --- | --- | --- |
+| Complete | `complete` | "Completed" |
+| Incomplete | `incomplete` | "Incomplete" |
+| Correct | `answeredCorrectly` | "You answered correctly" |
+| Partly correct | `answeredPartlyCorrect` | "You answered partly correctly" |
+| Incorrect | `answeredIncorrectly` | "You answered incorrectly" |
+| Locked | `locked` | "Locked" |
+| Visited | `visited` | "Visited" |
+| Optional | `optionalContent` (PLP) | "Optional content" |
+| Required / Optional | `required`, `optional` (Priority labels) | "Required", "Optional" |
+
+**How states are communicated:**
+
+- **Composite `aria-label` attributes** — Multiple state labels are combined into a single `aria-label` on elements like PLP items and menu items (e.g., "Locked. Module 1.").
+- **`aria-disabled="true"`** — Applied alongside the locked label on menu items and PLP items to indicate non-interactive state.
+- **`aria-live="assertive"` regions** — Used for dynamic state changes such as correctness feedback on question submission and show/hide correct answer toggling. See [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels#live-regions) for details.
+- **`_isA11yCompletionDescriptionEnabled`** — Per-element toggle (default `true`) that controls whether completion state is announced for that element. Available on content objects, articles, blocks and components. See [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
+
+**Further reading:**
+
+- [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels) — `aria-expanded`, `aria-haspopup`, live regions
+- [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) — Full `_ariaLabels` configuration
+- [Accessibility](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility) — WCAG 2.2 AA compliance overview
