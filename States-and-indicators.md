@@ -153,13 +153,20 @@ Each state is conveyed to screen readers through translatable ARIA labels define
 | --- | --- | --- |
 | Complete | `complete` | "Completed" |
 | Incomplete | `incomplete` | "Incomplete" |
-| Correct | `answeredCorrectly` | "You answered correctly" |
-| Partly correct | `answeredPartlyCorrect` | "You answered partly correctly" |
-| Incorrect | `answeredIncorrectly` | "You answered incorrectly" |
+| Correct (announcement) | `answeredCorrectly` | "You answered correctly" |
+| Partly correct (announcement) | `answeredPartlyCorrect` | "You answered partly correct" |
+| Incorrect (announcement) | `answeredIncorrectly` | "You answered incorrectly" |
+| Correct (marking) | `correct` | "Correct" |
+| Partly correct (marking) | `partlyCorrect` | "Partly correct" |
+| Incorrect (marking) | `incorrect` | "Incorrect" |
+| Selected | `selectedAnswer` | "selected" |
+| Not selected | `unselectedAnswer` | "not selected" |
 | Locked | `locked` | "Locked" |
 | Visited | `visited` | "Visited" |
 | Optional | `optionalContent` (PLP) | "Optional content" |
 | Required / Optional | `required`, `optional` (Priority labels) | "Required", "Optional" |
+
+Note: Correctness has two sets of labels. The "announcement" labels are used in `aria-live` regions when answers are submitted. The "marking" labels are used on tick/cross indicators alongside question items.
 
 **How states are communicated:**
 
