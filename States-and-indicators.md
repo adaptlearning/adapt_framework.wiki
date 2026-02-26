@@ -16,10 +16,7 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 - PageLevelProgress "Optional Content" text
 - [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) (configurable per content type)
 
-**Related work:**
-
-- [Add text labels to boxMenu](https://github.com/adaptlearning/adapt-contrib-boxMenu/pull/193)
-- [Added accessibility text to schemas](https://github.com/adaptlearning/adapt-contrib-core/pull/521)
+*[PLACEHOLDER: screenshot of PLP drawer showing "Optional content" label on an item; screenshot of a menu item with an "Optional" or "Required" badge]*
 
 ## Locked
 
@@ -40,9 +37,7 @@ A locked icon and/or a disabled state is used to signify that something is locke
 - PageLevelProgress items
 - Menu items
 
-**Related work:**
-
-- [Lock icons implementation](https://github.com/adaptlearning/adapt-contrib-vanilla/issues/446#issuecomment-1991480958)
+*[PLACEHOLDER: screenshot of a locked trickle button with padlock icon; screenshot of a locked menu item with padlock icon and disabled state]*
 
 ## Visited
 
@@ -58,9 +53,7 @@ Page visited has two potential modes:
 - Menu progress bars showing more than the minimum notch
 - Component items showing highlighted and/or ticked where supported
 
-**Related work:**
-
-- [Add progressive indicators for narrative, hotgraphic, accordion](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/pull/221)
+*[PLACEHOLDER: screenshot of a menu showing a progress bar with a partial notch, indicating some content has been visited]*
 
 ## Selection
 
@@ -81,6 +74,8 @@ Page visited has two potential modes:
 - Matching highlighting / dropdown
 - Slider handle
 - Text input cursor
+
+*[PLACEHOLDER: screenshot of an MCQ with one radio selected and others unselected; screenshot of an accordion with one item highlighted/expanded]*
 
 ## Completion
 
@@ -109,6 +104,8 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 - Item visited ticks in Hotgraphic, Accordion, Media and Narrative
 - Item visited highlighting in Accordion, Narrative
 
+*[PLACEHOLDER: screenshot of PLP drawer showing unfilled, partly filled, and fully filled completion bars; screenshot of a question button with a tick; screenshot of a menu item with a completion tick]*
+
 ## Correctness
 
 'Correctness' is a sub-state of 'complete', such that something generally can't be wholly marked for correctness whilst being incomplete.
@@ -128,6 +125,8 @@ Correctness tends to apply to question components, question component items and 
 - Tutor for notify or inline feedback
 - Question buttons ticks and crosses
 - MCQ, GMCQ, Matching item ticks and crosses
+
+*[PLACEHOLDER: screenshot of a tutor notify popup showing correct feedback and one showing incorrect feedback; screenshot of MCQ items marked with ticks and crosses after submission]*
 
 ### Assessment level
 
