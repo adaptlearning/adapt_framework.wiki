@@ -76,6 +76,8 @@ Page visited has two potential modes:
 
 Where a component supports both Visited and [Selection](#selection), the visited indicator persists after interaction (e.g. a ticked accordion item), while the selection indicator reflects the currently active item.
 
+### Screenshots
+
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
   <figcaption>Menu showing a progress bar with a partial notch, indicating some content has been visited</figcaption>
@@ -100,6 +102,8 @@ Where a component supports both Visited and [Selection](#selection), the visited
 - Matching highlighting / dropdown
 - Slider handle
 - Text input cursor
+
+### Screenshots
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
@@ -137,6 +141,8 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 - Menu ticks
 - Item visited ticks in Hot Graphic, Accordion, Media and Narrative
 - Item visited highlighting in Accordion, Narrative
+
+### Screenshots
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
@@ -187,6 +193,8 @@ Correctness tends to apply to question components, question component items and 
 | Correct | Tick on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
 | Partly correct | Cross on question button; feedback via Tutor |
 | Incorrect | Cross on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
+
+### Screenshots
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
