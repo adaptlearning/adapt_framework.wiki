@@ -53,6 +53,8 @@ Page visited has two potential modes:
 - Menu progress bars showing more than the minimum notch
 - Component items showing highlighted and/or ticked where supported
 
+Where a component supports both Visited and [Selection](#selection), the visited indicator persists after interaction (e.g. a ticked accordion item), while the selection indicator reflects the currently active item.
+
 *[PLACEHOLDER: screenshot of a menu showing a progress bar with a partial notch, indicating some content has been visited]*
 
 ## Selection
@@ -106,6 +108,27 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 
 *[PLACEHOLDER: screenshot of PLP drawer showing unfilled, partly filled, and fully filled completion bars; screenshot of a question button with a tick; screenshot of a menu item with a completion tick]*
 
+### Configuring PLP completion tracking
+
+[Page Level Progress](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress) tracks completion independently at article, block, and component level. Each level can be opted out by setting `_pageLevelProgress._isEnabled: false` on that content object — this removes it from the PLP drawer entirely, leaving its parent to represent the progress instead.
+
+#### Branching content
+
+In courses that use [adapt-contrib-branching](https://github.com/adaptlearning/adapt-contrib-branching), learners follow one of several paths through an article. If PLP tracks at block or component level, the blocks on untaken branches may appear incomplete in the drawer — even though the learner completed a valid path.
+
+The recommended approach is to disable PLP on the individual blocks within the branching article and let PLP track at article level. The branching plugin handles article completion automatically: when a learner reaches a branching endpoint, the article's completion is triggered regardless of which path was taken. PLP block-level opt-out must be configured by the course author.
+
+```json
+{
+  "_type": "block",
+  "_pageLevelProgress": {
+    "_isEnabled": false
+  }
+}
+```
+
+See the [adapt-contrib-pageLevelProgress wiki](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/wiki) for full configuration reference.
+
 ## Correctness
 
 'Correctness' is a sub-state of 'complete', such that something generally can't be wholly marked for correctness whilst being incomplete.
@@ -114,17 +137,11 @@ Correctness tends to apply to question components, question component items and 
 
 ### Component / item level
 
-| Name | Current indicator |
+| Name | Indicators |
 | --- | --- |
-| Correct | Tick and/or feedback |
-| Partly correct | Cross and/or feedback |
-| Incorrect | Cross and/or feedback |
-
-**Current indicators:**
-
-- Tutor for notify or inline feedback
-- Question buttons ticks and crosses
-- MCQ, GMCQ, Matching item ticks and crosses
+| Correct | Tick on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
+| Partly correct | Cross on question button; feedback via Tutor |
+| Incorrect | Cross on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
 
 *[PLACEHOLDER: screenshot of a tutor notify popup showing correct feedback and one showing incorrect feedback; screenshot of MCQ items marked with ticks and crosses after submission]*
 
