@@ -11,20 +11,22 @@ This page outlines the key states used across the Adapt framework and the visual
 
 The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**Current indicators:**
+### Current indicators
 
 - Page Level Progress "Optional Content" text
 - [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) - Configurable per content type (menu item shown below)
 
-**Screenshots**
+### Screenshots
 
-<img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
+<figure>
+  <img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" />
+  <figcaption>PLP drawer showing 'Optional content' label on an item</figcaption>
+</figure>
 
-_PLP drawer showing 'Optional content' label on an item_<br>
-
-<img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" /><br>
-
-_Menu item with 'optional' badge label_
+<figure>
+  <img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" />
+  <figcaption>Menu item with 'optional' badge label</figcaption>
+</figure>
 
 ## Locked
 
@@ -37,7 +39,7 @@ Items which should not yet be accessed or which have criteria to unlock them can
 
 The key model attribute is [`_isLocked`](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes), controlled via `_lockType`. See [Locking objects with '_isLocked' and '_lockType'](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-'_isLocked'-and-'_lockType') for configuration details.
 
-**Current indicators:**
+### Current indicators
 
 A locked icon and/or a disabled state is used to signify that something is locked:
 
@@ -45,14 +47,17 @@ A locked icon and/or a disabled state is used to signify that something is locke
 - Page Level Progress items
 - Menu items
 
-**Screenshots**
+### Screenshots
 
-<img width="300" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" /><br>
-_Locked Trickle button beneath a Narrative component_
+<figure>
+  <img width="300" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" />
+  <figcaption>Locked Trickle button beneath a Narrative component</figcaption>
+</figure>
 
-<img width="300" alt="Locked content object item on a menu" src="https://github.com/user-attachments/assets/338525c5-305b-436a-820e-cb3147da0c40" /><br>
-
-_Locked menu item with padlock icon_
+<figure>
+  <img width="300" alt="Locked content object item on a menu" src="https://github.com/user-attachments/assets/338525c5-305b-436a-820e-cb3147da0c40" />
+  <figcaption>Locked menu item with padlock icon</figcaption>
+</figure>
 
 
 ## Visited
@@ -64,14 +69,17 @@ Page visited has two potential modes:
 1. The page was opened in this session
 2. The page was restored and some of its descendants were completed or visited
 
-**Current indicators:**
+### Current indicators
 
 - Menu progress bars showing more than the minimum notch
 - Component items showing highlighted and/or ticked where supported
 
 Where a component supports both Visited and [Selection](#selection), the visited indicator persists after interaction (e.g. a ticked accordion item), while the selection indicator reflects the currently active item.
 
-*[PLACEHOLDER: screenshot of a menu showing a progress bar with a partial notch, indicating some content has been visited]*
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Menu showing a progress bar with a partial notch, indicating some content has been visited</figcaption>
+</figure>
 
 ## Selection
 
@@ -82,7 +90,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 | Selected | The user has chosen this item. |
 | Not Selected | The user has not chosen this item. |
 
-**Current indicators:**
+### Current indicators
 
 - MCQ radio and checkboxes, either unfilled or filled
 - GMCQ highlighting
@@ -93,7 +101,15 @@ Where a component supports both Visited and [Selection](#selection), the visited
 - Slider handle
 - Text input cursor
 
-*[PLACEHOLDER: screenshot of an MCQ with one radio selected and others unselected; screenshot of an accordion with one item highlighted/expanded]*
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>MCQ with one radio selected and others unselected</figcaption>
+</figure>
+
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Accordion with one item highlighted/expanded</figcaption>
+</figure>
 
 ## Completion
 
@@ -112,7 +128,7 @@ Completion applies to menus, pages, articles, blocks and components. For present
 
 The key model attributes are [`_isComplete` and `_isInteractionComplete`](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**Current indicators:**
+### Current indicators
 
 - Page Level Progress bars — unfilled, partly filled or filled — on menu items, the navigation bar, drawer items and title asides
 - Question buttons marking central icon with a tick or cross
@@ -122,7 +138,20 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 - Item visited ticks in Hot Graphic, Accordion, Media and Narrative
 - Item visited highlighting in Accordion, Narrative
 
-*[PLACEHOLDER: screenshot of PLP drawer showing unfilled, partly filled, and fully filled completion bars; screenshot of a question button with a tick; screenshot of a menu item with a completion tick]*
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>PLP drawer showing unfilled, partly filled, and fully filled completion bars</figcaption>
+</figure>
+
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Question button with a tick indicating correct answer</figcaption>
+</figure>
+
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Menu item with a completion tick</figcaption>
+</figure>
 
 ### Configuring PLP completion tracking
 
@@ -159,7 +188,20 @@ Correctness tends to apply to question components, question component items and 
 | Partly correct | Cross on question button; feedback via Tutor |
 | Incorrect | Cross on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
 
-*[PLACEHOLDER: screenshot of a tutor notify popup showing correct feedback and one showing incorrect feedback; screenshot of MCQ items marked with ticks and crosses after submission]*
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Tutor notify popup showing correct feedback</figcaption>
+</figure>
+
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>Tutor notify popup showing incorrect feedback</figcaption>
+</figure>
+
+<figure>
+  <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="" />
+  <figcaption>MCQ items marked with ticks and crosses after submission</figcaption>
+</figure>
 
 ### Assessment level
 
@@ -170,7 +212,7 @@ Assessment correctness tends to have more complex criteria than item and questio
 | Pass | The specified criteria have been met. |
 | Fail | The specified criteria have not been met. |
 
-**Correctness feedback includes:**
+#### Correctness feedback includes
 
 - Assessment results
 - LMS completion/pass/fail status
@@ -179,7 +221,7 @@ Assessment correctness tends to have more complex criteria than item and questio
 
 Each state is conveyed to screen readers through translatable ARIA labels defined in `_globals._accessibility._ariaLabels` in course.json. See [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) for the full configuration reference.
 
-**State-specific labels:**
+### State-specific labels
 
 | State | ARIA label key | Default text |
 | --- | --- | --- |
@@ -200,14 +242,14 @@ Each state is conveyed to screen readers through translatable ARIA labels define
 
 Note: Correctness has two sets of labels. The "announcement" labels are used in `aria-live` regions when answers are submitted. The "marking" labels are used on tick/cross indicators alongside question items.
 
-**How states are communicated:**
+### How states are communicated
 
 - **Composite `aria-label` attributes** — Multiple state labels are combined into a single `aria-label` on elements like PLP items and menu items (e.g., "Locked. Module 1.").
 - **`aria-disabled="true"`** — Applied alongside the locked label on menu items and PLP items to indicate non-interactive state.
 - **`aria-live="assertive"` regions** — Used for dynamic state changes such as correctness feedback on question submission and show/hide correct answer toggling. See [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels#live-regions) for details.
 - **`_isA11yCompletionDescriptionEnabled`** — Per-element toggle (default `true`) that controls whether completion state is announced for that element. Available on content objects, articles, blocks and components. See [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
 
-**Further reading:**
+### Further reading
 
 - [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels) — `aria-expanded`, `aria-haspopup`, live regions
 - [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) — Full `_ariaLabels` configuration
