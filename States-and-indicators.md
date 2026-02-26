@@ -13,10 +13,14 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 
 **Current indicators:**
 
-- PageLevelProgress "Optional Content" text
-- [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) (configurable per content type)
+- Page Level Progress "Optional Content" text
 
-*[PLACEHOLDER: screenshot of PLP drawer showing "Optional content" label on an item; screenshot of a menu item with an "Optional" or "Required" badge]*
+<img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
+
+- [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) - Configurable per content type (menu item shown below)
+
+<img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" />
+
 
 ## Locked
 
@@ -34,7 +38,7 @@ The key model attribute is [`_isLocked`](https://github.com/adaptlearning/adapt_
 A locked icon and/or a disabled state is used to signify that something is locked:
 
 - Trickle buttons
-- PageLevelProgress items
+- Page Level Progress items
 - Menu items
 
 *[PLACEHOLDER: screenshot of a locked trickle button with padlock icon; screenshot of a locked menu item with padlock icon and disabled state]*
@@ -70,7 +74,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 
 - MCQ radio and checkboxes, either unfilled or filled
 - GMCQ highlighting
-- Hotgraphic pagination
+- Hot Graphic pagination
 - Accordion highlighting / expansion
 - Narrative indicator highlighting
 - Matching highlighting / dropdown
@@ -98,12 +102,12 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 
 **Current indicators:**
 
-- PageLevelProgress bars — unfilled, partly filled or filled — on menu items, the navigation bar, drawer items and title asides
+- Page Level Progress bars — unfilled, partly filled or filled — on menu items, the navigation bar, drawer items and title asides
 - Question buttons marking central icon with a tick or cross
 - Question buttons disablement
 - Question interface disablement
 - Menu ticks
-- Item visited ticks in Hotgraphic, Accordion, Media and Narrative
+- Item visited ticks in Hot Graphic, Accordion, Media and Narrative
 - Item visited highlighting in Accordion, Narrative
 
 *[PLACEHOLDER: screenshot of PLP drawer showing unfilled, partly filled, and fully filled completion bars; screenshot of a question button with a tick; screenshot of a menu item with a completion tick]*
