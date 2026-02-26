@@ -20,12 +20,12 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 
 <figure>
   <img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
-  <figcaption>PLP drawer showing 'Optional content' label on an item</figcaption>
+  <figcaption><i>PLP drawer showing 'Optional content' label on an item</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" /><br>
-  <figcaption>Menu item with 'optional' badge label</figcaption>
+  <figcaption><i>Menu item with 'optional' badge label</i></figcaption>
 </figure>
 
 ## Locked
@@ -51,12 +51,12 @@ A locked icon and/or a disabled state is used to signify that something is locke
 
 <figure>
   <img width="300" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" /><br>
-  <figcaption>Locked Trickle button beneath a Narrative component</figcaption>
+  <figcaption><i>Locked Trickle button beneath a Narrative component</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" alt="Locked content object item on a menu" src="https://github.com/user-attachments/assets/338525c5-305b-436a-820e-cb3147da0c40" /><br>
-  <figcaption>Locked menu item with padlock icon</figcaption>
+  <figcaption><i>Locked menu item with padlock icon</i></figcaption>
 </figure>
 
 
@@ -80,7 +80,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Menu showing a progress bar with a partial notch, indicating some content has been visited</figcaption>
+  <figcaption><i>Menu showing a progress bar with a partial notch, indicating some content has been visited</i></figcaption>
 </figure>
 
 ## Selection
@@ -107,12 +107,12 @@ Where a component supports both Visited and [Selection](#selection), the visited
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>MCQ with one radio selected and others unselected</figcaption>
+  <figcaption><i>MCQ with one radio selected and others unselected</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Accordion with one item highlighted/expanded</figcaption>
+  <figcaption><i>Accordion with one item highlighted/expanded</i></figcaption>
 </figure>
 
 ## Completion
@@ -146,17 +146,17 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>PLP drawer showing unfilled, partly filled, and fully filled completion bars</figcaption>
+  <figcaption><i>PLP drawer showing unfilled, partly filled, and fully filled completion bars</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Question button with a tick indicating correct answer</figcaption>
+  <figcaption><i>Question button with a tick indicating correct answer</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Menu item with a completion tick</figcaption>
+  <figcaption><i>Menu item with a completion tick</i></figcaption>
 </figure>
 
 ### Configuring PLP completion tracking
@@ -198,17 +198,17 @@ Correctness tends to apply to question components, question component items and 
 
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Tutor notify popup showing correct feedback</figcaption>
+  <figcaption><i>Tutor notify popup showing correct feedback</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>Tutor notify popup showing incorrect feedback</figcaption>
+  <figcaption><i>Tutor notify popup showing incorrect feedback</i></figcaption>
 </figure>
 <br><br>
 <figure>
   <img width="300" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption>MCQ items marked with ticks and crosses after submission</figcaption>
+  <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption>
 </figure>
 
 ### Assessment level
