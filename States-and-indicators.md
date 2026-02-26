@@ -1,4 +1,4 @@
-This page outlines the key states used across the Adapt framework and the visual indicators that communicate them to learners. It serves as a conceptual reference for framework and plugin developers. Based on [#3557](https://github.com/adaptlearning/adapt_framework/issues/3557).
+This page outlines the key states used across the Adapt framework and the visual indicators that communicate them to learners. It serves as a conceptual reference for framework and plugin developers.
 
 ## Priority
 
