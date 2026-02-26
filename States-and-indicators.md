@@ -14,13 +14,17 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 **Current indicators:**
 
 - Page Level Progress "Optional Content" text
+- [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) - Configurable per content type (menu item shown below)
+
+**Screenshots**
 
 <img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
 
-- [Priority labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels) - Configurable per content type (menu item shown below)
+_PLP drawer showing 'Optional content' label on an item_<br>
 
-<img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" />
+<img width="300" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" /><br>
 
+_Menu item with 'optional' badge label_
 
 ## Locked
 
@@ -41,7 +45,15 @@ A locked icon and/or a disabled state is used to signify that something is locke
 - Page Level Progress items
 - Menu items
 
-*[PLACEHOLDER: screenshot of a locked trickle button with padlock icon; screenshot of a locked menu item with padlock icon and disabled state]*
+**Screenshots**
+
+<img width="300" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" /><br>
+_Locked Trickle button beneath a Narrative component_
+
+<img width="300" alt="Locked content object item on a menu" src="https://github.com/user-attachments/assets/338525c5-305b-436a-820e-cb3147da0c40" /><br>
+
+_Locked menu item with padlock icon_
+
 
 ## Visited
 
