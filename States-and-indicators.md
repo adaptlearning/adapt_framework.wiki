@@ -19,7 +19,7 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 ### Screenshots
 
 <figure>
-  <img width="400" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
+  <img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" /><br>
   <figcaption><i>PLP drawer showing 'Optional content' label on an item</i></figcaption>
 </figure>
 <br><br>
@@ -145,7 +145,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 ### Screenshots
 
 <figure>
-  <img width="400" alt="PLP" src="https://github.com/user-attachments/assets/168139ca-88a9-42d0-a5e6-19c47f208510" /><br>
+  <img width="300" alt="PLP" src="https://github.com/user-attachments/assets/168139ca-88a9-42d0-a5e6-19c47f208510" /><br>
   <figcaption><i>PLP drawer showing unfilled, partly filled, and fully filled completion bars</i></figcaption>
 </figure>
 <br><br>
