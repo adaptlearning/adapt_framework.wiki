@@ -220,6 +220,11 @@ Assessment correctness tends to have more complex criteria than item and questio
 - Assessment results
 - LMS completion/pass/fail status
 
+<figure>
+  <img width="400" alt="Assessment Results" src="https://github.com/user-attachments/assets/146fc5f3-af23-4a53-bbc4-e47e247a1b4b" /><br>
+  <figcaption><i>Assessment Results component showing how the learner performed</i></figcaption>
+</figure>
+
 ## Accessibility
 
 Each state is conveyed to screen readers through translatable ARIA labels defined in `_globals._accessibility._ariaLabels` in course.json. See [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) for the full configuration reference.
