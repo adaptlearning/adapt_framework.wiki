@@ -150,7 +150,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 </figure>
 <br><br>
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/9e341a50-599a-4c07-9a59-cdb8e06b642f" /><br>
   <figcaption><i>Question button with a tick indicating correct answer</i></figcaption>
 </figure>
 <br><br>
@@ -207,7 +207,7 @@ Correctness tends to apply to question components, question component items and 
 </figure>
 <br><br>
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/3b6fbb9a-84ec-4349-9529-e2470463d2f1" />
   <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption>
 </figure>
 
