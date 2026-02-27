@@ -144,7 +144,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 ### Current indicators
 
 - Page Level Progress bars — unfilled, partly filled or filled — on menu items, the navigation bar, drawer items and title asides
-- Question buttons marking central icon with a tick or cross
+- Question marking icon (tick or cross) appears between the question buttons on completion (symbol determined by correctness)
 - Question action buttons disabled or hidden after final submission (Submit, Reset, Show correct answer)
 - Question inputs disabled after final submission, preventing re-selection (radio buttons, checkboxes, dropdowns)
 - Menu ticks
@@ -160,7 +160,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 <br><br>
 <figure>
   <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/9e341a50-599a-4c07-9a59-cdb8e06b642f" /><br>
-  <figcaption><i>Question button with a tick indicating correct answer</i></figcaption>
+  <figcaption><i>Completed question with marking icon indicating a correct answer</i></figcaption>
 </figure>
 <br><br>
 <figure>
@@ -199,9 +199,9 @@ Correctness tends to apply to question components, question component items and 
 
 | Name | Indicators |
 | --- | --- |
-| Correct | Tick on question button; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
-| Partly correct | Cross on question button; feedback via Tutor |
-| Incorrect | Cross on question button; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
+| Correct | Tick on marking icon; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
+| Partly correct | Cross on marking icon; feedback via Tutor |
+| Incorrect | Cross on marking icon; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
 
 ### Screenshots
 
