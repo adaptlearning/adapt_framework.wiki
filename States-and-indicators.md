@@ -197,13 +197,8 @@ Correctness tends to apply to question components, question component items and 
 ### Screenshots
 
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="Popup" src="https://github.com/user-attachments/assets/75122eb2-cf16-4df6-af1e-8b8825216056" /><br>
   <figcaption><i>Tutor notify popup showing correct feedback</i></figcaption>
-</figure>
-<br><br>
-<figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
-  <figcaption><i>Tutor notify popup showing incorrect feedback</i></figcaption>
 </figure>
 <br><br>
 <figure>
