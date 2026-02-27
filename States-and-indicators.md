@@ -28,6 +28,15 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
   <figcaption><i>Menu item with 'optional' badge label</i></figcaption>
 </figure>
 
+### Configuration example
+
+```json
+{
+  "_type": "block",
+  "_isOptional": true
+}
+```
+
 ## Locked
 
 Items which should not yet be accessed or which have criteria to unlock them can be considered 'locked'.
@@ -256,6 +265,25 @@ Note: Correctness has two sets of labels. The "announcement" labels are used in 
 - **`aria-disabled="true"`** — Applied alongside the locked label on menu items and PLP items to indicate non-interactive state.
 - **`aria-live="assertive"` regions** — Used for dynamic state changes such as correctness feedback on question submission and show/hide correct answer toggling. See [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels#live-regions) for details.
 - **`_isA11yCompletionDescriptionEnabled`** — Per-element toggle (default `true`) that controls whether completion state is announced for that element. Available on content objects, articles, blocks and components. See [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes).
+
+### Configuring ARIA labels
+
+To override the default text for any state label, add the key to `_globals._accessibility._ariaLabels` in `course.json`:
+
+```json
+{
+  "_globals": {
+    "_accessibility": {
+      "_ariaLabels": {
+        "complete": "Finished",
+        "locked": "Not yet available"
+      }
+    }
+  }
+}
+```
+
+See [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels) for all available keys and their defaults.
 
 ### Further reading
 
