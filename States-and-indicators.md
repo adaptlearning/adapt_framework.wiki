@@ -50,7 +50,7 @@ A locked icon and/or a disabled state is used to signify that something is locke
 ### Screenshots
 
 <figure>
-  <img width="400" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" /><br>
+  <img width="500" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" /><br>
   <figcaption><i>Locked Trickle button beneath a Narrative component</i></figcaption>
 </figure>
 <br><br>
@@ -111,7 +111,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 </figure>
 <br><br>
 <figure>
-  <img width="400" alt="accordion" src="https://github.com/user-attachments/assets/1df2dbb6-d27f-46a2-83bd-588cf76d6aaa" /><br>
+  <img width="500" alt="accordion" src="https://github.com/user-attachments/assets/1df2dbb6-d27f-46a2-83bd-588cf76d6aaa" /><br>
   <figcaption><i>Accordion with one item highlighted/expanded</i></figcaption>
 </figure>
 
@@ -197,7 +197,7 @@ Correctness tends to apply to question components, question component items and 
 ### Screenshots
 
 <figure>
-  <img width="400" alt="Popup" src="https://github.com/user-attachments/assets/75122eb2-cf16-4df6-af1e-8b8825216056" /><br>
+  <img width="500" alt="Popup" src="https://github.com/user-attachments/assets/75122eb2-cf16-4df6-af1e-8b8825216056" /><br>
   <figcaption><i>Tutor notify popup showing correct feedback</i></figcaption>
 </figure>
 <br><br>
@@ -221,7 +221,7 @@ Assessment correctness tends to have more complex criteria than item and questio
 - LMS completion/pass/fail status
 
 <figure>
-  <img width="400" alt="Assessment Results" src="https://github.com/user-attachments/assets/146fc5f3-af23-4a53-bbc4-e47e247a1b4b" /><br>
+  <img width="500" alt="Assessment Results" src="https://github.com/user-attachments/assets/146fc5f3-af23-4a53-bbc4-e47e247a1b4b" /><br>
   <figcaption><i>Assessment Results component showing how the learner performed</i></figcaption>
 </figure>
 
