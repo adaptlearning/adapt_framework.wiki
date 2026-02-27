@@ -28,7 +28,7 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
   <figcaption><i>Menu item with 'optional' badge label</i></figcaption>
 </figure>
 
-### Configuration example
+### Configuring optional content
 
 ```json
 {
@@ -199,9 +199,9 @@ Correctness tends to apply to question components, question component items and 
 
 | Name | Indicators |
 | --- | --- |
-| Correct | Tick on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
+| Correct | Tick on question button; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
 | Partly correct | Cross on question button; feedback via Tutor |
-| Incorrect | Cross on question button and item marking (MCQ, GMCQ, Matching); feedback via Tutor |
+| Incorrect | Cross on question button; feedback via Tutor; item marking on MCQ, GMCQ, Matching (if `_canShowCorrectness` is enabled) |
 
 ### Screenshots
 
@@ -214,6 +214,21 @@ Correctness tends to apply to question components, question component items and 
   <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/3b6fbb9a-84ec-4349-9529-e2470463d2f1" /><br>
   <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption>
 </figure>
+
+### Configuring correctness marking
+
+Two properties control how correctness is displayed on a question component:
+
+- `_canShowMarking` — shows a tick or cross on the question button (default `true`)
+- `_canShowCorrectness` — shows tick/cross marking on individual items, e.g. MCQ options (default `false`); enabling this replaces the "show correct answer" toggle button
+
+```json
+{
+  "_component": "mcq",
+  "_canShowMarking": true,
+  "_canShowCorrectness": true
+}
+```
 
 ### Assessment level
 
