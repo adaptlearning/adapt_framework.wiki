@@ -79,7 +79,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 ### Screenshots
 
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="Menu item" src="https://github.com/user-attachments/assets/b8c87647-0dd7-436d-8280-aca05cd82a1e" /><br>
   <figcaption><i>Menu showing a progress bar with a partial notch, indicating some content has been visited</i></figcaption>
 </figure>
 
@@ -106,12 +106,12 @@ Where a component supports both Visited and [Selection](#selection), the visited
 ### Screenshots
 
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/25e889b1-926f-44f2-aaec-23a8a14c0565" /><br>
   <figcaption><i>MCQ with one radio selected and others unselected</i></figcaption>
 </figure>
 <br><br>
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="accordion" src="https://github.com/user-attachments/assets/1df2dbb6-d27f-46a2-83bd-588cf76d6aaa" /><br>
   <figcaption><i>Accordion with one item highlighted/expanded</i></figcaption>
 </figure>
 
