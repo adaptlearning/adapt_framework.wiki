@@ -145,7 +145,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 ### Screenshots
 
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="PLP" src="https://github.com/user-attachments/assets/168139ca-88a9-42d0-a5e6-19c47f208510" /><br>
   <figcaption><i>PLP drawer showing unfilled, partly filled, and fully filled completion bars</i></figcaption>
 </figure>
 <br><br>
@@ -155,7 +155,7 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 </figure>
 <br><br>
 <figure>
-  <img width="400" src="https://github.com/adaptlearning/documentation/raw/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" /><br>
+  <img width="400" alt="Menu item" src="https://github.com/user-attachments/assets/88a71a98-7409-43db-8cae-1b61ab8c3b44" /><br>
   <figcaption><i>Menu item with a completion tick</i></figcaption>
 </figure>
 
