@@ -207,7 +207,7 @@ Correctness tends to apply to question components, question component items and 
 </figure>
 <br><br>
 <figure>
-  <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/3b6fbb9a-84ec-4349-9529-e2470463d2f1" />
+  <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/3b6fbb9a-84ec-4349-9529-e2470463d2f1" /><br>
   <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption>
 </figure>
 
