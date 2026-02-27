@@ -145,8 +145,8 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 
 - Page Level Progress bars — unfilled, partly filled or filled — on menu items, the navigation bar, drawer items and title asides
 - Question buttons marking central icon with a tick or cross
-- Question buttons disablement
-- Question interface disablement
+- Question action buttons disabled or hidden after final submission (Submit, Reset, Show correct answer)
+- Question inputs disabled after final submission, preventing re-selection (radio buttons, checkboxes, dropdowns)
 - Menu ticks
 - Item visited ticks in Hot Graphic, Accordion, Media and Narrative
 - Item visited highlighting in Accordion, Narrative
