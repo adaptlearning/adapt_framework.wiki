@@ -19,12 +19,12 @@ The key model attribute is [`_isOptional`](https://github.com/adaptlearning/adap
 ### Screenshots
 
 <figure>
-  <figcaption><i>PLP drawer showing 'Optional content' label on an item</i></figcaption>
+  <figcaption><i>PLP drawer showing 'Optional content' label on an item</i></figcaption><br>
   <img width="300" alt="PLP drawer showing 'Optional content' label on an item" src="https://github.com/user-attachments/assets/85c2590a-c39a-4076-ab54-b0d55f607b23" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>Menu item with 'optional' badge label</i></figcaption>
+  <figcaption><i>Menu item with 'optional' badge label</i></figcaption><br>
   <img width="400" alt="Menu item with 'optional' badge label" src="https://github.com/user-attachments/assets/589f8aba-0898-4353-8279-64ee417d3496" />
 </figure>
 
@@ -59,12 +59,12 @@ A locked icon and/or a disabled state is used to signify that something is locke
 ### Screenshots
 
 <figure>
-  <figcaption><i>Locked Trickle button beneath a Narrative component</i></figcaption>
+  <figcaption><i>Locked Trickle button beneath a Narrative component</i></figcaption><br>
   <img width="500" alt="Locked Trickle button" src="https://github.com/user-attachments/assets/8d9b6acb-97d5-4645-bb74-11b56bc4c6e7" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>Locked menu item with padlock icon</i></figcaption>
+  <figcaption><i>Locked menu item with padlock icon</i></figcaption><br>
   <img width="400" alt="Locked content object item on a menu" src="https://github.com/user-attachments/assets/338525c5-305b-436a-820e-cb3147da0c40" />
 </figure>
 
@@ -88,7 +88,7 @@ Where a component supports both Visited and [Selection](#selection), the visited
 ### Screenshots
 
 <figure>
-  <figcaption><i>Menu showing a progress bar with a partial notch, indicating some content has been visited</i></figcaption>
+  <figcaption><i>Menu showing a progress bar with a partial notch, indicating some content has been visited</i></figcaption><br>
   <img width="400" alt="Menu item" src="https://github.com/user-attachments/assets/b8c87647-0dd7-436d-8280-aca05cd82a1e" />
 </figure>
 
@@ -115,12 +115,12 @@ Where a component supports both Visited and [Selection](#selection), the visited
 ### Screenshots
 
 <figure>
-  <figcaption><i>MCQ with one radio selected and others unselected</i></figcaption>
+  <figcaption><i>MCQ with one radio selected and others unselected</i></figcaption><br>
   <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/25e889b1-926f-44f2-aaec-23a8a14c0565" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>Accordion with one item highlighted/expanded</i></figcaption>
+  <figcaption><i>Accordion with one item highlighted/expanded</i></figcaption><br>
   <img width="500" alt="accordion" src="https://github.com/user-attachments/assets/1df2dbb6-d27f-46a2-83bd-588cf76d6aaa" />
 </figure>
 
@@ -154,17 +154,17 @@ The key model attributes are [`_isComplete` and `_isInteractionComplete`](https:
 ### Screenshots
 
 <figure>
-  <figcaption><i>PLP drawer showing unfilled, partly filled, and fully filled completion bars</i></figcaption>
+  <figcaption><i>PLP drawer showing unfilled, partly filled, and fully filled completion bars</i></figcaption><br>
   <img width="300" alt="PLP" src="https://github.com/user-attachments/assets/168139ca-88a9-42d0-a5e6-19c47f208510" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>Completed question with marking icon indicating a correct answer</i></figcaption>
+  <figcaption><i>Completed question with marking icon indicating a correct answer</i></figcaption><br>
   <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/9e341a50-599a-4c07-9a59-cdb8e06b642f" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>Menu item with a completion tick</i></figcaption>
+  <figcaption><i>Menu item with a completion tick</i></figcaption><br>
   <img width="400" alt="Menu item" src="https://github.com/user-attachments/assets/88a71a98-7409-43db-8cae-1b61ab8c3b44" />
 </figure>
 
@@ -206,12 +206,12 @@ Correctness tends to apply to question components, question component items and 
 ### Screenshots
 
 <figure>
-  <figcaption><i>Tutor notify popup showing correct feedback</i></figcaption>
+  <figcaption><i>Tutor notify popup showing correct feedback</i></figcaption><br>
   <img width="500" alt="Popup" src="https://github.com/user-attachments/assets/75122eb2-cf16-4df6-af1e-8b8825216056" />
 </figure>
 <br><br>
 <figure>
-  <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption>
+  <figcaption><i>MCQ items marked with ticks and crosses after submission</i></figcaption><br>
   <img width="400" alt="MCQ" src="https://github.com/user-attachments/assets/3b6fbb9a-84ec-4349-9529-e2470463d2f1" />
 </figure>
 
@@ -245,7 +245,7 @@ Assessment correctness tends to have more complex criteria than item and questio
 - LMS completion/pass/fail status
 
 <figure>
-  <figcaption><i>Assessment Results component showing how the learner performed</i></figcaption>
+  <figcaption><i>Assessment Results component showing how the learner performed</i></figcaption><br>
   <img width="500" alt="Assessment Results" src="https://github.com/user-attachments/assets/146fc5f3-af23-4a53-bbc4-e47e247a1b4b" />
 </figure>
 
