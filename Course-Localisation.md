@@ -155,7 +155,7 @@ Example of styles that target the value of the lang attribute:
 By default all language folders are built with the `grunt build` command. As of v2.0.14 the Adapt framework allows you to specify which languages to build. Use the `--languages` flag to specify an individual language or a subset of languages separated by a comma. To build just the German and French versions of a course, run the following command:
 
 ```bash
-grunt build --languages=“fr,de”
+grunt build --languages="fr,de"
 ```
 
 ## Resources
