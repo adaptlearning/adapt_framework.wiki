@@ -36,7 +36,7 @@
 * [Core Modules](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules)
 * [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators)
   * [Priority Labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels)
-* [Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Framework-Right-to-Left-\(RTL\)-support)
+* [Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Right-to-Left-(RTL)-support)
 * [Web Security Audit](https://github.com/adaptlearning/adapt_framework/wiki/Web-Security-Audit)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
