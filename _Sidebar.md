@@ -46,6 +46,7 @@
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
 * [Adapt Command Line Interface](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface)
 * [Adapt Framework Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Framework-Right-to-Left-\(RTL\)-support)
+* [Migration scripts](https://github.com/adaptlearning/adapt_framework/wiki/Migration-scripts)
 
 ----------------
 
