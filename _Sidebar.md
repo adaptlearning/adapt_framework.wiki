@@ -55,7 +55,7 @@
 
 ### Resources
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)
-* [Underscore → ES5 support](https://github.com/adaptlearning/adapt_framework/wiki/Underscore-%E2%86%92-ES5-support)
+* [Underscore → Native JavaScript](https://github.com/adaptlearning/adapt_framework/wiki/Underscore-%E2%86%92-Native-JavaScript)
 * [Accessibility](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility)
   * [ARIA Roles and Labels](https://github.com/adaptlearning/adapt_framework/wiki/ARIA-Roles-and-Labels)
   * [Globals and ARIA Labels](https://github.com/adaptlearning/adapt_framework/wiki/Globals-and-ARIA-Labels)
@@ -65,5 +65,5 @@
   * [Accessibility v4 → v5](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility-v4-%E2%86%92-v5)
 * [Adapt v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5)
 * [Adapt v5.3 - ES6-8](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5.3-%E2%86%92-the-one-with-ES6-to-8-support)
-* [ES6 Modules and JSX](https://github.com/adaptlearning/adapt_framework/wiki/ES6-Modules-and-JSX)
+* [ES6 Modules and JSX](https://github.com/adaptlearning/adapt_framework/wiki/ES6-Modules-and-JSX-Support-\(v5.12.0-\))
 * [SCORM and synchronous XHR](https://github.com/adaptlearning/adapt_framework/wiki/SCORM,-closing-windows,-LMSFinish-and-synchronous-XHR-dismissals)
