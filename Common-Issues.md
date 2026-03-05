@@ -24,6 +24,12 @@ grunt server
 
 ## Running your course
 
+### Course fails to load when opened directly from the filesystem
+
+Adapt courses must be served over HTTP or HTTPS. Opening `index.html` directly in a browser via a `file://` path will fail due to browser security restrictions, even if all files are present.
+
+Use `grunt server` to preview locally, or deploy to any web server.
+
 ### Server does not support JSON mime-type
 
 Some web servers — typically Microsoft IIS or SharePoint — do not serve `.json` files by default, causing the course to fail on load.
