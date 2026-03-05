@@ -1,4 +1,5 @@
 ### Getting Started
+
 * [Framework in Five Minutes](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes)
 * [Setting up Your Development Environment](https://github.com/adaptlearning/adapt_framework/wiki/Setting-up-your-development-environment)  
 * [Manual Installation of the Adapt Framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework)
@@ -10,6 +11,7 @@
 ----------------
 
 ### Course Authoring
+
 * [Creating Your First Course](https://github.com/adaptlearning/adapt_framework/wiki/Creating-your-first-course)
 * [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course)  
 * [Configuring Your Project with *config.json*](https://github.com/adaptlearning/adapt_framework/wiki/Configure-your-project-with-config.json)  
@@ -22,22 +24,26 @@
 ----------------
 
 ### Framework Development
+
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
+  * [Contributing Code](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-code)
 * [Git Flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 * [Adapt API](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-API)
-* [Adapt Command Line Interface](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface)
 * [Core Events](https://github.com/adaptlearning/adapt_framework/wiki/Core-Events)
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
   * [Question Model](https://github.com/adaptlearning/adapt_framework/wiki/Question-model)
+  * [Locking Objects](https://github.com/adaptlearning/adapt_framework/wiki/Locking-objects-with-_isLocked-and-_lockType)
 * [Core Modules](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules)
 * [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators)
   * [Priority Labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels)
+* [Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Framework-Right-to-Left-\(RTL\)-support)
 * [Web Security Audit](https://github.com/adaptlearning/adapt_framework/wiki/Web-Security-Audit)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
 ----------------
 
 ### Plugin Development
+
 * [Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Plugins)
 * [Developing Plugins](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins)
 * [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide-%E2%80%90-components)
@@ -46,14 +52,12 @@
 * [Developer's Guide: Menu](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide-%E2%80%90-Menu)
 * [Registering a Plugin](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin)
 * [Semantic Version Numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
-* [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
-* [Adapt Command Line Interface](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Command-Line-Interface)
-* [Adapt Framework Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-Framework-Right-to-Left-\(RTL\)-support)
 * [Migration scripts](https://github.com/adaptlearning/adapt_framework/wiki/Migration-scripts)
 
 ----------------
 
 ### Resources
+
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)
 * [Underscore → Native JavaScript](https://github.com/adaptlearning/adapt_framework/wiki/Underscore-%E2%86%92-Native-JavaScript)
 * [Accessibility](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility)

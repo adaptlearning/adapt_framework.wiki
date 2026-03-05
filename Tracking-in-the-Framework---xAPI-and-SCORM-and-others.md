@@ -1,3 +1,8 @@
+# Tracking in the Framework - xAPI, SCORM and others
+
+> **⚠️ HISTORICAL DOCUMENT - ARCHIVED**
+> This document contains planning and discussion notes from 2015-2016 when xAPI/SCORM tracking was being designed. The decisions made here have since been implemented. For current tracking documentation, refer to the [adapt-contrib-spoor](https://github.com/adaptlearning/adapt-contrib-spoor) and [adapt-contrib-xapi](https://github.com/adaptlearning/adapt-contrib-xapi) plugin repositories.
+
 We need to start using xAPI for tracking our learning in Adapt (because it's the future!).
 
 Some work has been done already (see [ABU-1116](https://adaptlearning.atlassian.net/browse/ABU-1116))
