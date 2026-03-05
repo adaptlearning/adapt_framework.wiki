@@ -29,6 +29,8 @@
 * [Core Events](https://github.com/adaptlearning/adapt_framework/wiki/Core-Events)
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
 * [Core Modules](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules)
+* [States and Indicators](https://github.com/adaptlearning/adapt_framework/wiki/States-and-indicators)
+  * [Priority Labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels)
 * [Web Security Audit](https://github.com/adaptlearning/adapt_framework/wiki/Web-Security-Audit)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
