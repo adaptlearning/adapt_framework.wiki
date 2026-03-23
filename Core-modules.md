@@ -112,42 +112,68 @@ Adapt.on('device:changed', function(deviceSize) {
 
 ### <a name="drawer"></a>Drawer
 
-The **Drawer** module is a slide out panel from the right hand side. Drawer has two main features:
+The **Drawer** module is a slide-out sidebar panel. Drawer has two main features:
 
-* Item view - Enables plugins to add to the Drawer list. Each item can have a title, body and custom css class attached to the Drawer item. When a Drawer item is clicked it triggers a callback event.
-* Custom view - Enables plugins to add a custom view into the Drawer pull out. This is then managed via the plugin itself.
+* **Item view** — Enables plugins to add to the Drawer item list. Each item can have a title, description and custom CSS class. When a Drawer item is clicked it triggers a callback event.
+* **Custom view** — Enables plugins to add a custom view into the Drawer. This is then managed via the plugin itself.
 
-To add an item to the Drawer you need to listen to the ``'app:dataReady'`` event and add your item:
+To add an item to the Drawer, register it after the framework has started:
+
 ```js
-// Listen to 'app:dataReady'
-Adapt.on('app:dataReady', function() {
-    var drawerObject = {
-        title: "Title of my Drawer item",
-        description: "A nice little description of my drawer item and possibly what I expect to see when clicked on.",
-        className: 'custom-class-added-to-item'
-    };
-    Adapt.drawer.addItem(drawerObject, 'pageLevelProgress:show');
+import drawer from 'core/js/drawer';
+import Adapt from 'core/js/adapt';
+
+drawer.addItem({
+    title: 'Resources',
+    description: 'View course resources',
+    className: 'is-resources',
+    drawerOrder: 0
+}, 'resources:showResources');
+
+Adapt.on('resources:showResources', () => {
+    drawer.openCustomView(new ResourcesView());
 });
 ```
 
-To add a custom view into the Drawer pull out use the following (remember that this invokes the view straight away):
+The `drawerObject` passed to `addItem` accepts:
+
+| Property | Type | Description |
+|---|---|---|
+| `title` | string | Display title |
+| `description` | string | Text shown below the title |
+| `className` | string | CSS class for custom styling |
+| `drawerOrder` | number | Sort position in the item list (lower numbers first, default `0`) |
+
+To add a custom view into the Drawer (this opens the view immediately):
 
 ```js
-Adapt.drawer.triggerCustomView(new PageLevelProgressView({collection:this.collection}).$el, false);
+drawer.openCustomView(new MyView(), true);
 ```
 
-Custom views should deal with their own removing and closing of Drawer. To close the Drawer pull out, use `'drawer:closeDrawer'`. Custom views also have the ability to show a back button. This is set to show by default. The back button takes the user back to the Drawer item view
+The second parameter controls whether a back button is shown (defaults to `true`). The back button returns the user to the Drawer item list. An optional third parameter overrides the drawer position (`'left'` or `'right'`).
 
-Drawer passes out a few useful events:
+#### API
 
-``'drawer:opened'`` - When Drawer is opened.
+| Method | Description |
+|---|---|
+| `drawer.addItem(drawerObject, eventCallback)` | Register a Drawer item. Replaces any existing item with the same callback. |
+| `drawer.hasItem(eventCallback)` | Returns `true` if an item with the given callback is registered. |
+| `drawer.open()` | Open the Drawer and show the item list. If only one item is registered, its callback is triggered automatically. |
+| `drawer.openCustomView(view, hasBackButton, position)` | Display a custom view in the Drawer. `view` can be a Backbone.View, jQuery object, HTMLElement, or string. |
+| `drawer.close($toElement)` | Close the Drawer. Optionally pass a jQuery element to receive focus after closing. |
+| `drawer.toggle()` | Open the Drawer if closed, close it if open. |
+| `drawer.isOpen` | Getter. Returns `true` when the Drawer is visible and showing the item list. |
 
-``'drawer:closed'`` - When Drawer is closed.
+#### Events
 
-``'drawer:openedItemView'`` - When Drawer is opening the standard Item View.
-
-``'drawer:openedCustomView'`` - When Drawer is opening a Custom View.
-
+| Event | Description |
+|---|---|
+| `drawer:opened` | Drawer has opened (any mode). |
+| `drawer:closed` | Drawer has closed. |
+| `drawer:openedItemView` | Drawer is showing the item list. |
+| `drawer:openedCustomView` | Drawer is showing a custom view. |
+| `drawer:empty` | Drawer content has been cleared. |
+| `drawer:noItems` | No Drawer items are registered (Drawer button is hidden). |
 
 ### <a name="notify"></a>Notify
 
