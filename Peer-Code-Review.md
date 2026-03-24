@@ -49,7 +49,3 @@ A core developer will approve an PR because of the following:
 **Adapt Framework Core Developers:** Alex Benesch, Oliver Foster, Dan Gray, Tom Taylor, Cahir O'Doherty, Brian Quinn Aniket Daria, Nayan Khedkar, Ratnadeep Rajput, Chetan Sachdev, Chris Steele, Chuck Lorenz, Eleanor Heath, Kirsty Hames, Guy Willis, Joe Allen
  
 **Adapt Authoring Tool Core Developers:** Thomas Berger, Dan Gray, Tom Taylor, Nicola Willis, Ali Maimaiti, Ingo Klemm
-
-## References
-
-[SmartBear: 11 Best Practices for Peer Code Review](http://smartbear.com/smartbear/media/pdfs/wp-cc-11-best-practices-of-peer-code-review.pdf)
