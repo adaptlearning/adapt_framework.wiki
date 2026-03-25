@@ -27,6 +27,7 @@
 
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
   * [Contributing Code](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-code)
+  * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 * [Git Flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 * [Adapt API](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-API)
 * [Core Events](https://github.com/adaptlearning/adapt_framework/wiki/Core-Events)
@@ -38,7 +39,6 @@
   * [Priority Labels](https://github.com/adaptlearning/adapt_framework/wiki/Priority-labels)
 * [Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Right-to-Left-(RTL)-support)
 * [Web Security Audit](https://github.com/adaptlearning/adapt_framework/wiki/Web-Security-Audit)
-* [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
 ----------------
 
@@ -52,10 +52,10 @@
 * [Developer's Guide: Menu](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide-%E2%80%90-Menu)
 * [Registering a Plugin](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin)
 * [Semantic Version Numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
-* [Migration scripts](https://github.com/adaptlearning/adapt_framework/wiki/Migration-scripts)
+* [Migrating plugins](https://github.com/adaptlearning/adapt_framework/wiki/Migration-scripts)
 
 ----------------
-
+pu
 ### Resources
 
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)
