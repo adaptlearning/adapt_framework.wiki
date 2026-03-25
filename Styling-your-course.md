@@ -1,11 +1,8 @@
-Themes
-------
+Adapt supports user-defined themes, a special kind of plugin that lets you style your course in a variety of ways. Themes are written in [Less](https://lesscss.org/) — all CSS syntax is supported, plus variables and nested rules. Templates use [JSX](https://react.dev/learn/writing-markup-with-jsx) (recommended for new work) or [Handlebars](https://handlebarsjs.com/) (still supported).
 
-Adapt supports user-defined themes, a special kind of plugin that lets you style your course in a variety of ways. Themes are written in [Less](http://lesscss.org/) — all CSS syntax is supported, plus variables and nested rules. Templates use [JSX](https://react.dev/learn/writing-markup-with-jsx) (recommended for new work) or [Handlebars](http://handlebarsjs.com/) (still supported).
+A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla), is included in the framework's *src/theme* folder. Visit the [Vanilla wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) for a detailed exploration of its structure and styles.
 
-A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla) is included in the framework's *src/theme* folder.
-
-The framework permits only one theme to be installed at a time. To switch to a new theme, uninstall the **Vanilla** theme, then install the new theme. Run the following commands:
+Only one theme is included in a build at a time. To switch to a different theme, uninstall the current one and install the new one:
 
 ```bash
 adapt uninstall adapt-contrib-vanilla
@@ -13,122 +10,97 @@ adapt install some-other-theme
 grunt build
 ```
 
+### Theme LESS structure
+
+The theme's LESS files are organised into four directories:
+
+- **`_defaults/`** — Variables and mixins (start here for customisation)
+- **`core/`** — Styles for built-in UI elements (navigation, drawer, notify, pages, blocks, etc.)
+- **`plugins/`** — Plugin-specific style overrides, one subdirectory per plugin
+- **`project/`** — Course-level customisation (per-project block, component, and page overrides)
+
 ### Theme variables
 
-Simple customisation is possible by changing the built-in variables in **Vanilla**'s *less* folder: *colors.less*, *fonts.less*, *generic.less*, and *paddings.less*.  
+Simple customisation is possible by changing the built-in variables in **Vanilla**'s `less/_defaults/` folder. This directory contains all configurable variables for colours, fonts, spacing, animations, and button styles.
 
-> **Note:** The Vanilla theme was significantly restructured in version 5 — class names, variable names, LESS file names, and locations all changed. Some specifics in this article (e.g. file paths and variable names) may refer to pre-v5 conventions. However, the general principles still apply. Read more about [Vanilla v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5).
+For example, open `less/_defaults/_colors.less` and change the base colour definitions:
 
-#### Main colors
+```less
+@blue: #DC143C;
+```
 
-Use variables to store your theme's colors. Assign these to roles in your color scheme. This will help achieve a consistent look and feel across your course.  
+Save your file, rebuild the course, and preview in your browser. Elements that reference `@blue` — such as headings, interactive items, and menu borders — now appear in crimson. Continue to modify the remaining variables in `_defaults/` for further customisation.
 
-- **@primary-color**
+#### Validation states
 
-This is your theme's main color. This variable could be used for the overall color of your theme by assigning it to all UI elements such as button color or an interactive element such as an accordion background color.
-
-- **@secondary-color**
-
-This the the theme's secondary color. Set this variable to something that complements your primary. An example of where the secondary could be used is the hover colors.
-
-- **@tertiary-color**
-
-The tertiary variable is your theme's supporting color. This could be used where both primary and secondary colors are used together to style a button and a third color is now required for the hover state.
-
-- **@foreground-color**
-
-The foreground color is used as your content's main color. Use this to set properties such as font-color.
-
-- **@background-color**
-
-The background color is used in conjunction with the foreground color. An example would be text component, where if the foreground-color is white then background-color should be set as a darker color.
-
-- **@inverted-foreground-color**
-- **@inverted-background-color**
-
-The inverted foreground/background are used in similar way as above. An ideal situation to use this is the the narrative component. The strapline background would be the inverted-background-color whilst the text would be the inverted-foreground-color. This should be used when you want an element to stand out from the background.
-
-- **@transparency**
-
-Transparencies are used for modal pop-ups to fade out the content underneath so the learner's focus is on the pop-up.
-
-#### Validation States
-
-- **@validation-error**  
-- **@validation-success**
-
-Set a validation error color to highlight items and instruction text when the learner's input is disallowed and to color the "X" icon when the answer is incorrect. Be careful in your choice since this color needs to attract the learner's attention. Set a validation-success color to highlight the tick icon when the answer is correct.
+`@validation-error` and `@validation-success` control the colours used for incorrect and correct answer feedback. Choose colours with strong contrast to ensure they attract the learner's attention.
 
 #### Device widths
 
-These variables are used to set the breakpoints that determine what widths the design will respond to. For example **@device-width-small** could be used to set your mobile breakpoint. These are found in *less/generic.less*
+The framework defines responsive breakpoint variables — `@device-width-small`, `@device-width-medium`, `@device-width-large`, and `@device-width-xlarge`. Use these in media queries to ensure your styles respond at the same breakpoints as the rest of the framework:
 
-#### Global spacing
+```less
+@media (min-width: @device-width-medium) {
+  .my-element {
+    padding: 0.5rem;
+  }
+}
+```
 
-Set the variables for padding and margins for all titles and body text in your course in *less/paddings.less*.
+#### Spacing
+
+Spacing variables are split across two files in `_defaults/`:
+
+- **`_spacing-config.less`** — Margins, padding, and border radius for UI elements such as buttons, items, navigation, drawer, notify, and text margins at every content level (page, article, block, component)
+- **`_spacing-containers.less`** — Container-level sizing and padding for pages, articles, blocks, components, menu items, and the drawer width
 
 #### Fonts
 
-Setup global font styling and properties in *less/fonts.less*.
+Font variables are split across two files in `_defaults/`:
 
-### Style Rules  
+- **`_font-config.less`** — Font families, weights, sizes, and line heights for all content levels (page titles, article/block/component headings, body text, buttons, icons, navigation labels, etc.)
+- **`_font-mixins.less`** — Reusable typography mixins for applying consistent font styles
 
-Variables set in *colors.less*, *fonts.less*, *generic.less*, and *paddings.less* are assigned to CSS styles found in the various files contained in the *less/src* folder.
+### UI elements
 
 #### Navigation
 
-The navigation is the bar that is fixed to the top of the browser window. These CSS rules used to style the navigation bar and the icons that sit within it are located in *less/src/navigation.less*.
+The navigation bar is fixed to the top of the browser window and contains icon buttons for features like back navigation and drawer access. Customise its colours through the `@nav` variables in `_defaults/_colors.less` (e.g. `@nav`, `@nav-inverted`, `@nav-icon-hover`). For structural changes, edit `core/nav.less`.
 
 #### Drawer
 
-Drawer is the panel that slides out from the right of the browser window. Use the rules in *less/src/drawer.less* to style the drawer panel and the items that sit inside it.
+The drawer is a panel that slides out from the right of the browser window, used by extensions like Resources and Glossary. Customise its colours through the `@drawer` variables in `_defaults/_colors.less` (e.g. `@drawer`, `@drawer-inverted`, `@drawer-item-hover`). For structural changes, edit `core/drawer.less`.
 
 #### Notify
 
-**Notify** includes most modal pop-ups like you see with a question's feedback. Style them with rules found in *less/src/notify.less*.
+Notify handles modal pop-ups such as question feedback dialogs. Customise its colours through the `@notify` variables in `_defaults/_colors.less` (e.g. `@notify`, `@notify-inverted`, `@notify-btn-hover`). For structural changes, edit `core/notify.less`.
 
 #### Icons
 
-Styles for the SVG icons used in your theme are found in *less/src/icons.less*. An example of such an  icons would be the check-box icon that appears in a **Multiple Choice Question** (adapt-contrib-mcq). Contained in this file are the assignments of icon codes to the classnames used to represent them, for example, `.icon-tick:before {content: "\e633";}`
+Adapt uses an [IcoMoon](https://icomoon.io/)-generated icon font. Unlike the other styles on this page, icons are defined in the [framework core](https://github.com/adaptlearning/adapt_framework/tree/master/src/core/less/_defaults) rather than the theme, at `src/core/less/_defaults/icons.less`. Each icon is mapped to a class name (e.g. `.icon-tick`, `.icon-chevron-right`) with its Unicode code point. Icon size is controlled by the `@icon-size` variable. See the [Vanilla Icons wiki page](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki/Icons#icons-in-adapt) for the full list of available icons.
 
-#### Button
+#### Buttons
 
-The styles found in *buttons.less* cover all states of a button. An example of a button in Adapt is the submit button on a question component. All the styling applied here will be applied to all buttons in the course. Make sure buttons are styled, not just for use with a mouse, but also for touch on a mobile device.
+Buttons appear throughout Adapt — submit buttons on questions, menu item buttons, navigation icons, etc. Button colours and spacing are controlled through variables in `_defaults/` (e.g. `@btn-color`, `@btn-color-hover`, `@btn-padding`), with dedicated mixins in `_defaults/_buttonMixins/` for each UI area. For structural changes, edit `core/button.less`.
 
 ### Theme templates
 
-Adapt templates are stored in the Adapt Framework at ``core/templates/`` or in associated plugins at ``adapt-pluginName/templates/``. Templates can be overridden in a theme by creating a file with the same name ``adapt-themeName/templates/templateName.jsx`` (for [JSX](https://react.dev/learn/writing-markup-with-jsx) templates) or ``adapt-themeName/templates/templateName.hbs`` (for [Handlebars](http://handlebarsjs.com/) templates).
-
-Inside the *templates* folders you will find editable templates for various views such as the page and block. Most core and component templates now use [JSX](https://react.dev/learn/writing-markup-with-jsx) (since Framework v5.12.0), though some older components may still use [Handlebars](http://handlebarsjs.com/).
+Adapt templates are stored in the framework at `core/templates/` or in associated plugins at `adapt-pluginName/templates/`. Most templates now use [JSX](https://react.dev/learn/writing-markup-with-jsx) (since Framework v5.12.0), though some older components may still use [Handlebars](https://handlebarsjs.com/). Templates can be overridden in a theme by creating a file with the same name in `adapt-themeName/templates/` (e.g. `templateName.jsx` or `templateName.hbs`).
 
 It's important to understand how Adapt renders these templates before changing them significantly. For example, the block template contains a `component-container` element — removing it or changing the class name would mean that components would no longer render.
 
-In JSX templates, use conditional rendering (`{value && <element/>}`) to ensure only the HTML that needs to be displayed is rendered. In Handlebars templates, use [Handlebars helpers](http://handlebarsjs.com/block_helpers.html) for the same purpose.
+In JSX templates, use conditional rendering (`{value && <element/>}`) to ensure only the HTML that needs to be displayed is rendered. In Handlebars templates, use [helpers](https://handlebarsjs.com/block_helpers.html) for the same purpose.
 
-### Theme Javascript
+### Theme JavaScript
 
 The theme JavaScript files found in the *js* folder should be used to add any additional theming that cannot be done using just templates and CSS (.jsx/.hbs and .less). For example, you could add JavaScript to fade in an image when the page loads.
 
-It's strongly recommended that the theme shouldn't be setting any attributes on [Backbone models](http://backbonejs.org/#Model-View-separation); you can, however, use classes if, say, you want an effect on a particular page.
+It's strongly recommended that the theme shouldn't be setting any attributes on [Backbone models](https://backbonejs.org/#Model-View-separation); you can, however, use classes if, say, you want an effect on a particular page.
 
 You can use the [core events](https://github.com/adaptlearning/adapt_framework/wiki/Core-Events) to add an effect on, say, a page postRender event.
 
 ### Theme Assets
 
-Place any assets required for your theme to display correctly in the *assets* folder. Any course related assets should be placed in the course folder (_src/course/en/*_) rather than here. Remember to provide smaller sized assets for mobile devices to keep page weights down.
-
-### How to modify the Vanilla theme
-
-Locate the **Vanilla** theme:  *src/theme/adapt-contrib-vanilla* Here you will find all of the elements which make up an Adapt theme. Visit the [**Vanilla** wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) for an exploration of its structure and styles.
-
-The *less* folder contains all of the style elements, and it is here where we can quite quickly change the look of your course.
-
-Open the file *colors.less* and create a new Less variable:  
-@crimson: #DC143C;
-
-Assign the new color variable to the `@primary-color`:  
-`@primary-color: @crimson;`
-
-Save your file, rebuild the course, and preview in your browser. Significant elements in your course now appear in red. Continue to modify the remaining variables in the *.less* file for further customisation.
+Place any assets required for your theme to display correctly in the *assets* folder. Any course related assets should be placed in the course folder (_src/course/en/*_) rather than here. Consider providing smaller sized assets for mobile devices to keep page weights down.
 
 **Next** - [[Developing plugins]]
