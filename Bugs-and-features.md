@@ -24,7 +24,7 @@ Try to give your issue a succinct name. Something short, but which still give th
 
 The main body of the issue needs to contain as much detail as possible about the bug you can provide. This should focus on the following:
 
-A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [aboutmybrowser](http://aboutmybrowser.com) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
+A **description** of the bug, **steps** on how to replicate it and your **set up** (i.e. browser and operating system - [What browser am I using?](https://supportbee.com/tools/what-browser) can be useful here). Feel free to include any other information which you think may be useful, screenshots in particular can often give more useful information than words alone!
 
 Make a note of any JavaScript errors you see. You may need to press **F12** to reveal your browser's developer tools. If you are testing using a tablet or smartphone you will need to connect it to your PC or Mac in order to get access to the developer tools.
 

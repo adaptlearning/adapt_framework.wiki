@@ -37,8 +37,8 @@ Your theme should already contain a properties.schema file. This file must be mo
 ```
 {
   "type":"object",
-  "$schema": "http://json-schema.org/draft-04/schema",
-  "id": "http://jsonschema.net",
+  "$schema": "https://json-schema.org/draft-04/schema",
+  "id": "https://jsonschema.net",
   "$ref": "http://localhost/plugins/content/theme/model.schema",
   "properties":{
     // SOME PROPERTIES HERE
@@ -57,8 +57,8 @@ You must add a variables object into the properties object. So in order to edit 
 ```
 {
   "type":"object",
-  "$schema": "http://json-schema.org/draft-04/schema",
-  "id": "http://jsonschema.net",
+  "$schema": "https://json-schema.org/draft-04/schema",
+  "id": "https://jsonschema.net",
   "$ref": "http://localhost/plugins/content/theme/model.schema",
   "properties":{
     "variables": {
@@ -93,8 +93,8 @@ You can add new groups of variables to your properties.schema file. So in order 
 ```
 {
   "type":"object",
-  "$schema": "http://json-schema.org/draft-04/schema",
-  "id": "http://jsonschema.net",
+  "$schema": "https://json-schema.org/draft-04/schema",
+  "id": "https://jsonschema.net",
   "$ref": "http://localhost/plugins/content/theme/model.schema",
   "properties":{
     "variables": {
@@ -161,8 +161,8 @@ The properties.schema file must define the property as follows:
 ```
 {
   "type":"object",
-  "$schema": "http://json-schema.org/draft-04/schema",
-  "id": "http://jsonschema.net",
+  "$schema": "https://json-schema.org/draft-04/schema",
+  "id": "https://jsonschema.net",
   "$ref": "http://localhost/plugins/content/theme/model.schema",
   "properties":{
     "variables": {

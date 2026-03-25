@@ -8,7 +8,7 @@ The technology stack used in the Adapt framework is intended to be accessible to
 
 **JavaScript (ES6+) and HTML**: Adapt courses are web-apps, so it's essential that you're comfortable with modern JavaScript — arrow functions, destructuring, `const`/`let`, template literals, and ES modules are used throughout.
 
-**Backbone**: In addition to giving the code an organised MV* structure, Backbone also adds a few nice bells and whistles such as a [page routing system](http://backbonejs.org/#Router), and a very versatile [events module](http://backbonejs.org/#Events).
+**Backbone**: In addition to giving the code an organised MV* structure, Backbone also adds a few nice bells and whistles such as a [page routing system](https://backbonejs.org/#Router), and a very versatile [events module](https://backbonejs.org/#Events).
 
 **JSX/React**: As of Framework v5.12.0, JSX is the recommended templating approach for all new plugins and components. Handlebars is still supported for existing plugins, but new work should use JSX.
 

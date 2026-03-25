@@ -33,6 +33,6 @@ A **patch** release represents minor changes and bug fixes which do not change t
 
 ## More information
 
-If you want to know more about semantic versioning, check out [this page](http://semver.org/) written by [@mojombo](https://github.com/mojombo). 
+If you want to know more about semantic versioning, check out [this page](https://semver.org/) written by [@mojombo](https://github.com/mojombo). 
 
 The Node.js community have straightforward guidelines for their release process (upon which we have modelled our own process).

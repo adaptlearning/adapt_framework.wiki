@@ -124,7 +124,7 @@ The value of the `_defaultLanguage` property in the *course/config.json* file de
 
 ## Styling localised courses
 
-Adapt sets the `lang` attribute of the HTML element to the proper language code. CSS styles can use the [:lang( ) pseudo-class selector](http://www.w3schools.com/cssref/sel_lang.asp) to vary styles based on language.  
+Adapt sets the `lang` attribute of the HTML element to the proper language code. CSS styles can use the [:lang( ) pseudo-class selector](https://www.w3schools.com/cssref/sel_lang.asp) to vary styles based on language.  
 
 Example of styles that target the value of the lang attribute:
 
@@ -160,6 +160,6 @@ grunt build --languages="fr,de"
 
 ## Resources
 
-* [Tag Registry of language codes](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
+* [Tag Registry of language codes](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
 * [The W3C Internationalization (I18n) Activity](https://www.w3.org/International/)
 * [Right to Left (RTL) Support](https://github.com/adaptlearning/adapt_framework/wiki/Right-to-Left-(RTL)-support)

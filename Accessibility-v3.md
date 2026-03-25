@@ -12,7 +12,7 @@
 Accessibility is a short way of referring to:   
 - the features in Adapt that make content usable to persons with low- or no-vision and to those who do not use a mouse;
 - industry standards such as the W3C's [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/intro/wcag)
-- [government regulations](http://www.powermapper.com/blog/government-accessibility-standards/) such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
+- [government regulations](https://www.powermapper.com/blog/government-accessibility-standards/) such as the Equality Act in Europe, BS 8878:2010 in the UK, and section 508 in the US.  
 
 The goal of Adapt's accessibility feature is to aid users and screen readers by making every piece of content keyboard-accessible and readable. The rationale behind it is to ensure the Adapt framework adheres to the W3C2 AA standards
 where possible.
@@ -51,7 +51,7 @@ All plug-ins (components, extensions, menus, and themes) bundled with the Adapt 
 You cannot assume that a third-party plug-in adequately supports accessibility. Look for evidence in the following.
 - **_README.md_**. Chances are you located the plug-in either through the Adapt community [Plug-in Browser](https://www.adaptlearning.org/index.php/plugin-browser/) or by [searching GitHub](https://github.com/search?l=JavaScript&q=adapt-&type=Repositories&utf8=%E2%9C%93) repositories. Either way makes it easy for you find and review the repository's README. Look for notice of accessibility support or mention of WAI AA or WCAG.  
 - **Code**. Look in the plug-in's template for ARIA. You don't need to know JavaScript. Here's what you do:
-    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name ends with the *.jsx* ([JSX/React](https://react.dev/learn/writing-markup-with-jsx) templates, Framework v5.12+) or *.hbs* ([Handlebars](http://handlebarsjs.com/)) extension. Open each file in GitHub and examine its content (no need to download it).
+    1. In the plug-in's GitHub repository, open the folder named *templates*. There you will find one or more files whose name ends with the *.jsx* ([JSX/React](https://react.dev/learn/writing-markup-with-jsx) templates, Framework v5.12+) or *.hbs* ([Handlebars](https://handlebarsjs.com/)) extension. Open each file in GitHub and examine its content (no need to download it).
     2. Look for phrases that begin with `aria-`, such as `aria-region`, `aria-role`, and `aria-label`. Also look for the presence of `a11y_text`. This is evidence that the developer has made an effort to support Adapt accessibility features. It is no guarantee that the effort was successful, but the plug-in meets the basic requirement for testing.   
 
 ### Add *_global* ARIA labels for non-core plug-ins  
@@ -72,7 +72,7 @@ Graphics in courses fall into two broad categories: images that convey course co
 
 Give care to charts and diagrams. If an adequate description and interpretation is provided in the text, it is possible that no alt text is needed. 
 
->Note: Often confused with the alt attribute, the [title](http://www.w3schools.com/tags/att_global_title.asp) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
+>Note: Often confused with the alt attribute, the [title](https://www.w3schools.com/tags/att_global_title.asp) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
 
 #### `no-state` class  
 
@@ -104,6 +104,7 @@ The plug-in developer can ensure a component is accessible by taking several ste
 ### Extend *componentView.js*  
 
 Extending [componentView.js](https://github.com/adaptlearning/adapt_framework/blob/master/src/core/js/views/componentView.js) is the first step in ensuring your component integrates Adapt's accessibility feature.  
+
 ``` javascript  
 //Code snippet of extending componentView: 
 define([
@@ -113,16 +114,19 @@ define([
 
     var HotGraphic = ComponentView.extend({
 ```
+
 <div float align=right><a href="#top">Back to Top</a></div>  
 
 ### Add ARIA roles and labels to your template  
 Your plug-in's HTML will be read by assistive technology such as screen readers. Most widgets require additional attributes to facilitate this. Add them to your plug-in's Handlebars (.hbs) template. [ARIA roles and labels](ARIA-Roles-and-Labels) provides a useful summary.   
+
 ``` javascript  
 //Example of ARIA role and aria-label: 
 {{include_globals}}
 <div class="mynewcomp-inner component-inner">
    {{{a11y_aria_label _globals._components._mynewcomp.ariaRegion}}}
 ```  
+
 >**Essential technical guidance** can be found in three documents:  
     - [*The Adapt Accessibility Standards and Guidelines*](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/Adapt-Accessibility-OS-Doc.pdf) provides instruction and examples useful for implementing ARIA in templates.   
     - [jquery.a11y README](https://github.com/adaptlearning/jquery.a11y) provides usage examples, functions references, and style descriptions.   
@@ -132,16 +136,20 @@ Your plug-in's HTML will be read by assistive technology such as screen readers.
 Course authors may include HTML tags in their text content. Sometimes it is welcomed and extends the plug-in's usefulness. Sometimes it undermines accessibility. Some HTML elements, such as `<div>` and `<span>`, do not have a natural ability to receive focus. This removes them from the tabbing order and makes their content unreachable by screen readers. You can make such content keyboard-accessible and accessible by processing it with `a11y_text`.  `a11y_text` is a function found within Adapt's *jquery.a11y.js* and is made available to Handlebars templates via the helpers `a11y_text` and `compile_a11y_text`.
 
 Implement it in your template as in the model below:  
+
 ``` html
 <!--Example of processing body text with a11y_text-->
 <div class="mynewcomp-content-body-inner">{{{a11y_text body}}}</div>
 ```  
+
 Or, if inserting text via JQuery:
+
 ```js
 $someDiv.html("Hello world!").a11y_text();
 ```
 
 Or, if converting a string:
+
 ```js
 $.a11y_text("<div>Hello world!</div>");
 ```
@@ -152,13 +160,14 @@ $.a11y_text("<div>Hello world!</div>");
 The sighted learner can scan a plug-in to determine how to interact with it. The learner who relies on a screen reader requires a description of the component or an instruction to know how to interact with it. Your plug-in should provide this description in an aria-label that is associated with `role="region"` and that is located in your component's root div. Reference the template of any of Adapt's [core components](Core-Plug-ins-in-the-Adapt-Learning-Framework#components) for a model. 
 
 You could hard-code the description and instruction into the aria-label, but it is not recommended. Adapt encourages exposing the text to editing by the course author in case customisation is desirable. To expose it to editing in the Adapt authoring tool, add a `"globals"` section to your [*properties.schema*](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema#globals). To expose it in Adapt's framework, the [course author will need to enter it](#add-_global-aria-labels-for-non-core-plug-ins) into the `"_globals" section of *course.json*. You can make it easy, since you know your plug-in so well, by supplying suggested text in your *example.json*. The value for `"ariaRegion"` should include a succinct description and how to interact with it:  
+
 ``` javascript  
 //Add the _mynewcomp section to the _globals in your course.json:  
 "_globals": {
-        "_components": {
-            "_mynewcomp": {
-                "ariaRegion": "This component is made up of things that do this and that. Select the thingamajig to access the content."
-            },  
+    "_components": {
+        "_mynewcomp": {
+            "ariaRegion": "This component is made up of things that do this and that. Select the thingamajig to access the content."
+        },  
 ```
 
 ### Inaccessible plug-ins
@@ -166,19 +175,20 @@ You could hard-code the description and instruction into the aria-label, but it 
 Some components can never be accessible. Those which rely on making sighted judgments or those
 components which require a level of visual special awareness should be specifically labeled as
 inaccessible. To mark a plug-in as inaccessible, add the following line of code to the plug-in's `preRender` function:  
+
 ``` javascript  
 preRender: function() {
     this.$el.addClass("not-accessible");
     // other code
 },
 ```
------
+
 ## Further Reading
  
 - [*The Adapt Accessibility Standards and Guidelines*](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/Adapt-Accessibility-OS-Doc.pdf)  
 - [*Accessibility in Adapt: A Technical Perspective*](https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/accessibility-notes.pdf)    
 - [WAI-ARIA Overview (W3C)](https://www.w3.org/WAI/intro/aria)
 - [HTML5 Accessibility Chops: hidden and aria-hidden (The Paciello Group)](https://www.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/)  
-- [Name, State, Role, and Value: What’s it all about? (Karl Groves)](http://www.karlgroves.com/2013/03/02/name-state-role-and-value-whats-it-all-about/)
+- [Name, State, Role, and Value: What’s it all about? (Karl Groves)](https://karlgroves.com/name-state-role-and-value-what-is-it-all-about/)
 - [ARIA roles and labels (Adapt wiki article)](ARIA-Roles-and-Labels)
 - [Accessibility: worked example (Adapt wiki article)](https://github.com/adaptlearning/adapt_framework/wiki/Accessibility:-worked-example)

@@ -1,11 +1,11 @@
 ### Overview
 The Adapt output framework has been designed to use a modular system of plug-ins. These plug-ins perform various functions and allow you to pick and choose what components, extensions, themes, and menus are used in your course.
 
-The Adapt ecosystem of plug-ins is growing and allows developers to produce their own custom interactions and make them available to others. The plug-in system is built on top of [Bower](http://bower.io/) and uses standard Bower packages alongside Git to create a searchable, shareable and distributed dependency model.
+The Adapt ecosystem of plug-ins is growing and allows developers to produce their own custom interactions and make them available to others. The plug-in system is built on top of [Bower](https://bower.io/) and uses standard Bower packages alongside Git to create a searchable, shareable and distributed dependency model.
 Each plug-in must define itself as an [AMD module](/amdjs/amdjs-api/blob/master/AMD.md).
 
 ### Configuration
-The Adapt output framework is pre-configured to search for plug-ins in our own registry, `http://adapt-bower-repository.herokuapp.com`.
+The Adapt output framework is pre-configured to search for plug-ins in our own registry, `https://adapt-bower-repository.herokuapp.com`.
 
 ### Creating a new plug-in
 
@@ -53,10 +53,10 @@ define([
 </div>
 ```
 
-If your plug-in has a user interface, then you can include [LESS](http://lesscss.org/) stylesheets (.less) and templates - either [JSX](https://react.dev/learn/writing-markup-with-jsx) (.jsx) for React templates or [Handlebars](http://handlebarsjs.com/) (.hbs) for legacy templates.
+If your plug-in has a user interface, then you can include [LESS](https://lesscss.org/) stylesheets (.less) and templates - either [JSX](https://react.dev/learn/writing-markup-with-jsx) (.jsx) for React templates or [Handlebars](https://handlebarsjs.com/) (.hbs) for legacy templates.
 These files will be compiled and included in the course output.
 
-**Note:** Framework v5.12.0+ supports [JSX](https://react.dev/learn/writing-markup-with-jsx) (React) templates, which are now preferred for new components. [Handlebars](http://handlebarsjs.com/) templates remain supported for backward compatibility.
+**Note:** Framework v5.12.0+ supports [JSX](https://react.dev/learn/writing-markup-with-jsx) (React) templates, which are now preferred for new components. [Handlebars](https://handlebarsjs.com/) templates remain supported for backward compatibility.
 
 #### Organizing plug-in files
 Plug-ins will often include several types of files. Storing these in following named folders ensures they will be copied to the proper location by the `grunt build` process.   
@@ -65,7 +65,7 @@ Plug-ins will often include several types of files. Storing these in following n
 | ---- | ---- | ---- | 
 | `/js` | JavaScript files | `/adapt/js/adapt.min.js` |  
 | `/less` | Less file used to style the plug-in | `/adapt/css/adapt.css` |
-| `/templates` | [JSX](https://react.dev/learn/writing-markup-with-jsx) (`.jsx`) or [Handlebars](http://handlebarsjs.com/) (`.hbs`) files used to create the plug-in views | `/templates.js` |
+| `/templates` | [JSX](https://react.dev/learn/writing-markup-with-jsx) (`.jsx`) or [Handlebars](https://handlebarsjs.com/) (`.hbs`) files used to create the plug-in views | `/templates.js` |
 | `/assets` | Graphic and media files | `/assets/` for components and extensions, `/adapt/css/assets/` for themes|
 | `/libraries` | JavaScript libraries from third-parties and the like that are referenced by the plug-in's js file. | `/libraries/`  |
 | `/required` | Any additional files to go in the course 'root' folder e.g. SCORM manifest files | `/` |
@@ -73,7 +73,7 @@ Plug-ins will often include several types of files. Storing these in following n
 
 
 #### Defining a package
-All plug-ins are [Bower packages](http://bower.io); to create your plug-in you will need to define your package and then register it with our plug-in registry. If you need to install Bower first, you can do so with the following command:
+All plug-ins are [Bower packages](https://bower.io); to create your plug-in you will need to define your package and then register it with our plug-in registry. If you need to install Bower first, you can do so with the following command:
 
 ```
 npm install -g bower
@@ -90,7 +90,7 @@ bower init
 The `bower.json` defines several options:
 
 * `name` [string, required]: The name of your package.
-* `version` [string]: A semantic version number (see [semver](http://semver.org/)).
+* `version` [string]: A semantic version number (see [semver](https://semver.org/)).
 * `framework` [string]: The semantic version(s) of the Adapt framework that your package works with. This can be a single version (e.g. `2.0.0`), a range of versions (e.g. `>2.0.0`) or multiple discreet versions (e.g. `2.0.1 || 2.0.3). (see [Semver Ranges](https://nodesource.com/blog/semver-a-primer#semver-ranges)).
 * `main` [string, required]: The main javascript AMD module for your package.
 * `repository` [string]: The git repository where the package is available.

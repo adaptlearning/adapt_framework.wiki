@@ -374,4 +374,4 @@ Similar to listenTo but only calls the callback once.
 
     });
 
-More information on our internal events system can be viewed [here](http://backbonejs.org/#Events)
+More information on our internal events system can be viewed [here](https://backbonejs.org/#Events)

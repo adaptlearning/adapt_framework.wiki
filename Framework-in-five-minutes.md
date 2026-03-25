@@ -77,10 +77,10 @@ The Adapt framework has been designed to be easily accessible to developers. By 
 
 Rather than reinventing the wheel, the Adapt framework builds upon well established web standards and frameworks, meaning that most web developers coming to Adapt will already be familiar with some or all of the technologies we use:
 
-- HTML/JavaScript/CSS with [LESS](http://lesscss.org/)
-- [RequireJS](http://requirejs.org/) and [Backbone.js](http://backbonejs.org/) for structure
-- [Handlebars](http://handlebarsjs.com/) for templating
-- [Grunt](http://gruntjs.com/) for building and previewing
+- HTML/JavaScript/CSS with [LESS](https://lesscss.org/)
+- [RequireJS](https://requirejs.org/) and [Backbone.js](https://backbonejs.org/) for structure
+- [Handlebars](https://handlebarsjs.com/) for templating
+- [Grunt](https://gruntjs.com/) for building and previewing
 - JSON for course content and configuration
 
 ### Pluggable core

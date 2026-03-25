@@ -7,10 +7,12 @@ However, there are a number of things you will need to do as a developer to make
 The following points summarise what we, as Adapt developers aim to deliver for RTL users.
 
 **1. Ability to determine course default direction**
+
 * LTR is the default text direction.
 * Text direction trickles down to all course elements from a single `config.json` setting.
 
 **2. Display text in correct RTL format, including:**
+
 * Signs such as full stop, exclamation mark, question mark, etc. appear in their correct location in the sentence and do not break sentence structure
 * When using RTL, Latin text within an RTL sentence appears in correct location in the sentence and does not break sentence structure
 * Text typing in interactive elements such as text boxes and essay answer boxes functions in proper RTL 
@@ -18,6 +20,7 @@ The following points summarise what we, as Adapt developers aim to deliver for R
 **3. Where relevant, choosing RTL would change the directionality of images and icons appropriate for RTL - e.g. arrows, progress bars, icons, etc.**
 
 **4. Support RTL position and directionality of page and component layout and movement, for example:**
+
 * HTML text including lists, tables, etc. appear as RTL
 * Correct rendering of page elements to support reading from right to left
 * Progress of multi-part and interactive elements (e.g. narrative) is moving from right to left
@@ -31,6 +34,7 @@ inside the course content, but rather define the RTL at course settings level)**
 **1. Use `.dir-rtl &` to append RTL style changes in LESS files of theme/component**
 
 **2. Most CSS/LESS RTL adjustments normally have to do with:**
+
 * Direction - rtl - to be handled at Body element level
 * Align text left/right
 * Float elements right/left
@@ -44,6 +48,6 @@ inside the course content, but rather define the RTL at course settings level)**
 **4. Activate RTL by adding/changing the default Direction setting "_defaultDirection": "rtl", in src/course/config.json.**
 
 ## Useful Links
-- [Moodle CSS Coding Style: RTL](https://docs.moodle.org/dev/CSS_coding_style#Right-to-left)
-- [Readying Your Site For RTL](http://tech.pro/tutorial/1738/readying-your-site-for-rtl)
-- [The Guide to create RTL adaptations of LTR CSS](http://www.numediaweb.com/guide-create-rtl-adaptations-css/927)
+
+* [Moodle CSS Coding Style: RTL](https://docs.moodle.org/dev/CSS_Coding_Style#Right-to-left)
+* [Right to left styling for the Web](https://medium.com/@krishnakiran1992/right-to-left-styling-for-web-apps-b4573d8979db)
