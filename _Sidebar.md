@@ -55,7 +55,7 @@
 * [Migrating plugins](https://github.com/adaptlearning/adapt_framework/wiki/Migration-scripts)
 
 ----------------
-pu
+
 ### Resources
 
 * [FAQ](https://github.com/adaptlearning/adapt_authoring/wiki/FAQ)
