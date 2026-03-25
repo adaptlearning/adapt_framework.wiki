@@ -1,17 +1,20 @@
 Themes
 ------
+
 Adapt supports user-defined themes, a special kind of plugin that lets you style your course in a variety of ways. Themes are written in [Less](http://lesscss.org/) — all CSS syntax is supported, plus variables and nested rules. Templates use [JSX](https://react.dev/learn/writing-markup-with-jsx) (recommended for new work) or [Handlebars](http://handlebarsjs.com/) (still supported).
 
-A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla) is included in the framework's *src/theme* folder. 
+A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla) is included in the framework's *src/theme* folder.
 
-The framework permits only one theme to be installed at a time. To switch to a new theme, uninstall the **Vanilla** theme, then install the new theme. Run the following commands:  
+The framework permits only one theme to be installed at a time. To switch to a new theme, uninstall the **Vanilla** theme, then install the new theme. Run the following commands:
+
 ```bash
-$ adapt uninstall contrib-vanilla
+$ adapt uninstall adapt-contrib-vanilla
 $ adapt install some-other-theme
 $ grunt build
 ```
 
-### Theme variables  
+### Theme variables
+
 Simple customisation is possible by changing the built-in variables in **Vanilla**'s *less* folder: *colors.less*, *fonts.less*, *generic.less*, and *paddings.less*.  
 
 > **Note:** The Vanilla theme was significantly restructured in version 5 — class names, variable names, LESS file names, and locations all changed. Some specifics in this article (e.g. file paths and variable names) may refer to pre-v5 conventions. However, the general principles still apply. Read more about [Vanilla v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5).
@@ -68,8 +71,8 @@ Set the variables for padding and margins for all titles and body text in your c
 
 Setup global font styling and properties in *less/fonts.less*.
 
-
 ### Style Rules  
+
 Variables set in *colors.less*, *fonts.less*, *generic.less*, and *paddings.less* are assigned to CSS styles found in the various files contained in the *less/src* folder.
 
 #### Navigation
@@ -82,7 +85,7 @@ Drawer is the panel that slides out from the right of the browser window. Use th
 
 #### Notify
 
-**Notify** includes most modal pop-ups like you see with a question's feedback. Style them with rules found in *less/src/notify.less*. 
+**Notify** includes most modal pop-ups like you see with a question's feedback. Style them with rules found in *less/src/notify.less*.
 
 #### Icons
 
@@ -114,9 +117,9 @@ You can use the [core events](https://github.com/adaptlearning/adapt_framework/w
 
 Place any assets required for your theme to display correctly in the *assets* folder. Any course related assets should be placed in the course folder (_src/course/en/*_) rather than here. Remember to provide smaller sized assets for mobile devices to keep page weights down.
 
-### How to modify the **Vanilla** theme
+### How to modify the Vanilla theme
 
-Locate the **Vanilla** theme:  *src/theme/adapt-contrib-vanilla* Here you will find all of the elements which make up an Adapt theme. Visit the [**Vanilla** wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) for an exploration of its structure and styles. 
+Locate the **Vanilla** theme:  *src/theme/adapt-contrib-vanilla* Here you will find all of the elements which make up an Adapt theme. Visit the [**Vanilla** wiki](https://github.com/adaptlearning/adapt-contrib-vanilla/wiki) for an exploration of its structure and styles.
 
 The *less* folder contains all of the style elements, and it is here where we can quite quickly change the look of your course.
 
