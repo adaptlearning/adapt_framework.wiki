@@ -8,9 +8,9 @@ A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla) is 
 The framework permits only one theme to be installed at a time. To switch to a new theme, uninstall the **Vanilla** theme, then install the new theme. Run the following commands:
 
 ```bash
-$ adapt uninstall adapt-contrib-vanilla
-$ adapt install some-other-theme
-$ grunt build
+adapt uninstall adapt-contrib-vanilla
+adapt install some-other-theme
+grunt build
 ```
 
 ### Theme variables
