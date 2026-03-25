@@ -27,8 +27,8 @@
 
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
   * [Contributing Code](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-code)
+  * [Git Flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
   * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
-* [Git Flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 * [Adapt API](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-API)
 * [Core Events](https://github.com/adaptlearning/adapt_framework/wiki/Core-Events)
 * [Core Model Attributes](https://github.com/adaptlearning/adapt_framework/wiki/Core-model-attributes)
