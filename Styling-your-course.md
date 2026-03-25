@@ -1,6 +1,6 @@
 Themes
 ------
-Adapt supports user-defined themes, a special kind of plugin that lets you style your course in a variety of ways. Themes are written in [Less](http://lesscss.org/), all CSS syntax is supported plus variables and nested rules. The HTML templates are created using [Handlebars](http://handlebarsjs.com/).
+Adapt supports user-defined themes, a special kind of plugin that lets you style your course in a variety of ways. Themes are written in [Less](http://lesscss.org/) — all CSS syntax is supported, plus variables and nested rules. Templates use [JSX](https://react.dev/learn/writing-markup-with-jsx) (recommended for new work) or [Handlebars](http://handlebarsjs.com/) (still supported).
 
 A basic theme, [adapt-contrib-vanilla](/adaptlearning/adapt-contrib-vanilla) is included in the framework's *src/theme* folder. 
 
@@ -14,7 +14,7 @@ $ grunt build
 ### Theme variables  
 Simple customisation is possible by changing the built-in variables in **Vanilla**'s *less* folder: *colors.less*, *fonts.less*, *generic.less*, and *paddings.less*.  
 
-> **Note:** The Vanilla plugin was significantly modified with the release of version 5. Class names, variable names, less file names and locations changed. The specific data in this article pertains to versions of Vanilla that pre-date v5. However, the many of the general principles still apply. Read more about [Vanilla v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5).
+> **Note:** The Vanilla theme was significantly restructured in version 5 — class names, variable names, LESS file names, and locations all changed. Some specifics in this article (e.g. file paths and variable names) may refer to pre-v5 conventions. However, the general principles still apply. Read more about [Vanilla v5](https://github.com/adaptlearning/adapt_framework/wiki/Adapt-v5).
 
 #### Main colors
 
@@ -48,10 +48,6 @@ The inverted foreground/background are used in similar way as above. An ideal si
 - **@transparency**
 
 Transparencies are used for modal pop-ups to fade out the content underneath so the learner's focus is on the pop-up.
-
-- **@transparency-fallback-png**
-
-To support browsers that don't support transparent color, a fallback is required. This is set by providing a transparent PNG and setting the source of the file to this variable.
 
 #### Validation States
 
@@ -100,16 +96,11 @@ The styles found in *buttons.less* cover all states of a button. An example of a
 
 Adapt templates are stored in the Adapt Framework at ``core/templates/`` or in associated plugins at ``adapt-pluginName/templates/``. Templates can be overridden in a theme by creating a file with the same name ``adapt-themeName/templates/templateName.jsx`` (for [JSX](https://react.dev/learn/writing-markup-with-jsx) templates) or ``adapt-themeName/templates/templateName.hbs`` (for [Handlebars](http://handlebarsjs.com/) templates).
 
-Inside the *templates* folders you will find editable templates for various views such as the page and block. Core framework templates are primarily [Handlebars](http://handlebarsjs.com/), while component templates may be [JSX](https://react.dev/learn/writing-markup-with-jsx) (React) or [Handlebars](http://handlebarsjs.com/) depending on the Framework version and when the component was last updated.
+Inside the *templates* folders you will find editable templates for various views such as the page and block. Most core and component templates now use [JSX](https://react.dev/learn/writing-markup-with-jsx) (since Framework v5.12.0), though some older components may still use [Handlebars](http://handlebarsjs.com/).
 
-It's important to understand how Adapt renders these templates before changing them significantly. For example, in *block.hbs*, you will find this `div` element:  
-```
-<div class="component-container">
-</div>
-```  
-Removing this element or changing the class name would mean that components would no longer render.
+It's important to understand how Adapt renders these templates before changing them significantly. For example, the block template contains a `component-container` element — removing it or changing the class name would mean that components would no longer render.
 
-Remember to use [Handlebars helpers](http://handlebarsjs.com/block_helpers.html) to make sure only the html that needs to be displayed is rendered.
+In JSX templates, use conditional rendering (`{value && <element/>}`) to ensure only the HTML that needs to be displayed is rendered. In Handlebars templates, use [Handlebars helpers](http://handlebarsjs.com/block_helpers.html) for the same purpose.
 
 ### Theme Javascript
 
