@@ -32,11 +32,11 @@ The properties listed below and their values are used to configure an Adapt proj
 
 >**_isSkipNavigationEnabled** (boolean): If set to 'true' a 'Skip Navigation' link will appear allowing users to jump past the navigation and straight into the content, useful for screen reader users who don't want to have to keep tabbing through all the navigation bar items.
 
-**_drawer** (object): Adapt's [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) provides a slide out panel that is often used to display indicators of page level progress and links to ancillary course resources. The Drawer uses the [velocity.js](https://julian.com/research/velocity/) engine for its animations. The Drawer attributes group contains values for **_showEasing**, **_hideEasing**, and **_duration**.  
+**_drawer** (object): Adapt's [Drawer](https://github.com/adaptlearning/adapt_framework/wiki/Core-modules#drawer) provides a slide out panel that is often used to display indicators of page level progress and links to ancillary course resources. The Drawer uses CSS transitions for its animations, with easing values defined as [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) in the framework's `easing.less`. The Drawer attributes group contains values for **_showEasing**, **_hideEasing**, and **_duration**.
 
->**_showEasing** (string):  This value controls the variations in speed and bounce as the Drawer opens. It must be a [value acceptable to Velocity](https://julian.com/research/velocity/#easing). Most of [jQueryUI's easings](https://easings.net/) are built into Velocity. 
+>**_showEasing** (string):  This value controls the variations in speed and bounce as the Drawer opens. It must be one of the [easing functions](https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function) defined in the framework (e.g. `easeOutQuart`, `easeInSine`, `easeInOutCubic`). See `src/core/less/_defaults/easing.less` for the full list of available values.
 
->**_hideEasing** (string):  This value controls the variations in speed and bounce as the Drawer closes. It must be a [value acceptable to Velocity](https://julian.com/research/velocity/#easing). Most of [jQueryUI's easings](https://easings.net/) are built into Velocity. 
+>**_hideEasing** (string):  This value controls the variations in speed and bounce as the Drawer closes. It must be one of the [easing functions](https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function) defined in the framework (e.g. `easeInQuart`, `easeOutSine`, `easeInOutCubic`). See `src/core/less/_defaults/easing.less` for the full list of available values.
 
 >**_duration** (number):  Specifies the number of milliseconds it will take for the Drawer to open or close.
 
