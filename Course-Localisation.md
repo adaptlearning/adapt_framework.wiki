@@ -124,7 +124,7 @@ The value of the `_defaultLanguage` property in the *course/config.json* file de
 
 ## Styling localised courses
 
-Adapt sets the `lang` attribute of the HTML element to the proper language code. CSS styles can use the [:lang( ) pseudo-class selector](https://www.w3schools.com/cssref/sel_lang.asp) to vary styles based on language.  
+Adapt sets the `lang` attribute of the HTML element to the proper language code. CSS styles can use the [:lang() pseudo-class selector](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang) to vary styles based on language.  
 
 Example of styles that target the value of the lang attribute:
 

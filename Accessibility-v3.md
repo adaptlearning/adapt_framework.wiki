@@ -72,7 +72,7 @@ Graphics in courses fall into two broad categories: images that convey course co
 
 Give care to charts and diagrams. If an adequate description and interpretation is provided in the text, it is possible that no alt text is needed. 
 
->Note: Often confused with the alt attribute, the [title](https://www.w3schools.com/tags/att_global_title.asp) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
+>Note: Often confused with the alt attribute, the [title](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/title) attribute plays a minor role in accessibility. It can hinder efforts to be accessible if employed improperly. 
 
 #### `no-state` class  
 
